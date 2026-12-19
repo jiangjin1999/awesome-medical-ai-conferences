@@ -1,0 +1,41 @@
+# Titles matched by keywords but not medical (exact title, one per line)
+SURGEON: Memory-Adaptive Fully Test-Time Adaptation via Dynamic Activation Sparsity
+CLINIC: Towards High-quality Graph Out-Of-Distribution Detection
+Rust-doctor: Enhanced Feature for Rust Ownership and Lifetime Repair with Balanced Training Data Generation
+The Spin Doctor: Leveraging Insensitivity to Passive Rotational & Translational Gain For Unbounded Motion-Based VR Experiences
+Q-Doctor: Retrieval-Augmented Diagnosis and Multi-agent Correction for Query Performance Anomalies
+You need to MIMIC to get FAME: Solving Meeting Transcript Scarcity with Multi-Agent Conversations
+MIMIC-D: Multi-modal Imitation for MultI-agent Coordination with Decentralized Diffusion Policies
+Benchmark Health Index: A Systematic Framework for Benchmarking the Benchmarks of LLMs
+Artificial Aphasias in Lesioned Language Models
+Can Large Language Models Develop Gambling Addiction?
+FedVaccine: Knowledge Recall after Spatial-Temporal Catastrophic Forgetting
+Video-BCI: Bayesian Cognitive Integration of Self-Prior Hypotheses for Video Understanding
+Towards Explicit Exoskeleton for the Reconstruction of Complicated 3D Human Avatars
+Immuno-VLM: Immunizing Large Vision-Language Models via Generative Semantic Antibodies for Open-World Trustworthiness
+DiveR-CT: Diversity-enhanced Red Teaming Large Language Model Assistants with Relaxing Constraints
+DNA-DetectLLM: Unveiling AI-Generated Text via a DNA-Inspired Mutation-Repair Paradigm
+Optimized End-to-End Coding Workflow for Image Storage and Retrieval Using JPEG DNA
+Disturbance-based Discretization, Differentiable IDS Channel, and an IDS-Correcting Code for DNA-based Storage
+Learning Structurally Stabilized Representations for Lossless DNA Storage
+Measuring DNA Microswimmer Locomotion in Complex Flow Environments
+HumanoidExo: Scalable Whole-Body Humanoid Manipulation via Wearable Exoskeleton
+MIMO: A Multimodal Imitation Learning Framework for Mobile Manipulation with Exoskeleton-VR Teleoperation
+What Users Like and Don’t Like About Occupational Exoskeletons: Experiences and Implications From a Focus Group Study
+PET-DINO: Unifying Visual Cues into Grounding DINO with Prompt-Enriched Training
+Tab-PET: Graph-Based Positional Encodings for Tabular Transformers
+PET: High-Frequency Temporal Self-Consistency Learning for Partially Deepfake Audio Localization
+PET-SQL: A Prompt-Enhanced Two-Round Refinement of Text-to-SQL with Cross-Consistency
+Cuckoo: An IE Free Rider Hatched by Massive Nutrition in LLM’s Nest
+Anatomical Domain Shifts: Test-time Heterogeneous Adaptation for 3D Human Pose Prediction
+EndoCoT: Scaling Endogenous Chain-of-Thought Reasoning in Diffusion Models
+PIXELS: Progressive Image Xemplar-based Editing with Latent Surgery
+Direct Routing Gradient (DRGrad): A Personalized Information Surgery for Multi-Task Learning on Recommendations
+Reasoning Pathologies in Large Language Models: A Diagnostic Perspective
+When Does Reasoning Age? Survival Analysis of Step-Level Error Hazard in LLM Chains
+Accurate Evaluation of Quickest Changepoint Detectors via Non-parametric Survival Analysis
+Think Before Action: Learning Suction Health for Reliable Grasp Evaluation in Logistics
+Style Nursing with Spatial and Semantic Guidance for Zero-Shot Traffic Scene Style Transfer
+Superpowering Open-Vocabulary Object Detectors for X-ray Vision
+Learning Wheelchair Tennis Navigation from Broadcast Videos with Domain Knowledge Transfer and Diffusion Motion Planning
+Influence of Oropharyngeal Esophageal Cavity Geometry and Beak Angle on Vocal Tract Resonance of Birds using Computational Modeling
