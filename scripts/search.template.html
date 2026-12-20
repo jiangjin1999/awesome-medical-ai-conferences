@@ -10,7 +10,7 @@
 *{box-sizing:border-box}
 body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.6 system-ui,"PingFang SC",sans-serif}
 main,nav{width:min(1080px,92%);margin:auto}
-nav,.summary,.controls,.brand{display:flex;justify-content:space-between;align-items:center;gap:12px}
+nav,.summary,.brand{display:flex;justify-content:space-between;align-items:center;gap:12px}
 nav{height:64px;font-weight:650;font-size:16px;border-bottom:1px solid var(--line)}
 nav a{font-size:14px;white-space:nowrap}
 a{color:var(--accent);text-decoration:none}
@@ -47,24 +47,17 @@ button:disabled{opacity:.45;cursor:default}
 #byTopic .bar i{background:#578ac4}
 #byVenue .bar i{background:#419b95}
 .summary{margin:20px 0 8px;flex-wrap:wrap}
-.controls{gap:16px}
-.controls button{color:var(--accent);border:0;background:none;padding:0;font-weight:550;font-size:14px}
-.controls button:hover{text-decoration:underline}
+#reset{color:var(--accent);border:0;background:none;padding:0;font-weight:550;font-size:14px}
+#reset:hover{text-decoration:underline}
 .guide{font-size:13px;margin-bottom:14px}
 strong{font-size:20px;font-variant-numeric:tabular-nums}
-summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:12px;line-height:1.45;padding:12px 16px}
-summary::-webkit-details-marker{display:none}
-summary::before{content:"";width:7px;height:7px;transform:rotate(-45deg);border:solid currentColor;border-width:0 2px 2px 0;flex:none}
-details[open]>summary::before{transform:rotate(45deg) translate(-2px,-2px)}
-summary span{margin-left:auto;font-size:14px;white-space:nowrap;font-weight:450;font-variant-numeric:tabular-nums}
-.year>summary{background:#12364a;color:white;border-radius:8px;font-weight:700;font-size:19px;margin-top:10px}
-.year>summary span{color:#d9f6f4}
-.venue>summary{border-bottom:1px solid var(--line);font-size:17px;font-weight:680}
-.venue>summary span,.category>summary span{color:var(--muted)}
-.venue>summary:hover,.category>summary:hover{color:var(--accent);background:var(--wash)}
+.group-heading{display:flex;align-items:center;gap:12px;line-height:1.45;padding:12px 16px;margin:0}
+.group-heading span{margin-left:auto;font-size:14px;white-space:nowrap;font-weight:450;font-variant-numeric:tabular-nums;color:var(--muted)}
+.year>h2{background:#12364a;color:white;border-radius:8px;font-size:19px;margin-top:16px}
+.year>h2 span{color:#d9f6f4}
+.venue>h3{border-bottom:1px solid var(--line);font-size:17px;font-weight:680}
 .category{margin-left:24px}
-.category>summary{color:var(--accent);font-size:15px;font-weight:600;border-bottom:1px solid var(--line)}
-.category[open]>summary{background:var(--wash)}
+.category>h4{color:var(--accent);background:var(--wash);font-size:15px;font-weight:600;border-bottom:1px solid var(--line)}
 ol{margin:0 0 10px;padding-left:46px}
 li{padding:12px 8px 12px 4px;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
 li::marker{color:var(--muted);font-size:13px}
@@ -105,11 +98,11 @@ footer{margin:26px 0 60px;color:var(--muted);font-size:14px}
  .chart small{font-size:11px}
  form{grid-template-columns:1fr 1fr;padding:12px;gap:8px}label:last-child{grid-column:1/-1}
  input,select{font-size:16px;margin-top:3px}
- .summary{display:block;margin:14px 0 0}.controls{justify-content:flex-start;gap:20px}
- .controls button{min-height:36px}
- summary{padding:11px 10px;gap:10px}summary span{font-size:12px}
- .category{margin-left:10px}.category>summary{font-size:14px}ol{padding-left:28px}
- .year>summary{margin-top:4px}
+ .summary{margin:14px 0 0}
+ #reset{min-height:36px}
+ .group-heading{padding:11px 10px;gap:10px}.group-heading span{font-size:12px}
+ .category{margin-left:10px}.category>h4{font-size:14px}ol{padding-left:28px}
+ .year>h2{margin-top:4px}
 }
 @media(prefers-color-scheme:dark){:root{color-scheme:dark;--paper:#0e202a;--ink:#e1edf2;--accent:#85e1cd;--line:#354b54;--muted:#a2b9c4;--wash:#162d37}}
 </style>
@@ -145,13 +138,9 @@ footer{margin:26px 0 60px;color:var(--muted);font-size:14px}
 </form>
 <div class="summary">
   <div aria-live="polite" id="count"></div>
-  <div class="controls">
-    <button id="expand">全部展开</button>
-    <button id="collapse">全部收起</button>
-    <button id="reset">清空筛选</button>
-  </div>
+  <button id="reset">清空筛选</button>
 </div>
-<p class="guide">按年份、会议和分类展开查看论文。概括和数据线索主要由公开摘要自动整理，具体实验请核对原文。<a href="https://github.com/jiangjin1999/awesome-medical-ai-conferences/blob/main/docs/METHODS.md#论文概括与数据">整理说明</a></p>
+<p class="guide">论文按年份、会议和分类排列。概括和数据线索主要由公开摘要自动整理，具体实验请核对原文。<a href="https://github.com/jiangjin1999/awesome-medical-ai-conferences/blob/main/docs/METHODS.md#论文概括与数据">整理说明</a></p>
 <noscript>请启用 JavaScript 或前往 <a href="https://github.com/jiangjin1999/awesome-medical-ai-conferences#全部论文">GitHub 论文目录</a> 在线浏览。</noscript>
 <section id="results" aria-label="年份、会议、分类与论文"></section>
 <p id="empty" hidden>没有匹配的论文。请减少关键词或清空筛选。</p>
@@ -233,13 +222,13 @@ chart('byVenue','venue',[...venues].sort(bySize).slice(0,3));
 chart('byTopic','topic',topics.sort(bySize).slice(0,3));
 
 function branch(parent, level, label) {
-  const details = element('details', '', level);
-  const summary = element('summary', label);
+  const container = element('section', '', level);
+  const heading = element({year:'h2', venue:'h3', category:'h4'}[level], label, 'group-heading');
   const count = element('span');
-  summary.append(count);
-  details.append(summary);
-  parent.append(details);
-  return {details,count};
+  heading.append(count);
+  container.append(heading);
+  parent.append(container);
+  return {container, count};
 }
 
 function paper(list, row) {
@@ -271,18 +260,18 @@ function paper(list, row) {
   return {item, search:[title, summary, datasets, data].join(' ').toLowerCase()};
 }
 
-// Keep every paper in the document, including the ones in closed sections.
+// Build the full list once. Filters only hide non-matching papers and empty groups.
 const tree = years.map(([year,yearRows]) => {
   const annual = branch($('results'),'year',year);
   annual.key = year;
   annual.children = group(yearRows,1).sort(byName).map(([venue,venueRows]) => {
-    const event = branch(annual.details,'venue',venue);
+    const event = branch(annual.container,'venue',venue);
     event.key = venue;
     event.children = group(venueRows,2).sort(bySize).map(([topic,topicRows]) => {
-      const section = branch(event.details,'category',labels[topic]);
+      const section = branch(event.container,'category',labels[topic]);
       section.key = topic;
       const list = element('ol');
-      section.details.append(list);
+      section.container.append(list);
       section.papers = topicRows.map(row => paper(list,row));
       return section;
     });
@@ -292,7 +281,7 @@ const tree = years.map(([year,yearRows]) => {
 });
 
 function update(node, count, suffix='') {
-  node.details.hidden = !count;
+  node.container.hidden = !count;
   node.count.textContent = suffix + number(count) + ' 篇';
 }
 
@@ -339,13 +328,6 @@ function filter() {
   }
   $('count').replaceChildren(element('strong',params.size ? '筛选结果' : '全部论文'), '　' + number(total) + ' 篇');
   $('empty').hidden = total > 0;
-  $('expand').disabled = $('collapse').disabled = !total;
-  // Show the first group on entry, and open all matching groups for focused searches.
-  const focused = !!(k || (words.length && total <= 450) || (c && y) || total <= 150);
-  const visible = level => document.querySelectorAll('details.' + level + ':not([hidden])');
-  visible('year').forEach(el => el.open = true);
-  visible('venue').forEach((el,i) => el.open = focused || !!c || i === 0);
-  visible('category').forEach((el,i) => el.open = focused || i === 0);
 }
 
 const initialFilters = new URLSearchParams(location.search);
@@ -361,11 +343,6 @@ form.addEventListener('input', () => {
 });
 form.onsubmit = event => event.preventDefault();
 $('reset').onclick = () => { form.reset(); filter(); $('q').focus(); };
-function toggleAll(open) {
-  document.querySelectorAll('#results details:not([hidden])').forEach(el => el.open = open);
-}
-$('expand').onclick = () => toggleAll(true);
-$('collapse').onclick = () => toggleAll(false);
 $('back').onclick = () => { form.scrollIntoView(); $('q').focus({preventScroll:true}); };
 window.addEventListener('scroll', () => {
   $('back').hidden = form.getBoundingClientRect().bottom >= 0;

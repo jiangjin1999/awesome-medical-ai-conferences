@@ -12,7 +12,7 @@
 
 ## 全部论文
 
-按 **年份 → 会议 → 分类** 浏览。展开会议，点击分类可直接查看该组论文。也可以在[在线论文库](https://jiangjin1999.github.io/awesome-medical-ai-conferences/)搜索标题、概括或数据集，也可以一次展开全部论文。
+按 **年份 → 会议 → 分类** 浏览，点击分类即可查看对应论文。[在线论文库](https://jiangjin1999.github.io/awesome-medical-ai-conferences/)连续列出全部论文，支持搜索标题、概括和数据集。
 
 {{DIRECTORY}}
 

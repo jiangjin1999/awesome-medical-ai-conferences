@@ -15,13 +15,13 @@
 
 ## 全部论文
 
-按 **年份 → 会议 → 分类** 浏览。展开会议，点击分类可直接查看该组论文。也可以在[在线论文库](https://jiangjin1999.github.io/awesome-medical-ai-conferences/)搜索标题、概括或数据集，也可以一次展开全部论文。
+按 **年份 → 会议 → 分类** 浏览，点击分类即可查看对应论文。[在线论文库](https://jiangjin1999.github.io/awesome-medical-ai-conferences/)连续列出全部论文，支持搜索标题、概括和数据集。
 
 ### 2026
 
 [在线浏览 3,903 篇](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026) · [年度索引](2026/README.md)
 
-<details><summary><b>AAAI</b> · 296 篇 · 23 个分类</summary>
+#### AAAI 2026 · 296 篇 · 23 个分类
 
 [查看 AAAI 2026 全部论文](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=AAAI) · [GitHub 列表](2026/AAAI.md)
 
@@ -51,9 +51,7 @@
 | [数据集与基准](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=AAAI&topic=dataset) | 1 |
 | [其他](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=AAAI&topic=other) | 1 |
 
-</details>
-
-<details><summary><b>ACL</b> · 185 篇 · 18 个分类</summary>
+#### ACL 2026 · 185 篇 · 18 个分类
 
 [查看 ACL 2026 全部论文](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=ACL) · [GitHub 列表](2026/ACL.md)
 
@@ -78,9 +76,7 @@
 | [脑机接口与神经信号](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=ACL&topic=neuro) | 1 |
 | [基础模型与表征学习](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=ACL&topic=foundation) | 1 |
 
-</details>
-
-<details><summary><b>CHI</b> · 172 篇 · 16 个分类</summary>
+#### CHI 2026 · 172 篇 · 16 个分类
 
 [查看 CHI 2026 全部论文](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=CHI) · [GitHub 列表](2026/CHI.md)
 
@@ -103,9 +99,7 @@
 | [组学与细胞生物学](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=CHI&topic=omics) | 1 |
 | [其他](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=CHI&topic=other) | 1 |
 
-</details>
-
-<details><summary><b>CVPR</b> · 182 篇 · 20 个分类</summary>
+#### CVPR 2026 · 182 篇 · 20 个分类
 
 [查看 CVPR 2026 全部论文](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=CVPR) · [GitHub 列表](2026/CVPR.md)
 
@@ -132,9 +126,7 @@
 | [数据集与基准](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=CVPR&topic=dataset) | 2 |
 | [心理健康](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=CVPR&topic=mental) | 1 |
 
-</details>
-
-<details><summary><b>DASFAA</b> · 21 篇 · 8 个分类</summary>
+#### DASFAA 2026 · 21 篇 · 8 个分类
 
 [查看 DASFAA 2026 全部论文](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=DASFAA) · [GitHub 列表](2026/DASFAA.md)
 
@@ -149,9 +141,7 @@
 | [医学大模型与智能体](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=DASFAA&topic=llm) | 1 |
 | [基础模型与表征学习](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=DASFAA&topic=foundation) | 1 |
 
-</details>
-
-<details><summary><b>ECCV</b> · 122 篇 · 19 个分类</summary>
+#### ECCV 2026 · 122 篇 · 19 个分类
 
 [查看 ECCV 2026 全部论文](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=ECCV) · [GitHub 列表](2026/ECCV.md)
 
@@ -177,9 +167,7 @@
 | [基础模型与表征学习](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=ECCV&topic=foundation) | 1 |
 | [数据集与基准](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=ECCV&topic=dataset) | 1 |
 
-</details>
-
-<details><summary><b>EMNLP</b> · 278 篇 · 19 个分类</summary>
+#### EMNLP 2026 · 278 篇 · 19 个分类
 
 [查看 EMNLP 2026 全部论文](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=EMNLP) · [GitHub 列表](2026/EMNLP.md)
 
@@ -205,9 +193,7 @@
 | [健康交互设计](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=EMNLP&topic=hci) | 2 |
 | [计算病理](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=EMNLP&topic=pathology) | 1 |
 
-</details>
-
-<details><summary><b>ICASSP</b> · 520 篇 · 23 个分类</summary>
+#### ICASSP 2026 · 520 篇 · 23 个分类
 
 [查看 ICASSP 2026 全部论文](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=ICASSP) · [GitHub 列表](2026/ICASSP.md)
 
@@ -237,9 +223,7 @@
 | [健康交互设计](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=ICASSP&topic=hci) | 2 |
 | [数据集与基准](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=ICASSP&topic=dataset) | 1 |
 
-</details>
-
-<details><summary><b>ICML</b> · 204 篇 · 21 个分类</summary>
+#### ICML 2026 · 204 篇 · 21 个分类
 
 [查看 ICML 2026 全部论文](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=ICML) · [GitHub 列表](2026/ICML.md)
 
@@ -267,9 +251,7 @@
 | [康复与辅助技术](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=ICML&topic=rehab) | 1 |
 | [形状建模与数字孪生](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=ICML&topic=shape) | 1 |
 
-</details>
-
-<details><summary><b>ICRA</b> · 104 篇 · 8 个分类</summary>
+#### ICRA 2026 · 104 篇 · 8 个分类
 
 [查看 ICRA 2026 全部论文](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=ICRA) · [GitHub 列表](2026/ICRA.md)
 
@@ -284,9 +266,7 @@
 | [临床与生物医学 NLP](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=ICRA&topic=nlp) | 2 |
 | [形状建模与数字孪生](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=ICRA&topic=shape) | 2 |
 
-</details>
-
-<details><summary><b>IJCAI</b> · 105 篇 · 20 个分类</summary>
+#### IJCAI 2026 · 105 篇 · 20 个分类
 
 [查看 IJCAI 2026 全部论文](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=IJCAI) · [GitHub 列表](2026/IJCAI.md)
 
@@ -313,9 +293,7 @@
 | [基础模型与表征学习](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=IJCAI&topic=foundation) | 2 |
 | [数据集与基准](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=IJCAI&topic=dataset) | 1 |
 
-</details>
-
-<details><summary><b>ISMB</b> · 38 篇 · 6 个分类</summary>
+#### ISMB 2026 · 38 篇 · 6 个分类
 
 [查看 ISMB 2026 全部论文](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=ISMB) · [GitHub 列表](2026/ISMB.md)
 
@@ -328,9 +306,7 @@
 | [临床与生物医学 NLP](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=ISMB&topic=nlp) | 1 |
 | [可信与鲁棒 AI](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=ISMB&topic=trust) | 1 |
 
-</details>
-
-<details><summary><b>KDD</b> · 110 篇 · 16 个分类</summary>
+#### KDD 2026 · 110 篇 · 16 个分类
 
 [查看 KDD 2026 全部论文](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=KDD) · [GitHub 列表](2026/KDD.md)
 
@@ -353,9 +329,7 @@
 | [形状建模与数字孪生](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=KDD&topic=shape) | 1 |
 | [健康交互设计](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=KDD&topic=hci) | 1 |
 
-</details>
-
-<details><summary><b>MICCAI</b> · 1,165 篇 · 25 个分类</summary>
+#### MICCAI 2026 · 1,165 篇 · 25 个分类
 
 [查看 MICCAI 2026 全部论文](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=MICCAI) · [GitHub 列表](2026/MICCAI.md)
 
@@ -387,9 +361,7 @@
 | [公共卫生](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=MICCAI&topic=publichealth) | 2 |
 | [康复与辅助技术](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=MICCAI&topic=rehab) | 1 |
 
-</details>
-
-<details><summary><b>NeurIPS</b> · 392 篇 · 24 个分类</summary>
+#### NeurIPS 2026 · 392 篇 · 24 个分类
 
 [查看 NeurIPS 2026 全部论文](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=NeurIPS) · [GitHub 列表](2026/NeurIPS.md)
 
@@ -420,9 +392,7 @@
 | [临床与生物医学 NLP](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=NeurIPS&topic=nlp) | 2 |
 | [其他](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=NeurIPS&topic=other) | 2 |
 
-</details>
-
-<details><summary><b>SDM</b> · 3 篇 · 3 个分类</summary>
+#### SDM 2026 · 3 篇 · 3 个分类
 
 [查看 SDM 2026 全部论文](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=SDM) · [GitHub 列表](2026/SDM.md)
 
@@ -432,9 +402,7 @@
 | [医学大模型与智能体](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=SDM&topic=llm) | 1 |
 | [诊断与检测](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=SDM&topic=diagnosis) | 1 |
 
-</details>
-
-<details><summary><b>UAI</b> · 6 篇 · 4 个分类</summary>
+#### UAI 2026 · 6 篇 · 4 个分类
 
 [查看 UAI 2026 全部论文](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=UAI) · [GitHub 列表](2026/UAI.md)
 
@@ -445,13 +413,11 @@
 | [康复与辅助技术](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=UAI&topic=rehab) | 1 |
 | [电子病历与决策支持](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=UAI&topic=ehr) | 1 |
 
-</details>
-
 ### 2025
 
 [在线浏览 3,696 篇](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025) · [年度索引](2025/README.md)
 
-<details><summary><b>AAAI</b> · 158 篇 · 21 个分类</summary>
+#### AAAI 2025 · 158 篇 · 21 个分类
 
 [查看 AAAI 2025 全部论文](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=AAAI) · [GitHub 列表](2025/AAAI.md)
 
@@ -479,9 +445,7 @@
 | [数据集与基准](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=AAAI&topic=dataset) | 2 |
 | [其他](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=AAAI&topic=other) | 2 |
 
-</details>
-
-<details><summary><b>ACL</b> · 120 篇 · 14 个分类</summary>
+#### ACL 2025 · 120 篇 · 14 个分类
 
 [查看 ACL 2025 全部论文](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ACL) · [GitHub 列表](2025/ACL.md)
 
@@ -502,9 +466,7 @@
 | [计算病理](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ACL&topic=pathology) | 1 |
 | [基础模型与表征学习](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ACL&topic=foundation) | 1 |
 
-</details>
-
-<details><summary><b>BIBM</b> · 1,016 篇 · 23 个分类</summary>
+#### BIBM 2025 · 1,016 篇 · 23 个分类
 
 [查看 BIBM 2025 全部论文](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=BIBM) · [GitHub 列表](2025/BIBM.md)
 
@@ -534,9 +496,7 @@
 | [其他](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=BIBM&topic=other) | 6 |
 | [形状建模与数字孪生](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=BIBM&topic=shape) | 3 |
 
-</details>
-
-<details><summary><b>CHI</b> · 120 篇 · 16 个分类</summary>
+#### CHI 2025 · 120 篇 · 16 个分类
 
 [查看 CHI 2025 全部论文](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=CHI) · [GitHub 列表](2025/CHI.md)
 
@@ -559,9 +519,7 @@
 | [计算病理](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=CHI&topic=pathology) | 1 |
 | [图像生成](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=CHI&topic=synthesis) | 1 |
 
-</details>
-
-<details><summary><b>CVPR</b> · 99 篇 · 20 个分类</summary>
+#### CVPR 2025 · 99 篇 · 20 个分类
 
 [查看 CVPR 2025 全部论文](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=CVPR) · [GitHub 列表](2025/CVPR.md)
 
@@ -588,9 +546,7 @@
 | [基础模型与表征学习](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=CVPR&topic=foundation) | 1 |
 | [数据集与基准](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=CVPR&topic=dataset) | 1 |
 
-</details>
-
-<details><summary><b>DASFAA</b> · 10 篇 · 5 个分类</summary>
+#### DASFAA 2025 · 10 篇 · 5 个分类
 
 [查看 DASFAA 2025 全部论文](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=DASFAA) · [GitHub 列表](2025/DASFAA.md)
 
@@ -602,9 +558,7 @@
 | [医学大模型与智能体](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=DASFAA&topic=llm) | 1 |
 | [可信与鲁棒 AI](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=DASFAA&topic=trust) | 1 |
 
-</details>
-
-<details><summary><b>EMNLP</b> · 128 篇 · 17 个分类</summary>
+#### EMNLP 2025 · 128 篇 · 17 个分类
 
 [查看 EMNLP 2025 全部论文](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=EMNLP) · [GitHub 列表](2025/EMNLP.md)
 
@@ -628,9 +582,7 @@
 | [数据集与基准](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=EMNLP&topic=dataset) | 1 |
 | [诊断与检测](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=EMNLP&topic=diagnosis) | 1 |
 
-</details>
-
-<details><summary><b>ICASSP</b> · 361 篇 · 24 个分类</summary>
+#### ICASSP 2025 · 361 篇 · 24 个分类
 
 [查看 ICASSP 2025 全部论文](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ICASSP) · [GitHub 列表](2025/ICASSP.md)
 
@@ -661,9 +613,7 @@
 | [形状建模与数字孪生](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ICASSP&topic=shape) | 2 |
 | [健康交互设计](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ICASSP&topic=hci) | 2 |
 
-</details>
-
-<details><summary><b>ICCV</b> · 93 篇 · 17 个分类</summary>
+#### ICCV 2025 · 93 篇 · 17 个分类
 
 [查看 ICCV 2025 全部论文](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ICCV) · [GitHub 列表](2025/ICCV.md)
 
@@ -687,9 +637,7 @@
 | [临床与生物医学 NLP](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ICCV&topic=nlp) | 1 |
 | [数据集与基准](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ICCV&topic=dataset) | 1 |
 
-</details>
-
-<details><summary><b>ICML</b> · 76 篇 · 16 个分类</summary>
+#### ICML 2025 · 76 篇 · 16 个分类
 
 [查看 ICML 2025 全部论文](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ICML) · [GitHub 列表](2025/ICML.md)
 
@@ -712,9 +660,7 @@
 | [临床与生物医学 NLP](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ICML&topic=nlp) | 2 |
 | [重建与增强](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ICML&topic=reconstruction) | 1 |
 
-</details>
-
-<details><summary><b>ICRA</b> · 79 篇 · 12 个分类</summary>
+#### ICRA 2025 · 79 篇 · 12 个分类
 
 [查看 ICRA 2025 全部论文](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ICRA) · [GitHub 列表](2025/ICRA.md)
 
@@ -733,9 +679,7 @@
 | [形状建模与数字孪生](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ICRA&topic=shape) | 1 |
 | [其他](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ICRA&topic=other) | 1 |
 
-</details>
-
-<details><summary><b>IJCAI</b> · 79 篇 · 19 个分类</summary>
+#### IJCAI 2025 · 79 篇 · 19 个分类
 
 [查看 IJCAI 2025 全部论文](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=IJCAI) · [GitHub 列表](2025/IJCAI.md)
 
@@ -761,9 +705,7 @@
 | [数据集与基准](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=IJCAI&topic=dataset) | 1 |
 | [其他](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=IJCAI&topic=other) | 1 |
 
-</details>
-
-<details><summary><b>ISMB</b> · 37 篇 · 7 个分类</summary>
+#### ISMB 2025 · 37 篇 · 7 个分类
 
 [查看 ISMB 2025 全部论文](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ISMB) · [GitHub 列表](2025/ISMB.md)
 
@@ -777,9 +719,7 @@
 | [临床与生物医学 NLP](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ISMB&topic=nlp) | 1 |
 | [基础模型与表征学习](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ISMB&topic=foundation) | 1 |
 
-</details>
-
-<details><summary><b>KDD</b> · 43 篇 · 12 个分类</summary>
+#### KDD 2025 · 43 篇 · 12 个分类
 
 [查看 KDD 2025 全部论文](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=KDD) · [GitHub 列表](2025/KDD.md)
 
@@ -798,9 +738,7 @@
 | [临床与生物医学 NLP](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=KDD&topic=nlp) | 1 |
 | [健康交互设计](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=KDD&topic=hci) | 1 |
 
-</details>
-
-<details><summary><b>MICCAI</b> · 1,027 篇 · 25 个分类</summary>
+#### MICCAI 2025 · 1,027 篇 · 25 个分类
 
 [查看 MICCAI 2025 全部论文](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=MICCAI) · [GitHub 列表](2025/MICCAI.md)
 
@@ -832,9 +770,7 @@
 | [康复与辅助技术](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=MICCAI&topic=rehab) | 1 |
 | [公共卫生](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=MICCAI&topic=publichealth) | 1 |
 
-</details>
-
-<details><summary><b>NAACL</b> · 42 篇 · 12 个分类</summary>
+#### NAACL 2025 · 42 篇 · 12 个分类
 
 [查看 NAACL 2025 全部论文](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=NAACL) · [GitHub 列表](2025/NAACL.md)
 
@@ -853,9 +789,7 @@
 | [可信与鲁棒 AI](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=NAACL&topic=trust) | 1 |
 | [数据集与基准](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=NAACL&topic=dataset) | 1 |
 
-</details>
-
-<details><summary><b>NeurIPS</b> · 201 篇 · 22 个分类</summary>
+#### NeurIPS 2025 · 201 篇 · 22 个分类
 
 [查看 NeurIPS 2025 全部论文](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=NeurIPS) · [GitHub 列表](2025/NeurIPS.md)
 
@@ -884,9 +818,7 @@
 | [形状建模与数字孪生](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=NeurIPS&topic=shape) | 1 |
 | [健康交互设计](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=NeurIPS&topic=hci) | 1 |
 
-</details>
-
-<details><summary><b>SDM</b> · 5 篇 · 3 个分类</summary>
+#### SDM 2025 · 5 篇 · 3 个分类
 
 [查看 SDM 2025 全部论文](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=SDM) · [GitHub 列表](2025/SDM.md)
 
@@ -896,9 +828,7 @@
 | [电子病历与决策支持](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=SDM&topic=ehr) | 2 |
 | [分割](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=SDM&topic=segmentation) | 1 |
 
-</details>
-
-<details><summary><b>UAI</b> · 2 篇 · 2 个分类</summary>
+#### UAI 2025 · 2 篇 · 2 个分类
 
 [查看 UAI 2025 全部论文](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=UAI) · [GitHub 列表](2025/UAI.md)
 
@@ -906,8 +836,6 @@
 | :--- | ---: |
 | [图像生成](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=UAI&topic=synthesis) | 1 |
 | [可信与鲁棒 AI](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=UAI&topic=trust) | 1 |
-
-</details>
 
 > BIBM 2026 暂未收录，等待补充论文集。ICCV 为双年会（奇数年），2026 年无 ICCV。ECCV 为双年会（偶数年），2025 年无 ECCV。2026 年没有 NAACL（下一届为 NAACL 2027）。
 

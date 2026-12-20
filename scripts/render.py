@@ -77,11 +77,11 @@ def directory(counts, topics):
             if not counts[c, y]:
                 continue
             by_topic = topics[c, y]
-            lines += [f'<details><summary><b>{c}</b> · {counts[c, y]:,} 篇 · {len(by_topic)} 个分类</summary>',
+            lines += [f'#### {c} {y} · {counts[c, y]:,} 篇 · {len(by_topic)} 个分类',
                       '', online_link(f'查看 {c} {y} 全部论文', year=y, venue=c)
                       + f' · [GitHub 列表]({y}/{c}.md)', '']
             lines.append(category_table(by_topic, lambda k: online_link(LABELS[k], year=y, venue=c, topic=k)))
-            lines += ['', '</details>', '']
+            lines.append('')
     return '\n'.join(lines).rstrip()
 
 
@@ -121,7 +121,7 @@ def annual(year, counts, topics):
     lines += ['', notes(counts, [year]), '', '## 全部主题', '']
     for c in venues:
         links = category_table(topics[c, year], lambda k: f'[{LABELS[k]}]({c}.md#{k})')
-        lines += [f'<details><summary>{c} · {len(topics[c, year])} 个主题</summary>', '', links, '', '</details>', '']
+        lines += [f'### {c} · {len(topics[c, year])} 个主题', '', links, '']
     return '\n'.join(lines)
 
 

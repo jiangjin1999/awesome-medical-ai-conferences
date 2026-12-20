@@ -30,7 +30,7 @@
 
 ## 全部主题
 
-<details><summary>AAAI · 21 个主题</summary>
+### AAAI · 21 个主题
 
 | 分类 | 篇数 |
 | :--- | ---: |
@@ -56,9 +56,7 @@
 | [数据集与基准](AAAI.md#dataset) | 2 |
 | [其他](AAAI.md#other) | 2 |
 
-</details>
-
-<details><summary>ACL · 14 个主题</summary>
+### ACL · 14 个主题
 
 | 分类 | 篇数 |
 | :--- | ---: |
@@ -77,9 +75,7 @@
 | [计算病理](ACL.md#pathology) | 1 |
 | [基础模型与表征学习](ACL.md#foundation) | 1 |
 
-</details>
-
-<details><summary>BIBM · 23 个主题</summary>
+### BIBM · 23 个主题
 
 | 分类 | 篇数 |
 | :--- | ---: |
@@ -107,9 +103,7 @@
 | [其他](BIBM.md#other) | 6 |
 | [形状建模与数字孪生](BIBM.md#shape) | 3 |
 
-</details>
-
-<details><summary>CHI · 16 个主题</summary>
+### CHI · 16 个主题
 
 | 分类 | 篇数 |
 | :--- | ---: |
@@ -130,9 +124,7 @@
 | [计算病理](CHI.md#pathology) | 1 |
 | [图像生成](CHI.md#synthesis) | 1 |
 
-</details>
-
-<details><summary>CVPR · 20 个主题</summary>
+### CVPR · 20 个主题
 
 | 分类 | 篇数 |
 | :--- | ---: |
@@ -157,9 +149,7 @@
 | [基础模型与表征学习](CVPR.md#foundation) | 1 |
 | [数据集与基准](CVPR.md#dataset) | 1 |
 
-</details>
-
-<details><summary>DASFAA · 5 个主题</summary>
+### DASFAA · 5 个主题
 
 | 分类 | 篇数 |
 | :--- | ---: |
@@ -169,9 +159,7 @@
 | [医学大模型与智能体](DASFAA.md#llm) | 1 |
 | [可信与鲁棒 AI](DASFAA.md#trust) | 1 |
 
-</details>
-
-<details><summary>EMNLP · 17 个主题</summary>
+### EMNLP · 17 个主题
 
 | 分类 | 篇数 |
 | :--- | ---: |
@@ -193,9 +181,7 @@
 | [数据集与基准](EMNLP.md#dataset) | 1 |
 | [诊断与检测](EMNLP.md#diagnosis) | 1 |
 
-</details>
-
-<details><summary>ICASSP · 24 个主题</summary>
+### ICASSP · 24 个主题
 
 | 分类 | 篇数 |
 | :--- | ---: |
@@ -224,9 +210,7 @@
 | [形状建模与数字孪生](ICASSP.md#shape) | 2 |
 | [健康交互设计](ICASSP.md#hci) | 2 |
 
-</details>
-
-<details><summary>ICCV · 17 个主题</summary>
+### ICCV · 17 个主题
 
 | 分类 | 篇数 |
 | :--- | ---: |
@@ -248,9 +232,7 @@
 | [临床与生物医学 NLP](ICCV.md#nlp) | 1 |
 | [数据集与基准](ICCV.md#dataset) | 1 |
 
-</details>
-
-<details><summary>ICML · 16 个主题</summary>
+### ICML · 16 个主题
 
 | 分类 | 篇数 |
 | :--- | ---: |
@@ -271,9 +253,7 @@
 | [临床与生物医学 NLP](ICML.md#nlp) | 2 |
 | [重建与增强](ICML.md#reconstruction) | 1 |
 
-</details>
-
-<details><summary>ICRA · 12 个主题</summary>
+### ICRA · 12 个主题
 
 | 分类 | 篇数 |
 | :--- | ---: |
@@ -290,9 +270,7 @@
 | [形状建模与数字孪生](ICRA.md#shape) | 1 |
 | [其他](ICRA.md#other) | 1 |
 
-</details>
-
-<details><summary>IJCAI · 19 个主题</summary>
+### IJCAI · 19 个主题
 
 | 分类 | 篇数 |
 | :--- | ---: |
@@ -316,9 +294,7 @@
 | [数据集与基准](IJCAI.md#dataset) | 1 |
 | [其他](IJCAI.md#other) | 1 |
 
-</details>
-
-<details><summary>ISMB · 7 个主题</summary>
+### ISMB · 7 个主题
 
 | 分类 | 篇数 |
 | :--- | ---: |
@@ -330,9 +306,7 @@
 | [临床与生物医学 NLP](ISMB.md#nlp) | 1 |
 | [基础模型与表征学习](ISMB.md#foundation) | 1 |
 
-</details>
-
-<details><summary>KDD · 12 个主题</summary>
+### KDD · 12 个主题
 
 | 分类 | 篇数 |
 | :--- | ---: |
@@ -349,9 +323,7 @@
 | [临床与生物医学 NLP](KDD.md#nlp) | 1 |
 | [健康交互设计](KDD.md#hci) | 1 |
 
-</details>
-
-<details><summary>MICCAI · 25 个主题</summary>
+### MICCAI · 25 个主题
 
 | 分类 | 篇数 |
 | :--- | ---: |
@@ -381,9 +353,7 @@
 | [康复与辅助技术](MICCAI.md#rehab) | 1 |
 | [公共卫生](MICCAI.md#publichealth) | 1 |
 
-</details>
-
-<details><summary>NAACL · 12 个主题</summary>
+### NAACL · 12 个主题
 
 | 分类 | 篇数 |
 | :--- | ---: |
@@ -400,9 +370,7 @@
 | [可信与鲁棒 AI](NAACL.md#trust) | 1 |
 | [数据集与基准](NAACL.md#dataset) | 1 |
 
-</details>
-
-<details><summary>NeurIPS · 22 个主题</summary>
+### NeurIPS · 22 个主题
 
 | 分类 | 篇数 |
 | :--- | ---: |
@@ -429,9 +397,7 @@
 | [形状建模与数字孪生](NeurIPS.md#shape) | 1 |
 | [健康交互设计](NeurIPS.md#hci) | 1 |
 
-</details>
-
-<details><summary>SDM · 3 个主题</summary>
+### SDM · 3 个主题
 
 | 分类 | 篇数 |
 | :--- | ---: |
@@ -439,13 +405,9 @@
 | [电子病历与决策支持](SDM.md#ehr) | 2 |
 | [分割](SDM.md#segmentation) | 1 |
 
-</details>
-
-<details><summary>UAI · 2 个主题</summary>
+### UAI · 2 个主题
 
 | 分类 | 篇数 |
 | :--- | ---: |
 | [图像生成](UAI.md#synthesis) | 1 |
 | [可信与鲁棒 AI](UAI.md#trust) | 1 |
-
-</details>

@@ -82,6 +82,12 @@ class CatalogTests(unittest.TestCase):
             expected = [record[k] for k in ('summary', 'basis', 'datasets', 'data')] if record else None
             self.assertEqual(note, expected)
 
+    def test_continuous_browsing(self):
+        files = ['README.md', 'docs/index.html', *(f'{y}/README.md' for y in build.YEARS)]
+        for name in files:
+            page = (ROOT / name).read_text(encoding='utf-8')
+            self.assertNotRegex(page, r"""<details\b|element\(['"]details['"]|全部展开|全部收起""", name)
+
     def test_local_links(self):
         files = [file for folder in [ROOT, ROOT / 'docs', *(ROOT / str(y) for y in build.YEARS)]
                  for file in folder.glob('*.md')]
