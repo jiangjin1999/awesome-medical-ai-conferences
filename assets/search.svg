@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="202" height="44" viewBox="0 0 202 44" role="img" aria-labelledby="title">
+  <title id="title">在线检索论文</title>
+  <rect width="202" height="44" rx="9" fill="#036e66"/>
+  <g fill="none" stroke="#baffeb" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="24" cy="20" r="7"/>
+    <path d="m29 25 6 6M166 22h19m-7-7 7 7-7 7"/>
+  </g>
+  <text x="100" y="28" fill="#fff" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="17" font-weight="600" text-anchor="middle">在线检索论文</text>
+</svg>

@@ -27,6 +27,10 @@ python3 -m unittest discover -s tests
 
 `--render` 仅读取 CSV，不抓取网络数据，也不应用标题名单。将数据与重新生成的页面一起提交。直接修改生成页面会在下次构建时被覆盖。双击 [docs/index.html](docs/index.html) 即可在本地测试检索。
 
+## 发布在线检索
+
+每次推送到 `main`，[发布流程](https://github.com/jiangjin1999/awesome-medical-ai-conferences/actions/workflows/pages.yml) 会从仓库中的 CSV 重新生成检索页。测试通过后，GitHub Pages 会更新[在线检索](https://jiangjin1999.github.io/awesome-medical-ai-conferences/)。发布只包含 `index.html`，不会抓取新论文或回写仓库。也可在 Actions 中选择 `main` 手动运行该流程。
+
 ## 从论文集全量更新
 
 仅在更新来源时运行。下载过程需要网络、Bash 和 curl，原始文件缓存在 `.cache/`。
