@@ -1,38 +1,49 @@
-# SDM 2025 · 医学 AI 论文
+[首页](../README.md) / [2025](README.md) / SDM　·　[SDM 2026](../2026/SDM.md)　·　[跨会议查找](../TOPICS.md)
 
-> **SIAM International Conference on Data Mining** · 级别 B · 相关 Track：Healthcare & bioinformatics  
-> 收录 **5** 篇 · 范围：SIAM proceedings · 来源：[Crossref metadata (DOI links)](https://api.crossref.org/)
+# SDM 2025
 
-[← 2025 年目录](README.md) · [← 首页](../README.md)
+SIAM International Conference on Data Mining
+
+**5 篇** · 3 个主题 · [Crossref metadata (DOI links)](https://api.crossref.org/) · [投稿方向](../docs/DEADLINES.md#sdm)
+
+> SIAM proceedings
 
 ## 目录
 
-- [Drug Discovery, Therapeutics & Treatment Planning｜药物发现、治疗与治疗规划](#drug) (2)
-- [EHR, Clinical Prediction & Decision Support｜电子病历、临床预测与决策支持](#ehr) (2)
-- [Segmentation｜分割](#segmentation) (1)
+| 方向 | 主题与篇数 |
+| :--- | :--- |
+| 影像与诊断 | [分割 1](#segmentation) |
+| 临床与健康 | [电子病历与决策支持 2](#ehr) |
+| 生物医学 | [药物发现与治疗 2](#drug) |
 
-<a id="drug"></a>
+<a id="segmentation"></a>
 
-## Drug Discovery, Therapeutics & Treatment Planning｜药物发现、治疗与治疗规划
+## 分割 · 1 篇
 
-- [AnchorDrug: A system for drug-induced gene expression prediction in new contexts through active learning](https://doi.org/10.1137/1.9781611978520.49)
-- [MEXA-CTP: Mode Experts Cross-Attention for Clinical Trial Outcome Prediction](https://doi.org/10.1137/1.9781611978520.51)
+Segmentation
 
-[↑ 回到目录](#目录)
+- [Spatially-Delineated Domain-Adapted AI Classification: An Application for Oncology Data](https://doi.org/10.1137/1.9781611978520.53)
+
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#segmentation)
 
 <a id="ehr"></a>
 
-## EHR, Clinical Prediction & Decision Support｜电子病历、临床预测与决策支持
+## 电子病历、临床预测与决策支持 · 2 篇
+
+EHR, Clinical Prediction & Decision Support
 
 - [Constraint-Focused Training for Multistate Survival Analysis with Neural Networks](https://doi.org/10.1137/1.9781611978520.13)
 - [Domain Knowledge Augmented Contrastive Learning on Dynamic Hypergraphs for Improved Health Risk Prediction](https://doi.org/10.1137/1.9781611978520.52)
 
-[↑ 回到目录](#目录)
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#ehr)
 
-<a id="segmentation"></a>
+<a id="drug"></a>
 
-## Segmentation｜分割
+## 药物发现、治疗与治疗规划 · 2 篇
 
-- [Spatially-Delineated Domain-Adapted AI Classification: An Application for Oncology Data](https://doi.org/10.1137/1.9781611978520.53)
+Drug Discovery, Therapeutics & Treatment Planning
 
-[↑ 回到目录](#目录)
+- [AnchorDrug: A system for drug-induced gene expression prediction in new contexts through active learning](https://doi.org/10.1137/1.9781611978520.49)
+- [MEXA-CTP: Mode Experts Cross-Attention for Clinical Trial Outcome Prediction](https://doi.org/10.1137/1.9781611978520.51)
+
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#drug)

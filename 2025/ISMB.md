@@ -1,53 +1,78 @@
-# ISMB 2025 · 医学 AI 论文
+[首页](../README.md) / [2025](README.md) / ISMB　·　[ISMB 2026](../2026/ISMB.md)　·　[跨会议查找](../TOPICS.md)
 
-> **Intelligent Systems for Molecular Biology (proceedings in *Bioinformatics*)** · 级别 B · 相关 Track：Biomedical Informatics  
-> 收录 **37** 篇 · 范围：Proceedings papers (Bioinformatics Supplement 1) · 来源：[Crossref metadata (DOI links)](https://api.crossref.org/)
+# ISMB 2025
 
-[← 2025 年目录](README.md) · [← 首页](../README.md)
+Intelligent Systems for Molecular Biology (proceedings in *Bioinformatics*)
+
+**37 篇** · 7 个主题 · [Crossref metadata (DOI links)](https://api.crossref.org/) · [投稿方向](../docs/DEADLINES.md#ismb)
+
+> Proceedings papers (Bioinformatics Supplement 1)
 
 ## 目录
 
-- [Computational Pathology｜计算病理](#pathology) (2)
-- [Public Health & Epidemiology｜公共卫生与流行病学](#publichealth) (1)
-- [Drug Discovery, Therapeutics & Treatment Planning｜药物发现、治疗与治疗规划](#drug) (6)
-- [Genomics, Omics & Cell Biology｜基因组、组学与细胞生物学](#omics) (25)
-- [Medical LLMs, Agents & Reasoning｜医学大语言模型、智能体与推理](#llm) (1)
-- [Clinical & Biomedical NLP｜临床与生物医学自然语言处理](#nlp) (1)
-- [Foundation Models & Multimodal Representation Learning｜基础模型与多模态表征学习](#foundation) (1)
+| 方向 | 主题与篇数 |
+| :--- | :--- |
+| 语言与基础模型 | [医学大模型与智能体 1](#llm) · [临床与生物医学 NLP 1](#nlp) · [基础模型与表征学习 1](#foundation) |
+| 影像与诊断 | [计算病理 2](#pathology) |
+| 临床与健康 | [公共卫生 1](#publichealth) |
+| 生物医学 | [组学与细胞生物学 25](#omics) · [药物发现与治疗 6](#drug) |
+
+<a id="llm"></a>
+
+## 医学大语言模型、智能体与推理 · 1 篇
+
+Medical LLMs, Agents & Reasoning
+
+- [LoRA-DR-suite: adapted embeddings predict intrinsic and soft disorder from protein sequences](https://doi.org/10.1093/bioinformatics/btaf185)
+
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#llm)
+
+<a id="nlp"></a>
+
+## 临床与生物医学自然语言处理 · 1 篇
+
+Clinical & Biomedical NLP
+
+- [Enhancing biomedical relation extraction with directionality](https://doi.org/10.1093/bioinformatics/btaf226)
+
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#nlp)
+
+<a id="foundation"></a>
+
+## 基础模型与多模态表征学习 · 1 篇
+
+Foundation Models & Multimodal Representation Learning
+
+- [GRACKLE: an interpretable matrix factorization approach for biomedical representation learning](https://doi.org/10.1093/bioinformatics/btaf213)
+
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#foundation)
 
 <a id="pathology"></a>
 
-## Computational Pathology｜计算病理
+## 计算病理 · 2 篇
+
+Computational Pathology
 
 - [Incorporating hierarchical information into multiple instance learning for patient phenotype prediction with single-cell RNA-sequencing data](https://doi.org/10.1093/bioinformatics/btaf241)
 - [Predicting fine-grained cell types from histology images through cross-modal learning in spatial transcriptomics](https://doi.org/10.1093/bioinformatics/btaf201)
 
-[↑ 回到目录](#目录)
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#pathology)
 
 <a id="publichealth"></a>
 
-## Public Health & Epidemiology｜公共卫生与流行病学
+## 公共卫生与流行病学 · 1 篇
+
+Public Health & Epidemiology
 
 - [Leveraging large language models to predict antibiotic resistance in Mycobacterium tuberculosis](https://doi.org/10.1093/bioinformatics/btaf232)
 
-[↑ 回到目录](#目录)
-
-<a id="drug"></a>
-
-## Drug Discovery, Therapeutics & Treatment Planning｜药物发现、治疗与治疗规划
-
-- [ADME-drug-likeness: enriching molecular foundation models via pharmacokinetics-guided multi-task learning for drug-likeness prediction](https://doi.org/10.1093/bioinformatics/btaf259)
-- [FACT: Feature Aggregation and Convolution with Transformers for predicting drug classification code](https://doi.org/10.1093/bioinformatics/btaf184)
-- [HIG-Syn: a hypergraph and interaction-aware multigranularity network for predicting synergistic drug combinations](https://doi.org/10.1093/bioinformatics/btaf215)
-- [MixingDTA: improved drug–target affinity prediction by extending mixup with guilt-by-association](https://doi.org/10.1093/bioinformatics/btaf238)
-- [Top-DTI: integrating topological deep learning and large language models for drug–target interaction prediction](https://doi.org/10.1093/bioinformatics/btaf183)
-- [Understanding the sources of performance in deep drug response models reveals insights and improvements](https://doi.org/10.1093/bioinformatics/btaf255)
-
-[↑ 回到目录](#目录)
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#publichealth)
 
 <a id="omics"></a>
 
-## Genomics, Omics & Cell Biology｜基因组、组学与细胞生物学
+## 基因组、组学与细胞生物学 · 25 篇
+
+Genomics, Omics & Cell Biology
 
 - [Alevin-fry-atac enables rapid and memory frugal mapping of single-cell ATAC-seq data using virtual colors for accurate genomic pseudoalignment](https://doi.org/10.1093/bioinformatics/btaf234)
 - [Anomaly detection in spatial transcriptomics via spatially localized density comparison](https://doi.org/10.1093/bioinformatics/btaf242)
@@ -75,28 +100,19 @@
 - [Trustworthy causal biomarker discovery: a multiomics brain imaging genetics-based approach](https://doi.org/10.1093/bioinformatics/btaf257)
 - [Unicorn: enhancing single-cell Hi-C data with blind super-resolution for 3D genome structure reconstruction](https://doi.org/10.1093/bioinformatics/btaf177)
 
-[↑ 回到目录](#目录)
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#omics)
 
-<a id="llm"></a>
+<a id="drug"></a>
 
-## Medical LLMs, Agents & Reasoning｜医学大语言模型、智能体与推理
+## 药物发现、治疗与治疗规划 · 6 篇
 
-- [LoRA-DR-suite: adapted embeddings predict intrinsic and soft disorder from protein sequences](https://doi.org/10.1093/bioinformatics/btaf185)
+Drug Discovery, Therapeutics & Treatment Planning
 
-[↑ 回到目录](#目录)
+- [ADME-drug-likeness: enriching molecular foundation models via pharmacokinetics-guided multi-task learning for drug-likeness prediction](https://doi.org/10.1093/bioinformatics/btaf259)
+- [FACT: Feature Aggregation and Convolution with Transformers for predicting drug classification code](https://doi.org/10.1093/bioinformatics/btaf184)
+- [HIG-Syn: a hypergraph and interaction-aware multigranularity network for predicting synergistic drug combinations](https://doi.org/10.1093/bioinformatics/btaf215)
+- [MixingDTA: improved drug–target affinity prediction by extending mixup with guilt-by-association](https://doi.org/10.1093/bioinformatics/btaf238)
+- [Top-DTI: integrating topological deep learning and large language models for drug–target interaction prediction](https://doi.org/10.1093/bioinformatics/btaf183)
+- [Understanding the sources of performance in deep drug response models reveals insights and improvements](https://doi.org/10.1093/bioinformatics/btaf255)
 
-<a id="nlp"></a>
-
-## Clinical & Biomedical NLP｜临床与生物医学自然语言处理
-
-- [Enhancing biomedical relation extraction with directionality](https://doi.org/10.1093/bioinformatics/btaf226)
-
-[↑ 回到目录](#目录)
-
-<a id="foundation"></a>
-
-## Foundation Models & Multimodal Representation Learning｜基础模型与多模态表征学习
-
-- [GRACKLE: an interpretable matrix factorization approach for biomedical representation learning](https://doi.org/10.1093/bioinformatics/btaf213)
-
-[↑ 回到目录](#目录)
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#drug)

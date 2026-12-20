@@ -1,33 +1,59 @@
-# ISMB 2026 · 医学 AI 论文
+[首页](../README.md) / [2026](README.md) / ISMB　·　[ISMB 2025](../2025/ISMB.md)　·　[跨会议查找](../TOPICS.md)
 
-> **Intelligent Systems for Molecular Biology (proceedings in *Bioinformatics*)** · 级别 B · 相关 Track：Biomedical Informatics  
-> 收录 **38** 篇 · 范围：Proceedings papers (Bioinformatics Supplement 1) · 来源：[Crossref metadata (DOI links)](https://api.crossref.org/)
+# ISMB 2026
 
-[← 2026 年目录](README.md) · [← 首页](../README.md)
+Intelligent Systems for Molecular Biology (proceedings in *Bioinformatics*)
+
+**38 篇** · 6 个主题 · [Crossref metadata (DOI links)](https://api.crossref.org/) · [投稿方向](../docs/DEADLINES.md#ismb)
+
+> Proceedings papers (Bioinformatics Supplement 1)
 
 ## 目录
 
-- [Drug Discovery, Therapeutics & Treatment Planning｜药物发现、治疗与治疗规划](#drug) (4)
-- [Genomics, Omics & Cell Biology｜基因组、组学与细胞生物学](#omics) (28)
-- [Medical LLMs, Agents & Reasoning｜医学大语言模型、智能体与推理](#llm) (2)
-- [Clinical & Biomedical NLP｜临床与生物医学自然语言处理](#nlp) (1)
-- [Trustworthy & Robust AI: Fairness, Privacy, Generalization & Explainability｜可信与鲁棒AI：公平、隐私、泛化与可解释](#trust) (1)
-- [Diagnosis, Detection & Classification｜诊断、检测与分类](#diagnosis) (2)
+| 方向 | 主题与篇数 |
+| :--- | :--- |
+| 语言与基础模型 | [医学大模型与智能体 2](#llm) · [临床与生物医学 NLP 1](#nlp) |
+| 影像与诊断 | [诊断与检测 2](#diagnosis) |
+| 生物医学 | [组学与细胞生物学 28](#omics) · [药物发现与治疗 4](#drug) |
+| 通用方法 | [可信与鲁棒 AI 1](#trust) |
 
-<a id="drug"></a>
+<a id="llm"></a>
 
-## Drug Discovery, Therapeutics & Treatment Planning｜药物发现、治疗与治疗规划
+## 医学大语言模型、智能体与推理 · 2 篇
 
-- [A disentangled transformer-based transfer learning framework to predict patient drug response from tumor single-cell transcriptomics](https://doi.org/10.1093/bioinformatics/btag269)
-- [Bridging the phenotype-target gap for molecular generation via multi-objective reinforcement learning](https://doi.org/10.1093/bioinformatics/btag242)
-- [DiSPA: differential substructure-pathway attention for drug response prediction](https://doi.org/10.1093/bioinformatics/btag272)
-- [PU-GRAIL: residue-level graph learning for identifying protective bacterial antigens under positive-unlabeled supervision](https://doi.org/10.1093/bioinformatics/btag263)
+Medical LLMs, Agents & Reasoning
 
-[↑ 回到目录](#目录)
+- [AutoPCR: automated phenotype concept recognition by prompting](https://doi.org/10.1093/bioinformatics/btag304)
+- [KLaR: fusing knowledge graphs and language models for biomedical target discovery](https://doi.org/10.1093/bioinformatics/btag320)
+
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#llm)
+
+<a id="nlp"></a>
+
+## 临床与生物医学自然语言处理 · 1 篇
+
+Clinical & Biomedical NLP
+
+- [eGoT: enhanced graph-of-thoughts for multi-hop knowledge retrieval and hypothesis generation in biomedicine](https://doi.org/10.1093/bioinformatics/btag216)
+
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#nlp)
+
+<a id="diagnosis"></a>
+
+## 诊断、检测与分类 · 2 篇
+
+Diagnosis, Detection & Classification
+
+- [Inferring and evaluating network medicine-based disease modules with nextflow](https://doi.org/10.1093/bioinformatics/btag223)
+- [MOCDT: multi-cancer detection and tissue-of-origin classification via cfDNA multi-modal integration](https://doi.org/10.1093/bioinformatics/btag274)
+
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#diagnosis)
 
 <a id="omics"></a>
 
-## Genomics, Omics & Cell Biology｜基因组、组学与细胞生物学
+## 基因组、组学与细胞生物学 · 28 篇
+
+Genomics, Omics & Cell Biology
 
 - [A dependency-aware deep generative model for inferring RNA velocity from spatial transcriptomics](https://doi.org/10.1093/bioinformatics/btag270)
 - [Advancing proteomic discovery through optimized multi-stage scoring and deep learning-enhanced open search](https://doi.org/10.1093/bioinformatics/btag224)
@@ -58,38 +84,27 @@
 - [SIVA: diagonal integration of spatial multi-omics data via spatially informed variational autoencoders and anchor guidance](https://doi.org/10.1093/bioinformatics/btag247)
 - [VirBinn improves viral genome binning from metagenomic Hi-C through graph diffusion](https://doi.org/10.1093/bioinformatics/btag271)
 
-[↑ 回到目录](#目录)
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#omics)
 
-<a id="llm"></a>
+<a id="drug"></a>
 
-## Medical LLMs, Agents & Reasoning｜医学大语言模型、智能体与推理
+## 药物发现、治疗与治疗规划 · 4 篇
 
-- [AutoPCR: automated phenotype concept recognition by prompting](https://doi.org/10.1093/bioinformatics/btag304)
-- [KLaR: fusing knowledge graphs and language models for biomedical target discovery](https://doi.org/10.1093/bioinformatics/btag320)
+Drug Discovery, Therapeutics & Treatment Planning
 
-[↑ 回到目录](#目录)
+- [A disentangled transformer-based transfer learning framework to predict patient drug response from tumor single-cell transcriptomics](https://doi.org/10.1093/bioinformatics/btag269)
+- [Bridging the phenotype-target gap for molecular generation via multi-objective reinforcement learning](https://doi.org/10.1093/bioinformatics/btag242)
+- [DiSPA: differential substructure-pathway attention for drug response prediction](https://doi.org/10.1093/bioinformatics/btag272)
+- [PU-GRAIL: residue-level graph learning for identifying protective bacterial antigens under positive-unlabeled supervision](https://doi.org/10.1093/bioinformatics/btag263)
 
-<a id="nlp"></a>
-
-## Clinical & Biomedical NLP｜临床与生物医学自然语言处理
-
-- [eGoT: enhanced graph-of-thoughts for multi-hop knowledge retrieval and hypothesis generation in biomedicine](https://doi.org/10.1093/bioinformatics/btag216)
-
-[↑ 回到目录](#目录)
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#drug)
 
 <a id="trust"></a>
 
-## Trustworthy & Robust AI: Fairness, Privacy, Generalization & Explainability｜可信与鲁棒AI：公平、隐私、泛化与可解释
+## 可信与鲁棒AI：公平、隐私、泛化与可解释 · 1 篇
+
+Trustworthy & Robust AI: Fairness, Privacy, Generalization & Explainability
 
 - [NoisyFlow: differentially private optimal transport using neural networks for secure biomedical data sharing across multiple institutions](https://doi.org/10.1093/bioinformatics/btag239)
 
-[↑ 回到目录](#目录)
-
-<a id="diagnosis"></a>
-
-## Diagnosis, Detection & Classification｜诊断、检测与分类
-
-- [Inferring and evaluating network medicine-based disease modules with nextflow](https://doi.org/10.1093/bioinformatics/btag223)
-- [MOCDT: multi-cancer detection and tissue-of-origin classification via cfDNA multi-modal integration](https://doi.org/10.1093/bioinformatics/btag274)
-
-[↑ 回到目录](#目录)
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#trust)

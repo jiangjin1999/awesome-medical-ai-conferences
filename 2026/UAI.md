@@ -1,47 +1,59 @@
-# UAI 2026 · 医学 AI 论文
+[首页](../README.md) / [2026](README.md) / UAI　·　[UAI 2025](../2025/UAI.md)　·　[跨会议查找](../TOPICS.md)
 
-> **Conference on Uncertainty in Artificial Intelligence** · 级别 B · 相关 Track：Applications: Healthcare  
-> 收录 **6** 篇 · 范围：PMLR proceedings · 来源：[PMLR v337](https://proceedings.mlr.press/v337/)
+# UAI 2026
 
-[← 2026 年目录](README.md) · [← 首页](../README.md)
+Conference on Uncertainty in Artificial Intelligence
+
+**6 篇** · 4 个主题 · [PMLR v337](https://proceedings.mlr.press/v337/) · [投稿方向](../docs/DEADLINES.md#uai)
+
+> PMLR proceedings
 
 ## 目录
 
-- [Rehabilitation, Prosthetics & Assistive Technology｜康复、假肢与辅助技术](#rehab) (1)
-- [Public Health & Epidemiology｜公共卫生与流行病学](#publichealth) (2)
-- [Drug Discovery, Therapeutics & Treatment Planning｜药物发现、治疗与治疗规划](#drug) (2)
-- [EHR, Clinical Prediction & Decision Support｜电子病历、临床预测与决策支持](#ehr) (1)
+| 方向 | 主题与篇数 |
+| :--- | :--- |
+| 临床与健康 | [电子病历与决策支持 1](#ehr) · [公共卫生 2](#publichealth) |
+| 信号与机器人 | [康复与辅助技术 1](#rehab) |
+| 生物医学 | [药物发现与治疗 2](#drug) |
 
-<a id="rehab"></a>
+<a id="ehr"></a>
 
-## Rehabilitation, Prosthetics & Assistive Technology｜康复、假肢与辅助技术
+## 电子病历、临床预测与决策支持 · 1 篇
 
-- [ALIGN: Adversarial Learning for Generalizable Speech Neuroprosthesis](https://proceedings.mlr.press/v337/zhang26a.html)
+EHR, Clinical Prediction & Decision Support
 
-[↑ 回到目录](#目录)
+- [Overcoming Dependent Censoring in the Evaluation of Survival Models](https://proceedings.mlr.press/v337/lillelund26a.html)
+
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#ehr)
 
 <a id="publichealth"></a>
 
-## Public Health & Epidemiology｜公共卫生与流行病学
+## 公共卫生与流行病学 · 2 篇
+
+Public Health & Epidemiology
 
 - [Diagnosing Conformal Prediction Failures Under Distribution Shift: A COVID-19 Case Study](https://proceedings.mlr.press/v337/lee26g.html)
 - [EpiRDN: A Learnable Anisotropic Reaction-Diffusion Network for Epidemic Time Series Prediction](https://proceedings.mlr.press/v337/hevapathige26a.html)
 
-[↑ 回到目录](#目录)
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#publichealth)
+
+<a id="rehab"></a>
+
+## 康复、假肢与辅助技术 · 1 篇
+
+Rehabilitation, Prosthetics & Assistive Technology
+
+- [ALIGN: Adversarial Learning for Generalizable Speech Neuroprosthesis](https://proceedings.mlr.press/v337/zhang26a.html)
+
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#rehab)
 
 <a id="drug"></a>
 
-## Drug Discovery, Therapeutics & Treatment Planning｜药物发现、治疗与治疗规划
+## 药物发现、治疗与治疗规划 · 2 篇
+
+Drug Discovery, Therapeutics & Treatment Planning
 
 - [A Sequence-Graph Fusion Framework via BiMamba and Fourier-KAN for Interpretable Drug-Target Affinity Prediction](https://proceedings.mlr.press/v337/li26g.html)
 - [Prior-Fitted Functional Flows: In-Context Generative Models for Pharmacokinetics](https://proceedings.mlr.press/v337/ojeda26a.html)
 
-[↑ 回到目录](#目录)
-
-<a id="ehr"></a>
-
-## EHR, Clinical Prediction & Decision Support｜电子病历、临床预测与决策支持
-
-- [Overcoming Dependent Censoring in the Evaluation of Survival Models](https://proceedings.mlr.press/v337/lillelund26a.html)
-
-[↑ 回到目录](#目录)
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#drug)

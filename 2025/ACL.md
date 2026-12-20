@@ -1,165 +1,28 @@
-# ACL 2025 · 医学 AI 论文
+[首页](../README.md) / [2025](README.md) / ACL　·　[ACL 2026](../2026/ACL.md)　·　[跨会议查找](../TOPICS.md)
 
-> **Annual Meeting of the Association for Computational Linguistics** · 级别 A · 相关 Track：Clinical and Biomedical Applications  
-> 收录 **120** 篇 · 范围：Main (Long/Short) + Findings · 来源：[ACL Anthology](https://aclanthology.org/events/acl-2025/)
+# ACL 2025
 
-[← 2025 年目录](README.md) · [← 首页](../README.md)
+Annual Meeting of the Association for Computational Linguistics
+
+**120 篇** · 14 个主题 · [ACL Anthology](https://aclanthology.org/events/acl-2025/) · [投稿方向](../docs/DEADLINES.md#acl)
+
+> Main (Long/Short) + Findings
 
 ## 目录
 
-- [Medical Report Generation｜医学报告生成](#report) (8)
-- [Mental Health & Psychiatry｜心理健康与精神疾病](#mental) (25)
-- [Brain Decoding, BCI & Neural Signals｜脑解码、脑机接口与神经信号](#neuro) (1)
-- [Physiological Signals & Wearable Health｜生理信号与可穿戴健康](#signal) (4)
-- [Computational Pathology｜计算病理](#pathology) (1)
-- [Drug Discovery, Therapeutics & Treatment Planning｜药物发现、治疗与治疗规划](#drug) (5)
-- [Genomics, Omics & Cell Biology｜基因组、组学与细胞生物学](#omics) (4)
-- [EHR, Clinical Prediction & Decision Support｜电子病历、临床预测与决策支持](#ehr) (5)
-- [Image Synthesis, Generation & Augmentation｜图像合成、生成与数据增强](#synthesis) (4)
-- [Medical Vision-Language & Multimodal LLMs｜医学视觉-语言与多模态大模型](#vlm) (8)
-- [Medical LLMs, Agents & Reasoning｜医学大语言模型、智能体与推理](#llm) (37)
-- [Clinical & Biomedical NLP｜临床与生物医学自然语言处理](#nlp) (15)
-- [Foundation Models & Multimodal Representation Learning｜基础模型与多模态表征学习](#foundation) (1)
-- [Diagnosis, Detection & Classification｜诊断、检测与分类](#diagnosis) (2)
-
-<a id="report"></a>
-
-## Medical Report Generation｜医学报告生成
-
-- [Argus: Benchmarking and Enhancing Vision-Language Models for 3D Radiology Report Generation](https://aclanthology.org/2025.findings-acl.845/) `Findings`
-- [Automated Structured Radiology Report Generation](https://aclanthology.org/2025.acl-long.1301/)
-- [CSTRL: Context-Driven Sequential Transfer Learning for Abstractive Radiology Report Summarization](https://aclanthology.org/2025.findings-acl.1360/) `Findings`
-- [Look & Mark: Leveraging Radiologist Eye Fixations and Bounding boxes in Multimodal Large Language Models for Chest X-ray Report Generation](https://aclanthology.org/2025.findings-acl.909/) `Findings`
-- [MEIT: Multimodal Electrocardiogram Instruction Tuning on Large Language Models for Report Generation](https://aclanthology.org/2025.findings-acl.749/) `Findings`
-- [Online Iterative Self-Alignment for Radiology Report Generation](https://aclanthology.org/2025.acl-long.1348/)
-- [RADAR: Enhancing Radiology Report Generation with Supplementary Knowledge Injection](https://aclanthology.org/2025.acl-long.1279/)
-- [The Impact of Auxiliary Patient Data on Automated Chest X-Ray Report Generation and How to Incorporate It](https://aclanthology.org/2025.acl-long.9/)
-
-[↑ 回到目录](#目录)
-
-<a id="mental"></a>
-
-## Mental Health & Psychiatry｜心理健康与精神疾病
-
-- [A Fully Generative Motivational Interviewing Counsellor Chatbot for Moving Smokers Towards the Decision to Quit](https://aclanthology.org/2025.findings-acl.1283/) `Findings`
-- [A Survey of Large Language Models in Psychotherapy: Current Landscape and Future Directions](https://aclanthology.org/2025.findings-acl.385/) `Findings`
-- [Are LLMs effective psychological assessors? Leveraging adaptive RAG for interpretable mental health screening through psychometric practice](https://aclanthology.org/2025.acl-long.440/)
-- [AUTALIC: A Dataset for Anti-AUTistic Ableist Language In Context](https://aclanthology.org/2025.acl-long.1022/)
-- [CAMI: A Counselor Agent Supporting Motivational Interviewing through State Inference and Topic Exploration](https://aclanthology.org/2025.acl-long.1024/)
-- [Can You Share Your Story? Modeling Clients’ Metacognition and Openness for LLM Therapist Evaluation](https://aclanthology.org/2025.findings-acl.1332/) `Findings`
-- [Consistent Client Simulation for Motivational Interviewing-based Counseling](https://aclanthology.org/2025.acl-long.1021/)
-- [Dialogue Systems for Emotional Support via Value Reinforcement](https://aclanthology.org/2025.acl-long.1395/)
-- [Does Rationale Quality Matter? Enhancing Mental Disorder Detection via Selective Reasoning Distillation](https://aclanthology.org/2025.findings-acl.1119/) `Findings`
-- [Eeyore: Realistic Depression Simulation via Expert-in-the-Loop Supervised and Preference Optimization](https://aclanthology.org/2025.findings-acl.707/) `Findings`
-- [Explainable Depression Detection in Clinical Interviews with Personalized Retrieval-Augmented Generation](https://aclanthology.org/2025.findings-acl.517/) `Findings`
-- [Exploring the Role of Mental Health Conversational Agents in Training Medical Students and Professionals: A Systematic Literature Review](https://aclanthology.org/2025.findings-acl.1069/) `Findings`
-- [Hanging in the Balance: Pivotal Moments in Crisis Counseling Conversations](https://aclanthology.org/2025.acl-long.1440/)
-- [If Eleanor Rigby Had Met ChatGPT: A Study on Loneliness in a Post-LLM World](https://aclanthology.org/2025.acl-long.976/)
-- [IntentionESC: An Intention-Centered Framework for Enhancing Emotional Support in Dialogue Systems](https://aclanthology.org/2025.findings-acl.1358/) `Findings`
-- [Just a Scratch: Enhancing LLM Capabilities for Self-harm Detection through Intent Differentiation and Emoji Interpretation](https://aclanthology.org/2025.acl-long.1330/)
-- [KokoroChat: A Japanese Psychological Counseling Dialogue Dataset Collected via Role-Playing by Trained Counselors](https://aclanthology.org/2025.acl-long.608/)
-- [MAGI: Multi-Agent Guided Interview for Psychiatric Assessment](https://aclanthology.org/2025.findings-acl.1278/) `Findings`
-- [Predicting Depression in Screening Interviews from Interactive Multi-Theme Collaboration](https://aclanthology.org/2025.findings-acl.1181/) `Findings`
-- [ProMind-LLM: Proactive Mental Health Care via Causal Reasoning with Sensor Data](https://aclanthology.org/2025.findings-acl.1033/) `Findings`
-- [PsyDial: A Large-scale Long-term Conversational Dataset for Mental Health Support](https://aclanthology.org/2025.acl-long.1049/)
-- [PsyDT: Using LLMs to Construct the Digital Twin of Psychological Counselor with Personalized Counseling Style for Psychological Counseling](https://aclanthology.org/2025.acl-long.55/)
-- [SpeechT-RAG: Reliable Depression Detection in LLMs with Retrieval-Augmented Generation Using Speech Timing Information](https://aclanthology.org/2025.findings-acl.521/) `Findings`
-- [Tracking Life’s Ups and Downs: Mining Life Events from Social Media Posts for Mental Health Analysis](https://aclanthology.org/2025.acl-long.345/)
-- [What is Stigma Attributed to? A Theory-Grounded, Expert-Annotated Interview Corpus for Demystifying Mental-Health Stigma](https://aclanthology.org/2025.acl-long.272/)
-
-[↑ 回到目录](#目录)
-
-<a id="neuro"></a>
-
-## Brain Decoding, BCI & Neural Signals｜脑解码、脑机接口与神经信号
-
-- [BrainECHO: Semantic Brain Signal Decoding through Vector-Quantized Spectrogram Reconstruction for Whisper-Enhanced Text Generation](https://aclanthology.org/2025.findings-acl.142/) `Findings`
-
-[↑ 回到目录](#目录)
-
-<a id="signal"></a>
-
-## Physiological Signals & Wearable Health｜生理信号与可穿戴健康
-
-- [Automated main concept generation for narrative discourse assessment in aphasia](https://aclanthology.org/2025.findings-acl.1255/) `Findings`
-- [EMGLLM: Data-to-Text Alignment for Electromyogram Diagnosis Generation with Medical Numerical Data Encoding](https://aclanthology.org/2025.findings-acl.1050/) `Findings`
-- [Mitigating Confounding in Speech-Based Dementia Detection through Weight Masking](https://aclanthology.org/2025.acl-long.514/)
-- [Sleepless Nights, Sugary Days: Creating Synthetic Users with Health Conditions for Realistic Coaching Agent Interactions](https://aclanthology.org/2025.findings-acl.729/) `Findings`
-
-[↑ 回到目录](#目录)
-
-<a id="pathology"></a>
-
-## Computational Pathology｜计算病理
-
-- [EAGLE: Expert-Guided Self-Enhancement for Preference Alignment in Pathology Large Vision-Language Model](https://aclanthology.org/2025.acl-long.711/)
-
-[↑ 回到目录](#目录)
-
-<a id="drug"></a>
-
-## Drug Discovery, Therapeutics & Treatment Planning｜药物发现、治疗与治疗规划
-
-- [EC-RAFT: Automated Generation of Clinical Trial Eligibility Criteria through Retrieval-Augmented Fine-Tuning](https://aclanthology.org/2025.findings-acl.491/) `Findings`
-- [PKAG-DDI: Pairwise Knowledge-Augmented Language Model for Drug-Drug Interaction Event Text Generation](https://aclanthology.org/2025.acl-long.539/)
-- [Retrieve to Explain: Evidence-driven Predictions for Explainable Drug Target Identification](https://aclanthology.org/2025.acl-long.167/)
-- [RL-Guider: Leveraging Historical Decisions and Feedback for Drug Editing with Large Language Models](https://aclanthology.org/2025.findings-acl.680/) `Findings`
-- [SECRET: Semi-supervised Clinical Trial Document Similarity Search](https://aclanthology.org/2025.acl-long.264/)
-
-[↑ 回到目录](#目录)
-
-<a id="omics"></a>
-
-## Genomics, Omics & Cell Biology｜基因组、组学与细胞生物学
-
-- [A Survey on Foundation Language Models for Single-cell Biology](https://aclanthology.org/2025.acl-long.26/)
-- [GRNFormer: A Biologically-Guided Framework for Integrating Gene Regulatory Networks into RNA Foundation Models](https://aclanthology.org/2025.findings-acl.196/) `Findings`
-- [Identifying Cellular Niches in Spatial Transcriptomics: An Investigation into the Capabilities of Large Language Models](https://aclanthology.org/2025.acl-long.455/)
-- [scRAG: Hybrid Retrieval-Augmented Generation for LLM-based Cross-Tissue Single-Cell Annotation](https://aclanthology.org/2025.findings-acl.53/) `Findings`
-
-[↑ 回到目录](#目录)
-
-<a id="ehr"></a>
-
-## EHR, Clinical Prediction & Decision Support｜电子病历、临床预测与决策支持
-
-- [CTPD: Cross-Modal Temporal Pattern Discovery for Enhanced Multimodal Electronic Health Records Analysis](https://aclanthology.org/2025.findings-acl.352/) `Findings`
-- [DiaLLMs: EHR-Enhanced Clinical Conversational System for Clinical Test Recommendation and Diagnosis Prediction](https://aclanthology.org/2025.findings-acl.1313/) `Findings`
-- [EMRs2CSP : Mining Clinical Status Pathway from Electronic Medical Records](https://aclanthology.org/2025.findings-acl.886/) `Findings`
-- [MMXU: A Multi-Modal and Multi-X-ray Understanding Dataset for Disease Progression](https://aclanthology.org/2025.findings-acl.508/) `Findings`
-- [ProMedTS: A Self-Supervised, Prompt-Guided Multimodal Approach for Integrating Medical Text and Time Series](https://aclanthology.org/2025.findings-acl.308/) `Findings`
-
-[↑ 回到目录](#目录)
-
-<a id="synthesis"></a>
-
-## Image Synthesis, Generation & Augmentation｜图像合成、生成与数据增强
-
-- [A Modular Approach for Clinical SLMs Driven by Synthetic Data with Pre-Instruction Tuning, Model Merging, and Clinical-Tasks Alignment](https://aclanthology.org/2025.acl-long.950/)
-- [Can Medical Vision-Language Pre-training Succeed with Purely Synthetic Data?](https://aclanthology.org/2025.findings-acl.843/) `Findings`
-- [Enhancing Medical Dialogue Generation through Knowledge Refinement and Dynamic Prompt Adjustment](https://aclanthology.org/2025.findings-acl.1320/) `Findings`
-- [Learning from Negative Samples in Biomedical Generative Entity Linking](https://aclanthology.org/2025.findings-acl.558/) `Findings`
-
-[↑ 回到目录](#目录)
-
-<a id="vlm"></a>
-
-## Medical Vision-Language & Multimodal LLMs｜医学视觉-语言与多模态大模型
-
-- [Asclepius: A Spectrum Evaluation Benchmark for Medical Multi-Modal Large Language Models](https://aclanthology.org/2025.acl-long.1178/)
-- [Can We Trust AI Doctors? A Survey of Medical Hallucination in Large Language and Large Vision-Language Models](https://aclanthology.org/2025.findings-acl.350/) `Findings`
-- [Exploring Compositional Generalization of Multimodal LLMs for Medical Imaging](https://aclanthology.org/2025.acl-long.639/)
-- [Focus on What Matters: Enhancing Medical Vision-Language Models with Automatic Attention Alignment Tuning](https://aclanthology.org/2025.acl-long.460/)
-- [HSCR: Hierarchical Self-Contrastive Rewarding for Aligning Medical Vision Language Models](https://aclanthology.org/2025.acl-long.679/)
-- [Improving Medical Large Vision-Language Models with Abnormal-Aware Feedback](https://aclanthology.org/2025.acl-long.636/)
-- [Towards Omni-RAG: Comprehensive Retrieval-Augmented Generation for Large Language Models in Medical Applications](https://aclanthology.org/2025.acl-long.742/)
-- [Worse than Random? An Embarrassingly Simple Probing Evaluation of Large Multimodal Models in Medical VQA](https://aclanthology.org/2025.findings-acl.981/) `Findings`
-
-[↑ 回到目录](#目录)
+| 方向 | 主题与篇数 |
+| :--- | :--- |
+| 语言与基础模型 | [医学大模型与智能体 37](#llm) · [医学视觉语言模型 8](#vlm) · [医学报告生成 8](#report) · [临床与生物医学 NLP 15](#nlp) · [基础模型与表征学习 1](#foundation) |
+| 影像与诊断 | [诊断与检测 2](#diagnosis) · [计算病理 1](#pathology) · [图像生成 4](#synthesis) |
+| 临床与健康 | [电子病历与决策支持 5](#ehr) · [心理健康 25](#mental) |
+| 信号与机器人 | [脑机接口与神经信号 1](#neuro) · [生理信号与可穿戴设备 4](#signal) |
+| 生物医学 | [组学与细胞生物学 4](#omics) · [药物发现与治疗 5](#drug) |
 
 <a id="llm"></a>
 
-## Medical LLMs, Agents & Reasoning｜医学大语言模型、智能体与推理
+## 医学大语言模型、智能体与推理 · 37 篇
+
+Medical LLMs, Agents & Reasoning
 
 - [A General Knowledge Injection Framework for ICD Coding](https://aclanthology.org/2025.findings-acl.374/) `Findings`
 - [A Survey of LLM-based Agents in Medicine: How far are we from Baymax?](https://aclanthology.org/2025.findings-acl.539/) `Findings`
@@ -199,11 +62,47 @@
 - [Towards Medical Complex Reasoning with LLMs through Medical Verifiable Problems](https://aclanthology.org/2025.findings-acl.751/) `Findings`
 - [VITAL: A New Dataset for Benchmarking Pluralistic Alignment in Healthcare](https://aclanthology.org/2025.acl-long.1119/)
 
-[↑ 回到目录](#目录)
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#llm)
+
+<a id="vlm"></a>
+
+## 医学视觉-语言与多模态大模型 · 8 篇
+
+Medical Vision-Language & Multimodal LLMs
+
+- [Asclepius: A Spectrum Evaluation Benchmark for Medical Multi-Modal Large Language Models](https://aclanthology.org/2025.acl-long.1178/)
+- [Can We Trust AI Doctors? A Survey of Medical Hallucination in Large Language and Large Vision-Language Models](https://aclanthology.org/2025.findings-acl.350/) `Findings`
+- [Exploring Compositional Generalization of Multimodal LLMs for Medical Imaging](https://aclanthology.org/2025.acl-long.639/)
+- [Focus on What Matters: Enhancing Medical Vision-Language Models with Automatic Attention Alignment Tuning](https://aclanthology.org/2025.acl-long.460/)
+- [HSCR: Hierarchical Self-Contrastive Rewarding for Aligning Medical Vision Language Models](https://aclanthology.org/2025.acl-long.679/)
+- [Improving Medical Large Vision-Language Models with Abnormal-Aware Feedback](https://aclanthology.org/2025.acl-long.636/)
+- [Towards Omni-RAG: Comprehensive Retrieval-Augmented Generation for Large Language Models in Medical Applications](https://aclanthology.org/2025.acl-long.742/)
+- [Worse than Random? An Embarrassingly Simple Probing Evaluation of Large Multimodal Models in Medical VQA](https://aclanthology.org/2025.findings-acl.981/) `Findings`
+
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#vlm)
+
+<a id="report"></a>
+
+## 医学报告生成 · 8 篇
+
+Medical Report Generation
+
+- [Argus: Benchmarking and Enhancing Vision-Language Models for 3D Radiology Report Generation](https://aclanthology.org/2025.findings-acl.845/) `Findings`
+- [Automated Structured Radiology Report Generation](https://aclanthology.org/2025.acl-long.1301/)
+- [CSTRL: Context-Driven Sequential Transfer Learning for Abstractive Radiology Report Summarization](https://aclanthology.org/2025.findings-acl.1360/) `Findings`
+- [Look & Mark: Leveraging Radiologist Eye Fixations and Bounding boxes in Multimodal Large Language Models for Chest X-ray Report Generation](https://aclanthology.org/2025.findings-acl.909/) `Findings`
+- [MEIT: Multimodal Electrocardiogram Instruction Tuning on Large Language Models for Report Generation](https://aclanthology.org/2025.findings-acl.749/) `Findings`
+- [Online Iterative Self-Alignment for Radiology Report Generation](https://aclanthology.org/2025.acl-long.1348/)
+- [RADAR: Enhancing Radiology Report Generation with Supplementary Knowledge Injection](https://aclanthology.org/2025.acl-long.1279/)
+- [The Impact of Auxiliary Patient Data on Automated Chest X-Ray Report Generation and How to Incorporate It](https://aclanthology.org/2025.acl-long.9/)
+
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#report)
 
 <a id="nlp"></a>
 
-## Clinical & Biomedical NLP｜临床与生物医学自然语言处理
+## 临床与生物医学自然语言处理 · 15 篇
+
+Clinical & Biomedical NLP
 
 - [Adverse Event Extraction from Discharge Summaries: A New Dataset, Annotation Scheme, and Initial Findings](https://aclanthology.org/2025.acl-long.1386/)
 - [Aligning AI Research with the Needs of Clinical Coding Workflows: Eight Recommendations Based on US Data Analysis and Critical Review](https://aclanthology.org/2025.acl-long.45/)
@@ -221,21 +120,146 @@
 - [uMedSum: A Unified Framework for Clinical Abstractive Summarization](https://aclanthology.org/2025.acl-long.134/)
 - [Utilizing Semantic Textual Similarity for Clinical Survey Data Feature Selection](https://aclanthology.org/2025.findings-acl.27/) `Findings`
 
-[↑ 回到目录](#目录)
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#nlp)
 
 <a id="foundation"></a>
 
-## Foundation Models & Multimodal Representation Learning｜基础模型与多模态表征学习
+## 基础模型与多模态表征学习 · 1 篇
+
+Foundation Models & Multimodal Representation Learning
 
 - [Delta-KNN: Improving Demonstration Selection in In-Context Learning for Alzheimer’s Disease Detection](https://aclanthology.org/2025.acl-long.1253/)
 
-[↑ 回到目录](#目录)
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#foundation)
 
 <a id="diagnosis"></a>
 
-## Diagnosis, Detection & Classification｜诊断、检测与分类
+## 诊断、检测与分类 · 2 篇
+
+Diagnosis, Detection & Classification
 
 - [Libra: Leveraging Temporal Images for Biomedical Radiology Analysis](https://aclanthology.org/2025.findings-acl.888/) `Findings`
 - [Pattern Recognition or Medical Knowledge? The Problem with Multiple-Choice Questions in Medicine](https://aclanthology.org/2025.acl-long.266/)
 
-[↑ 回到目录](#目录)
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#diagnosis)
+
+<a id="pathology"></a>
+
+## 计算病理 · 1 篇
+
+Computational Pathology
+
+- [EAGLE: Expert-Guided Self-Enhancement for Preference Alignment in Pathology Large Vision-Language Model](https://aclanthology.org/2025.acl-long.711/)
+
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#pathology)
+
+<a id="synthesis"></a>
+
+## 图像合成、生成与数据增强 · 4 篇
+
+Image Synthesis, Generation & Augmentation
+
+- [A Modular Approach for Clinical SLMs Driven by Synthetic Data with Pre-Instruction Tuning, Model Merging, and Clinical-Tasks Alignment](https://aclanthology.org/2025.acl-long.950/)
+- [Can Medical Vision-Language Pre-training Succeed with Purely Synthetic Data?](https://aclanthology.org/2025.findings-acl.843/) `Findings`
+- [Enhancing Medical Dialogue Generation through Knowledge Refinement and Dynamic Prompt Adjustment](https://aclanthology.org/2025.findings-acl.1320/) `Findings`
+- [Learning from Negative Samples in Biomedical Generative Entity Linking](https://aclanthology.org/2025.findings-acl.558/) `Findings`
+
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#synthesis)
+
+<a id="ehr"></a>
+
+## 电子病历、临床预测与决策支持 · 5 篇
+
+EHR, Clinical Prediction & Decision Support
+
+- [CTPD: Cross-Modal Temporal Pattern Discovery for Enhanced Multimodal Electronic Health Records Analysis](https://aclanthology.org/2025.findings-acl.352/) `Findings`
+- [DiaLLMs: EHR-Enhanced Clinical Conversational System for Clinical Test Recommendation and Diagnosis Prediction](https://aclanthology.org/2025.findings-acl.1313/) `Findings`
+- [EMRs2CSP : Mining Clinical Status Pathway from Electronic Medical Records](https://aclanthology.org/2025.findings-acl.886/) `Findings`
+- [MMXU: A Multi-Modal and Multi-X-ray Understanding Dataset for Disease Progression](https://aclanthology.org/2025.findings-acl.508/) `Findings`
+- [ProMedTS: A Self-Supervised, Prompt-Guided Multimodal Approach for Integrating Medical Text and Time Series](https://aclanthology.org/2025.findings-acl.308/) `Findings`
+
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#ehr)
+
+<a id="mental"></a>
+
+## 心理健康与精神疾病 · 25 篇
+
+Mental Health & Psychiatry
+
+- [A Fully Generative Motivational Interviewing Counsellor Chatbot for Moving Smokers Towards the Decision to Quit](https://aclanthology.org/2025.findings-acl.1283/) `Findings`
+- [A Survey of Large Language Models in Psychotherapy: Current Landscape and Future Directions](https://aclanthology.org/2025.findings-acl.385/) `Findings`
+- [Are LLMs effective psychological assessors? Leveraging adaptive RAG for interpretable mental health screening through psychometric practice](https://aclanthology.org/2025.acl-long.440/)
+- [AUTALIC: A Dataset for Anti-AUTistic Ableist Language In Context](https://aclanthology.org/2025.acl-long.1022/)
+- [CAMI: A Counselor Agent Supporting Motivational Interviewing through State Inference and Topic Exploration](https://aclanthology.org/2025.acl-long.1024/)
+- [Can You Share Your Story? Modeling Clients’ Metacognition and Openness for LLM Therapist Evaluation](https://aclanthology.org/2025.findings-acl.1332/) `Findings`
+- [Consistent Client Simulation for Motivational Interviewing-based Counseling](https://aclanthology.org/2025.acl-long.1021/)
+- [Dialogue Systems for Emotional Support via Value Reinforcement](https://aclanthology.org/2025.acl-long.1395/)
+- [Does Rationale Quality Matter? Enhancing Mental Disorder Detection via Selective Reasoning Distillation](https://aclanthology.org/2025.findings-acl.1119/) `Findings`
+- [Eeyore: Realistic Depression Simulation via Expert-in-the-Loop Supervised and Preference Optimization](https://aclanthology.org/2025.findings-acl.707/) `Findings`
+- [Explainable Depression Detection in Clinical Interviews with Personalized Retrieval-Augmented Generation](https://aclanthology.org/2025.findings-acl.517/) `Findings`
+- [Exploring the Role of Mental Health Conversational Agents in Training Medical Students and Professionals: A Systematic Literature Review](https://aclanthology.org/2025.findings-acl.1069/) `Findings`
+- [Hanging in the Balance: Pivotal Moments in Crisis Counseling Conversations](https://aclanthology.org/2025.acl-long.1440/)
+- [If Eleanor Rigby Had Met ChatGPT: A Study on Loneliness in a Post-LLM World](https://aclanthology.org/2025.acl-long.976/)
+- [IntentionESC: An Intention-Centered Framework for Enhancing Emotional Support in Dialogue Systems](https://aclanthology.org/2025.findings-acl.1358/) `Findings`
+- [Just a Scratch: Enhancing LLM Capabilities for Self-harm Detection through Intent Differentiation and Emoji Interpretation](https://aclanthology.org/2025.acl-long.1330/)
+- [KokoroChat: A Japanese Psychological Counseling Dialogue Dataset Collected via Role-Playing by Trained Counselors](https://aclanthology.org/2025.acl-long.608/)
+- [MAGI: Multi-Agent Guided Interview for Psychiatric Assessment](https://aclanthology.org/2025.findings-acl.1278/) `Findings`
+- [Predicting Depression in Screening Interviews from Interactive Multi-Theme Collaboration](https://aclanthology.org/2025.findings-acl.1181/) `Findings`
+- [ProMind-LLM: Proactive Mental Health Care via Causal Reasoning with Sensor Data](https://aclanthology.org/2025.findings-acl.1033/) `Findings`
+- [PsyDial: A Large-scale Long-term Conversational Dataset for Mental Health Support](https://aclanthology.org/2025.acl-long.1049/)
+- [PsyDT: Using LLMs to Construct the Digital Twin of Psychological Counselor with Personalized Counseling Style for Psychological Counseling](https://aclanthology.org/2025.acl-long.55/)
+- [SpeechT-RAG: Reliable Depression Detection in LLMs with Retrieval-Augmented Generation Using Speech Timing Information](https://aclanthology.org/2025.findings-acl.521/) `Findings`
+- [Tracking Life’s Ups and Downs: Mining Life Events from Social Media Posts for Mental Health Analysis](https://aclanthology.org/2025.acl-long.345/)
+- [What is Stigma Attributed to? A Theory-Grounded, Expert-Annotated Interview Corpus for Demystifying Mental-Health Stigma](https://aclanthology.org/2025.acl-long.272/)
+
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#mental)
+
+<a id="neuro"></a>
+
+## 脑解码、脑机接口与神经信号 · 1 篇
+
+Brain Decoding, BCI & Neural Signals
+
+- [BrainECHO: Semantic Brain Signal Decoding through Vector-Quantized Spectrogram Reconstruction for Whisper-Enhanced Text Generation](https://aclanthology.org/2025.findings-acl.142/) `Findings`
+
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#neuro)
+
+<a id="signal"></a>
+
+## 生理信号与可穿戴健康 · 4 篇
+
+Physiological Signals & Wearable Health
+
+- [Automated main concept generation for narrative discourse assessment in aphasia](https://aclanthology.org/2025.findings-acl.1255/) `Findings`
+- [EMGLLM: Data-to-Text Alignment for Electromyogram Diagnosis Generation with Medical Numerical Data Encoding](https://aclanthology.org/2025.findings-acl.1050/) `Findings`
+- [Mitigating Confounding in Speech-Based Dementia Detection through Weight Masking](https://aclanthology.org/2025.acl-long.514/)
+- [Sleepless Nights, Sugary Days: Creating Synthetic Users with Health Conditions for Realistic Coaching Agent Interactions](https://aclanthology.org/2025.findings-acl.729/) `Findings`
+
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#signal)
+
+<a id="omics"></a>
+
+## 基因组、组学与细胞生物学 · 4 篇
+
+Genomics, Omics & Cell Biology
+
+- [A Survey on Foundation Language Models for Single-cell Biology](https://aclanthology.org/2025.acl-long.26/)
+- [GRNFormer: A Biologically-Guided Framework for Integrating Gene Regulatory Networks into RNA Foundation Models](https://aclanthology.org/2025.findings-acl.196/) `Findings`
+- [Identifying Cellular Niches in Spatial Transcriptomics: An Investigation into the Capabilities of Large Language Models](https://aclanthology.org/2025.acl-long.455/)
+- [scRAG: Hybrid Retrieval-Augmented Generation for LLM-based Cross-Tissue Single-Cell Annotation](https://aclanthology.org/2025.findings-acl.53/) `Findings`
+
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#omics)
+
+<a id="drug"></a>
+
+## 药物发现、治疗与治疗规划 · 5 篇
+
+Drug Discovery, Therapeutics & Treatment Planning
+
+- [EC-RAFT: Automated Generation of Clinical Trial Eligibility Criteria through Retrieval-Augmented Fine-Tuning](https://aclanthology.org/2025.findings-acl.491/) `Findings`
+- [PKAG-DDI: Pairwise Knowledge-Augmented Language Model for Drug-Drug Interaction Event Text Generation](https://aclanthology.org/2025.acl-long.539/)
+- [Retrieve to Explain: Evidence-driven Predictions for Explainable Drug Target Identification](https://aclanthology.org/2025.acl-long.167/)
+- [RL-Guider: Leveraging Historical Decisions and Feedback for Drug Editing with Large Language Models](https://aclanthology.org/2025.findings-acl.680/) `Findings`
+- [SECRET: Semi-supervised Clinical Trial Document Similarity Search](https://aclanthology.org/2025.acl-long.264/)
+
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#drug)

@@ -1,34 +1,100 @@
-# ICRA 2026 · 医学 AI 论文
+[首页](../README.md) / [2026](README.md) / ICRA　·　[ICRA 2025](../2025/ICRA.md)　·　[跨会议查找](../TOPICS.md)
 
-> **IEEE International Conference on Robotics and Automation** · 级别 B · 相关 Track：Medical Robots and Systems; Surgical Robotics  
-> 收录 **104** 篇 · 范围：IEEE proceedings · 来源：[Crossref metadata (DOI links)](https://api.crossref.org/)
+# ICRA 2026
 
-[← 2026 年目录](README.md) · [← 首页](../README.md)
+IEEE International Conference on Robotics and Automation
+
+**104 篇** · 8 个主题 · [Crossref metadata (DOI links)](https://api.crossref.org/) · [投稿方向](../docs/DEADLINES.md#icra)
+
+> IEEE proceedings
 
 ## 目录
 
-- [Mental Health & Psychiatry｜心理健康与精神疾病](#mental) (3)
-- [Surgery, Endoscopy & Interventional Robotics｜手术、内镜与介入机器人](#surgery) (60)
-- [Rehabilitation, Prosthetics & Assistive Technology｜康复、假肢与辅助技术](#rehab) (25)
-- [Brain Decoding, BCI & Neural Signals｜脑解码、脑机接口与神经信号](#neuro) (5)
-- [Physiological Signals & Wearable Health｜生理信号与可穿戴健康](#signal) (2)
-- [Clinical & Biomedical NLP｜临床与生物医学自然语言处理](#nlp) (2)
-- [Shape Modeling, Atlases & Digital Twins｜形状建模、图谱与数字孪生](#shape) (2)
-- [Diagnosis, Detection & Classification｜诊断、检测与分类](#diagnosis) (5)
+| 方向 | 主题与篇数 |
+| :--- | :--- |
+| 语言与基础模型 | [临床与生物医学 NLP 2](#nlp) |
+| 影像与诊断 | [诊断与检测 5](#diagnosis) · [形状建模与数字孪生 2](#shape) |
+| 临床与健康 | [心理健康 3](#mental) |
+| 信号与机器人 | [脑机接口与神经信号 5](#neuro) · [生理信号与可穿戴设备 2](#signal) · [手术与介入机器人 60](#surgery) · [康复与辅助技术 25](#rehab) |
+
+<a id="nlp"></a>
+
+## 临床与生物医学自然语言处理 · 2 篇
+
+Clinical & Biomedical NLP
+
+- [3DME: Dual-Branch Encoder with Progressive Masking for 3D Medical Foundation Encoding Model](https://doi.org/10.1109/icra57385.2026.11696740)
+- [Robotic Relay of Free-Space Optical Beams for Medical Applications](https://doi.org/10.1109/icra57385.2026.11697376)
+
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#nlp)
+
+<a id="diagnosis"></a>
+
+## 诊断、检测与分类 · 5 篇
+
+Diagnosis, Detection & Classification
+
+- [Automated retinal photocoagulation using instrument-integrated OCT and laser pattern mapping](https://doi.org/10.1109/icra57385.2026.11696171)
+- [Measurement and Potential Field-Based Patient Modelling for Model-Mediated Tele-ultrasound](https://doi.org/10.1109/icra57385.2026.11697123)
+- [Model Predictive Control with Reference Learning for Soft Robotic Intracranial Pressure Waveform Modulation](https://doi.org/10.1109/icra57385.2026.11697132)
+- [Motion-Specific Battery Health Assessment for Quadrotors Using High-Fidelity Battery Models](https://doi.org/10.1109/icra57385.2026.11696018)
+- [Real-Time Model Predictive Control of Nonlinear Coupled Joints Using MPPI: Application to Humanoid Ankle Joints](https://doi.org/10.1109/icra57385.2026.11696094)
+
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#diagnosis)
+
+<a id="shape"></a>
+
+## 形状建模、图谱与数字孪生 · 2 篇
+
+Shape Modeling, Atlases & Digital Twins
+
+- [Gravity-Assisted Shape-Locking Articulated Discrete Serial Robot for Ceiling-Mounted Manipulation in Patient Care](https://doi.org/10.1109/icra57385.2026.11695906)
+- [UltraHiT: A Hierarchical Transformer Architecture for Generalizable Internal Carotid Artery Robotic Ultrasonography](https://doi.org/10.1109/icra57385.2026.11695695)
+
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#shape)
 
 <a id="mental"></a>
 
-## Mental Health & Psychiatry｜心理健康与精神疾病
+## 心理健康与精神疾病 · 3 篇
+
+Mental Health & Psychiatry
 
 - [A Multisensory Neurofeedback–Based Immersive BCI Paradigm for Emotion Regulation](https://doi.org/10.1109/icra57385.2026.11696081)
 - [Learning a Shape-adaptive Assist-as-needed Rehabilitation Policy from Therapist-informed Input](https://doi.org/10.1109/icra57385.2026.11696234)
 - [Learning Therapist Policy from Therapist-Exoskeleton-Patient Interaction](https://doi.org/10.1109/icra57385.2026.11696005)
 
-[↑ 回到目录](#目录)
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#mental)
+
+<a id="neuro"></a>
+
+## 脑解码、脑机接口与神经信号 · 5 篇
+
+Brain Decoding, BCI & Neural Signals
+
+- [A Spatiotemporal Brain Activity Visualization and Assessment Framework for Human-Robot Cognitive Interaction Training](https://doi.org/10.1109/icra57385.2026.11696922)
+- [Complete Multi-Domain Decoupled Fusion Model for EEG-based Person Identification](https://doi.org/10.1109/icra57385.2026.11695824)
+- [EEG-Driven Intention Decoding: Offline Deep Learning Benchmarking on a Robotic Rover](https://doi.org/10.1109/icra57385.2026.11696100)
+- [Robotic Grasping and Placement Controlled by EEG-Based Hybrid Visual and Motor Imagery](https://doi.org/10.1109/icra57385.2026.11697488)
+- [Self-Supervised Consistency Enhanced Disentangled Learning for Neural Decoding Generalization in Brain-Machine Interfaces](https://doi.org/10.1109/icra57385.2026.11697379)
+
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#neuro)
+
+<a id="signal"></a>
+
+## 生理信号与可穿戴健康 · 2 篇
+
+Physiological Signals & Wearable Health
+
+- [A Modular, Wireless and Wearable Biosignal Acquisition Platform](https://doi.org/10.1109/icra57385.2026.11696147)
+- [MS-rPPG: Multi-spectral State Space Model for Remote Photoplethysmography in Driver Monitoring Systems](https://doi.org/10.1109/icra57385.2026.11695785)
+
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#signal)
 
 <a id="surgery"></a>
 
-## Surgery, Endoscopy & Interventional Robotics｜手术、内镜与介入机器人
+## 手术、内镜与介入机器人 · 60 篇
+
+Surgery, Endoscopy & Interventional Robotics
 
 - [A Model-Based Framework for Assessing Operator Performance in Navigational Bronchoscopy](https://doi.org/10.1109/icra57385.2026.11696817)
 - [A Path Planning Strategy for Robotic Bronchoscopic Multi-sample Biopsy](https://doi.org/10.1109/icra57385.2026.11697277)
@@ -91,11 +157,13 @@
 - [Unified Magnetic 5-DoF Localization Framework for Capsule Robots via PMMN-DBO: From Single- to Multi-Robot Scenarios with Real-Time Control–Localization Co-Design](https://doi.org/10.1109/icra57385.2026.11696063)
 - [Vision-Based Reasoning with Topology-Encoded Graphs for Anatomical Path Disambiguation in Robot-Assisted Endovascular Navigation](https://doi.org/10.1109/icra57385.2026.11697225)
 
-[↑ 回到目录](#目录)
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#surgery)
 
 <a id="rehab"></a>
 
-## Rehabilitation, Prosthetics & Assistive Technology｜康复、假肢与辅助技术
+## 康复、假肢与辅助技术 · 25 篇
+
+Rehabilitation, Prosthetics & Assistive Technology
 
 - [A Lightweight Agentic Multimodal Framework for Scene Understanding in Healthcare Robotics](https://doi.org/10.1109/icra57385.2026.11696530)
 - [A Lightweight Hip Exoskeleton with High Torque-to-Mass Ratio: Design, Gait-Synchronized Control, and Physiological Validation](https://doi.org/10.1109/icra57385.2026.11697101)
@@ -123,55 +191,4 @@
 - [Towards Autonomous Tape Handling for Robotic Wound Redressing](https://doi.org/10.1109/icra57385.2026.11695945)
 - [WATCHDOG: Autonomous Elderly Assistance via Attention-based Fall Detection and Trajectory Prediction](https://doi.org/10.1109/icra57385.2026.11696798)
 
-[↑ 回到目录](#目录)
-
-<a id="neuro"></a>
-
-## Brain Decoding, BCI & Neural Signals｜脑解码、脑机接口与神经信号
-
-- [A Spatiotemporal Brain Activity Visualization and Assessment Framework for Human-Robot Cognitive Interaction Training](https://doi.org/10.1109/icra57385.2026.11696922)
-- [Complete Multi-Domain Decoupled Fusion Model for EEG-based Person Identification](https://doi.org/10.1109/icra57385.2026.11695824)
-- [EEG-Driven Intention Decoding: Offline Deep Learning Benchmarking on a Robotic Rover](https://doi.org/10.1109/icra57385.2026.11696100)
-- [Robotic Grasping and Placement Controlled by EEG-Based Hybrid Visual and Motor Imagery](https://doi.org/10.1109/icra57385.2026.11697488)
-- [Self-Supervised Consistency Enhanced Disentangled Learning for Neural Decoding Generalization in Brain-Machine Interfaces](https://doi.org/10.1109/icra57385.2026.11697379)
-
-[↑ 回到目录](#目录)
-
-<a id="signal"></a>
-
-## Physiological Signals & Wearable Health｜生理信号与可穿戴健康
-
-- [A Modular, Wireless and Wearable Biosignal Acquisition Platform](https://doi.org/10.1109/icra57385.2026.11696147)
-- [MS-rPPG: Multi-spectral State Space Model for Remote Photoplethysmography in Driver Monitoring Systems](https://doi.org/10.1109/icra57385.2026.11695785)
-
-[↑ 回到目录](#目录)
-
-<a id="nlp"></a>
-
-## Clinical & Biomedical NLP｜临床与生物医学自然语言处理
-
-- [3DME: Dual-Branch Encoder with Progressive Masking for 3D Medical Foundation Encoding Model](https://doi.org/10.1109/icra57385.2026.11696740)
-- [Robotic Relay of Free-Space Optical Beams for Medical Applications](https://doi.org/10.1109/icra57385.2026.11697376)
-
-[↑ 回到目录](#目录)
-
-<a id="shape"></a>
-
-## Shape Modeling, Atlases & Digital Twins｜形状建模、图谱与数字孪生
-
-- [Gravity-Assisted Shape-Locking Articulated Discrete Serial Robot for Ceiling-Mounted Manipulation in Patient Care](https://doi.org/10.1109/icra57385.2026.11695906)
-- [UltraHiT: A Hierarchical Transformer Architecture for Generalizable Internal Carotid Artery Robotic Ultrasonography](https://doi.org/10.1109/icra57385.2026.11695695)
-
-[↑ 回到目录](#目录)
-
-<a id="diagnosis"></a>
-
-## Diagnosis, Detection & Classification｜诊断、检测与分类
-
-- [Automated retinal photocoagulation using instrument-integrated OCT and laser pattern mapping](https://doi.org/10.1109/icra57385.2026.11696171)
-- [Measurement and Potential Field-Based Patient Modelling for Model-Mediated Tele-ultrasound](https://doi.org/10.1109/icra57385.2026.11697123)
-- [Model Predictive Control with Reference Learning for Soft Robotic Intracranial Pressure Waveform Modulation](https://doi.org/10.1109/icra57385.2026.11697132)
-- [Motion-Specific Battery Health Assessment for Quadrotors Using High-Fidelity Battery Models](https://doi.org/10.1109/icra57385.2026.11696018)
-- [Real-Time Model Predictive Control of Nonlinear Coupled Joints Using MPPI: Application to Humanoid Ankle Joints](https://doi.org/10.1109/icra57385.2026.11696094)
-
-[↑ 回到目录](#目录)
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#rehab)

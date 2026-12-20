@@ -5,7 +5,12 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 mkdir -p .cache/raw && cd .cache/raw
 UA="Mozilla/5.0 (X11; Linux x86_64) awesome-medical-ai-conferences"
-get() { echo "-> $2"; curl -sSL -A "$UA" --retry 3 --max-time 600 -o "$1" "$2"; }
+get() {
+  echo "-> $2"
+  curl -fsSL -A "$UA" --retry 3 --max-time 600 -o "$1.tmp" "$2"
+  test -s "$1.tmp"
+  mv "$1.tmp" "$1"
+}
 
 # CVF open access
 get CVPR2025.html "https://openaccess.thecvf.com/CVPR2025?day=all"

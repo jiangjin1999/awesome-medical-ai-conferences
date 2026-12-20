@@ -1,356 +1,131 @@
+[首页](../README.md) / 2026　·　[2025](../2025/README.md) · [全部主题](../TOPICS.md) · [投稿日历](../docs/DEADLINES.md)
+
 # 2026 年医学 AI 论文
 
-[← 首页](../README.md)
+**3,903 篇** · 17 个会议。点击主题直达该会议的论文列表。
 
-会议按截稿月份排序（与首页会议表一致），会议内按主题分类。
+| 会议 | 篇数 | 级别 | 收录最多的主题 |
+| :--- | ---: | :---: | :--- |
+| [AAAI](AAAI.md) | 296 | A | [分割 29](AAAI.md#segmentation) · [心理健康 26](AAAI.md#mental) · [脑机接口与神经信号 24](AAAI.md#neuro) |
+| [ACL](ACL.md) | 185 | A | [医学大模型与智能体 59](ACL.md#llm) · [心理健康 45](ACL.md#mental) · [医学视觉语言模型 15](ACL.md#vlm) |
+| [CHI](CHI.md) | 172 | A | [心理健康 54](CHI.md#mental) · [健康交互设计 27](CHI.md#hci) · [医学大模型与智能体 15](CHI.md#llm) |
+| [CVPR](CVPR.md) | 182 | A | [分割 33](CVPR.md#segmentation) · [计算病理 24](CVPR.md#pathology) · [医学视觉语言模型 21](CVPR.md#vlm) |
+| [DASFAA](DASFAA.md) | 21 | B | [药物发现与治疗 8](DASFAA.md#drug) · [脑机接口与神经信号 3](DASFAA.md#neuro) · [组学与细胞生物学 3](DASFAA.md#omics) |
+| [ECCV](ECCV.md) | 122 | B | [分割 20](ECCV.md#segmentation) · [计算病理 17](ECCV.md#pathology) · [重建与增强 14](ECCV.md#reconstruction) |
+| [EMNLP](EMNLP.md) | 278 | B | [医学大模型与智能体 90](EMNLP.md#llm) · [心理健康 43](EMNLP.md#mental) · [电子病历与决策支持 26](EMNLP.md#ehr) |
+| [ICASSP](ICASSP.md) | 520 | B | [脑机接口与神经信号 89](ICASSP.md#neuro) · [分割 83](ICASSP.md#segmentation) · [生理信号与可穿戴设备 76](ICASSP.md#signal) |
+| [ICML](ICML.md) | 204 | A | [组学与细胞生物学 47](ICML.md#omics) · [脑机接口与神经信号 25](ICML.md#neuro) · [电子病历与决策支持 21](ICML.md#ehr) |
+| [ICRA](ICRA.md) | 104 | B | [手术与介入机器人 60](ICRA.md#surgery) · [康复与辅助技术 25](ICRA.md#rehab) · [脑机接口与神经信号 5](ICRA.md#neuro) |
+| [IJCAI](IJCAI.md) | 105 | A | [组学与细胞生物学 11](IJCAI.md#omics) · [电子病历与决策支持 9](IJCAI.md#ehr) · [分割 9](IJCAI.md#segmentation) |
+| [ISMB](ISMB.md) | 38 | B | [组学与细胞生物学 28](ISMB.md#omics) · [药物发现与治疗 4](ISMB.md#drug) · [医学大模型与智能体 2](ISMB.md#llm) |
+| [KDD](KDD.md) | 110 | A | [组学与细胞生物学 27](KDD.md#omics) · [药物发现与治疗 18](KDD.md#drug) · [电子病历与决策支持 14](KDD.md#ehr) |
+| [MICCAI](MICCAI.md) | 1,165 | B | [分割 210](MICCAI.md#segmentation) · [诊断与检测 104](MICCAI.md#diagnosis) · [手术与介入机器人 99](MICCAI.md#surgery) |
+| [NeurIPS](NeurIPS.md) | 392 | A | [组学与细胞生物学 70](NeurIPS.md#omics) · [脑机接口与神经信号 50](NeurIPS.md#neuro) · [医学大模型与智能体 37](NeurIPS.md#llm) |
+| [SDM](SDM.md) | 3 | B | [组学与细胞生物学 1](SDM.md#omics) · [医学大模型与智能体 1](SDM.md#llm) · [诊断与检测 1](SDM.md#diagnosis) |
+| [UAI](UAI.md) | 6 | B | [公共卫生 2](UAI.md#publichealth) · [药物发现与治疗 2](UAI.md#drug) · [康复与辅助技术 1](UAI.md#rehab) |
 
-本年共收录 **3903** 篇。
+> BIBM 2026 暂未收录，等待补充论文集。ICCV 为双年会（奇数年），2026 年无 ICCV。2026 年没有 NAACL（下一届为 NAACL 2027）。
 
-| 会议 | 篇数 | 级别 | 相关 Track |
-| --- | ---: | :---: | --- |
-| [ACL 2026](ACL.md) | 185 | A | Clinical and Biomedical Applications |
-| [IJCAI 2026](IJCAI.md) | 105 | A | Special Track on AI and Health |
-| [ISMB 2026](ISMB.md) | 38 | B | Biomedical Informatics |
-| [ICML 2026](ICML.md) | 204 | A | Application-Driven Machine Learning |
-| [KDD 2026](KDD.md) | 110 | A | AI for Sciences Track: Biomedical Sciences |
-| [MICCAI 2026](MICCAI.md) | 1165 | B | 整会医学（无需选 Track） |
-| [UAI 2026](UAI.md) | 6 | B | Applications: Healthcare |
-| [ECCV 2026](ECCV.md) | 122 | B | Medical and biological vision, cell microscopy |
-| [SDM 2026](SDM.md) | 3 | B | Healthcare & bioinformatics |
-| [NeurIPS 2026](NeurIPS.md) | 392 | A | AI/ML for health and biotechnology |
-| [EMNLP 2026](EMNLP.md) | 278 | B | Clinical and Biomedical Applications |
-| BIBM 2026 | 待上线 | B | Biomedical and Health Informatics |
-| [AAAI 2026](AAAI.md) | 296 | A | APP: Healthcare & Bioinformatics Applications; CV: Medical and Biological Imaging |
-| [CHI 2026](CHI.md) | 172 | A | Health |
-| [ICRA 2026](ICRA.md) | 104 | B | Medical Robots and Systems; Surgical Robotics |
-| [ICASSP 2026](ICASSP.md) | 520 | B | Biomedical Imaging & Signal Processing |
-| [CVPR 2026](CVPR.md) | 182 | A | Medical and biological vision, cell microscopy |
-| [DASFAA 2026](DASFAA.md) | 21 | B | Bioinformatics and healthcare |
+## 全部主题
 
-> BIBM 2026（2026 年 12 月召开）的论文集尚未在 IEEE / Crossref 上线，上线后重新运行脚本即可补全。  
-> ICCV 为双年会（奇数年），2026 年无 ICCV。  
-> 2026 年没有 NAACL（下一届为 NAACL 2027）。
+<details><summary>AAAI · 23 个主题</summary>
 
-## [ACL 2026](ACL.md) · 185 篇
+[分割 29](AAAI.md#segmentation) · [心理健康 26](AAAI.md#mental) · [脑机接口与神经信号 24](AAAI.md#neuro) · [组学与细胞生物学 24](AAAI.md#omics) · [医学大模型与智能体 24](AAAI.md#llm) · [电子病历与决策支持 17](AAAI.md#ehr) · [计算病理 16](AAAI.md#pathology) · [医学报告生成 15](AAAI.md#report) · [药物发现与治疗 15](AAAI.md#drug) · [医学视觉语言模型 14](AAAI.md#vlm) · [手术与介入机器人 13](AAAI.md#surgery) · [可信与鲁棒 AI 13](AAAI.md#trust) · [诊断与检测 13](AAAI.md#diagnosis) · [重建与增强 12](AAAI.md#reconstruction) · [生理信号与可穿戴设备 11](AAAI.md#signal) · [公共卫生 9](AAAI.md#publichealth) · [图像生成 8](AAAI.md#synthesis) · [基础模型与表征学习 5](AAAI.md#foundation) · [临床与生物医学 NLP 3](AAAI.md#nlp) · [康复与辅助技术 2](AAAI.md#rehab) · [配准 1](AAAI.md#registration) · [数据集与基准 1](AAAI.md#dataset) · [其他 1](AAAI.md#other)
 
-- [Medical Report Generation｜医学报告生成](ACL.md#report) (12)
-- [Mental Health & Psychiatry｜心理健康与精神疾病](ACL.md#mental) (45)
-- [Surgery, Endoscopy & Interventional Robotics｜手术、内镜与介入机器人](ACL.md#surgery) (1)
-- [Rehabilitation, Prosthetics & Assistive Technology｜康复、假肢与辅助技术](ACL.md#rehab) (1)
-- [Brain Decoding, BCI & Neural Signals｜脑解码、脑机接口与神经信号](ACL.md#neuro) (1)
-- [Physiological Signals & Wearable Health｜生理信号与可穿戴健康](ACL.md#signal) (4)
-- [Public Health & Epidemiology｜公共卫生与流行病学](ACL.md#publichealth) (2)
-- [Drug Discovery, Therapeutics & Treatment Planning｜药物发现、治疗与治疗规划](ACL.md#drug) (4)
-- [Genomics, Omics & Cell Biology｜基因组、组学与细胞生物学](ACL.md#omics) (6)
-- [EHR, Clinical Prediction & Decision Support｜电子病历、临床预测与决策支持](ACL.md#ehr) (14)
-- [Image Synthesis, Generation & Augmentation｜图像合成、生成与数据增强](ACL.md#synthesis) (5)
-- [Medical Vision-Language & Multimodal LLMs｜医学视觉-语言与多模态大模型](ACL.md#vlm) (15)
-- [Medical LLMs, Agents & Reasoning｜医学大语言模型、智能体与推理](ACL.md#llm) (59)
-- [Clinical & Biomedical NLP｜临床与生物医学自然语言处理](ACL.md#nlp) (7)
-- [Foundation Models & Multimodal Representation Learning｜基础模型与多模态表征学习](ACL.md#foundation) (1)
-- [Trustworthy & Robust AI: Fairness, Privacy, Generalization & Explainability｜可信与鲁棒AI：公平、隐私、泛化与可解释](ACL.md#trust) (2)
-- [Datasets & Benchmarks｜数据集与基准](ACL.md#dataset) (3)
-- [Human-Centered Health & Interaction Design｜以人为中心的健康与交互设计](ACL.md#hci) (3)
+</details>
 
-## [IJCAI 2026](IJCAI.md) · 105 篇
+<details><summary>ACL · 18 个主题</summary>
 
-- [Medical Report Generation｜医学报告生成](IJCAI.md#report) (2)
-- [Mental Health & Psychiatry｜心理健康与精神疾病](IJCAI.md#mental) (2)
-- [Surgery, Endoscopy & Interventional Robotics｜手术、内镜与介入机器人](IJCAI.md#surgery) (3)
-- [Brain Decoding, BCI & Neural Signals｜脑解码、脑机接口与神经信号](IJCAI.md#neuro) (7)
-- [Physiological Signals & Wearable Health｜生理信号与可穿戴健康](IJCAI.md#signal) (5)
-- [Computational Pathology｜计算病理](IJCAI.md#pathology) (4)
-- [Public Health & Epidemiology｜公共卫生与流行病学](IJCAI.md#publichealth) (5)
-- [Drug Discovery, Therapeutics & Treatment Planning｜药物发现、治疗与治疗规划](IJCAI.md#drug) (8)
-- [Genomics, Omics & Cell Biology｜基因组、组学与细胞生物学](IJCAI.md#omics) (11)
-- [EHR, Clinical Prediction & Decision Support｜电子病历、临床预测与决策支持](IJCAI.md#ehr) (9)
-- [Segmentation｜分割](IJCAI.md#segmentation) (9)
-- [Reconstruction & Image Enhancement｜重建与图像增强](IJCAI.md#reconstruction) (4)
-- [Image Synthesis, Generation & Augmentation｜图像合成、生成与数据增强](IJCAI.md#synthesis) (6)
-- [Medical Vision-Language & Multimodal LLMs｜医学视觉-语言与多模态大模型](IJCAI.md#vlm) (3)
-- [Medical LLMs, Agents & Reasoning｜医学大语言模型、智能体与推理](IJCAI.md#llm) (9)
-- [Clinical & Biomedical NLP｜临床与生物医学自然语言处理](IJCAI.md#nlp) (3)
-- [Foundation Models & Multimodal Representation Learning｜基础模型与多模态表征学习](IJCAI.md#foundation) (2)
-- [Trustworthy & Robust AI: Fairness, Privacy, Generalization & Explainability｜可信与鲁棒AI：公平、隐私、泛化与可解释](IJCAI.md#trust) (7)
-- [Datasets & Benchmarks｜数据集与基准](IJCAI.md#dataset) (1)
-- [Diagnosis, Detection & Classification｜诊断、检测与分类](IJCAI.md#diagnosis) (5)
+[医学大模型与智能体 59](ACL.md#llm) · [心理健康 45](ACL.md#mental) · [医学视觉语言模型 15](ACL.md#vlm) · [电子病历与决策支持 14](ACL.md#ehr) · [医学报告生成 12](ACL.md#report) · [临床与生物医学 NLP 7](ACL.md#nlp) · [组学与细胞生物学 6](ACL.md#omics) · [图像生成 5](ACL.md#synthesis) · [生理信号与可穿戴设备 4](ACL.md#signal) · [药物发现与治疗 4](ACL.md#drug) · [数据集与基准 3](ACL.md#dataset) · [健康交互设计 3](ACL.md#hci) · [公共卫生 2](ACL.md#publichealth) · [可信与鲁棒 AI 2](ACL.md#trust) · [手术与介入机器人 1](ACL.md#surgery) · [康复与辅助技术 1](ACL.md#rehab) · [脑机接口与神经信号 1](ACL.md#neuro) · [基础模型与表征学习 1](ACL.md#foundation)
 
-## [ISMB 2026](ISMB.md) · 38 篇
+</details>
 
-- [Drug Discovery, Therapeutics & Treatment Planning｜药物发现、治疗与治疗规划](ISMB.md#drug) (4)
-- [Genomics, Omics & Cell Biology｜基因组、组学与细胞生物学](ISMB.md#omics) (28)
-- [Medical LLMs, Agents & Reasoning｜医学大语言模型、智能体与推理](ISMB.md#llm) (2)
-- [Clinical & Biomedical NLP｜临床与生物医学自然语言处理](ISMB.md#nlp) (1)
-- [Trustworthy & Robust AI: Fairness, Privacy, Generalization & Explainability｜可信与鲁棒AI：公平、隐私、泛化与可解释](ISMB.md#trust) (1)
-- [Diagnosis, Detection & Classification｜诊断、检测与分类](ISMB.md#diagnosis) (2)
+<details><summary>CHI · 16 个主题</summary>
 
-## [ICML 2026](ICML.md) · 204 篇
+[心理健康 54](CHI.md#mental) · [健康交互设计 27](CHI.md#hci) · [医学大模型与智能体 15](CHI.md#llm) · [诊断与检测 13](CHI.md#diagnosis) · [生理信号与可穿戴设备 12](CHI.md#signal) · [康复与辅助技术 11](CHI.md#rehab) · [电子病历与决策支持 11](CHI.md#ehr) · [手术与介入机器人 7](CHI.md#surgery) · [可信与鲁棒 AI 6](CHI.md#trust) · [临床与生物医学 NLP 5](CHI.md#nlp) · [数据集与基准 4](CHI.md#dataset) · [脑机接口与神经信号 2](CHI.md#neuro) · [公共卫生 2](CHI.md#publichealth) · [药物发现与治疗 1](CHI.md#drug) · [组学与细胞生物学 1](CHI.md#omics) · [其他 1](CHI.md#other)
 
-- [Medical Report Generation｜医学报告生成](ICML.md#report) (2)
-- [Mental Health & Psychiatry｜心理健康与精神疾病](ICML.md#mental) (4)
-- [Surgery, Endoscopy & Interventional Robotics｜手术、内镜与介入机器人](ICML.md#surgery) (6)
-- [Rehabilitation, Prosthetics & Assistive Technology｜康复、假肢与辅助技术](ICML.md#rehab) (1)
-- [Brain Decoding, BCI & Neural Signals｜脑解码、脑机接口与神经信号](ICML.md#neuro) (25)
-- [Physiological Signals & Wearable Health｜生理信号与可穿戴健康](ICML.md#signal) (14)
-- [Computational Pathology｜计算病理](ICML.md#pathology) (9)
-- [Public Health & Epidemiology｜公共卫生与流行病学](ICML.md#publichealth) (6)
-- [Drug Discovery, Therapeutics & Treatment Planning｜药物发现、治疗与治疗规划](ICML.md#drug) (13)
-- [Genomics, Omics & Cell Biology｜基因组、组学与细胞生物学](ICML.md#omics) (47)
-- [EHR, Clinical Prediction & Decision Support｜电子病历、临床预测与决策支持](ICML.md#ehr) (21)
-- [Segmentation｜分割](ICML.md#segmentation) (6)
-- [Reconstruction & Image Enhancement｜重建与图像增强](ICML.md#reconstruction) (5)
-- [Image Synthesis, Generation & Augmentation｜图像合成、生成与数据增强](ICML.md#synthesis) (2)
-- [Medical Vision-Language & Multimodal LLMs｜医学视觉-语言与多模态大模型](ICML.md#vlm) (6)
-- [Medical LLMs, Agents & Reasoning｜医学大语言模型、智能体与推理](ICML.md#llm) (19)
-- [Foundation Models & Multimodal Representation Learning｜基础模型与多模态表征学习](ICML.md#foundation) (5)
-- [Trustworthy & Robust AI: Fairness, Privacy, Generalization & Explainability｜可信与鲁棒AI：公平、隐私、泛化与可解释](ICML.md#trust) (5)
-- [Datasets & Benchmarks｜数据集与基准](ICML.md#dataset) (3)
-- [Shape Modeling, Atlases & Digital Twins｜形状建模、图谱与数字孪生](ICML.md#shape) (1)
-- [Diagnosis, Detection & Classification｜诊断、检测与分类](ICML.md#diagnosis) (4)
+</details>
 
-## [KDD 2026](KDD.md) · 110 篇
+<details><summary>CVPR · 20 个主题</summary>
 
-- [Mental Health & Psychiatry｜心理健康与精神疾病](KDD.md#mental) (5)
-- [Brain Decoding, BCI & Neural Signals｜脑解码、脑机接口与神经信号](KDD.md#neuro) (8)
-- [Physiological Signals & Wearable Health｜生理信号与可穿戴健康](KDD.md#signal) (8)
-- [Computational Pathology｜计算病理](KDD.md#pathology) (3)
-- [Public Health & Epidemiology｜公共卫生与流行病学](KDD.md#publichealth) (5)
-- [Drug Discovery, Therapeutics & Treatment Planning｜药物发现、治疗与治疗规划](KDD.md#drug) (18)
-- [Genomics, Omics & Cell Biology｜基因组、组学与细胞生物学](KDD.md#omics) (27)
-- [EHR, Clinical Prediction & Decision Support｜电子病历、临床预测与决策支持](KDD.md#ehr) (14)
-- [Medical Vision-Language & Multimodal LLMs｜医学视觉-语言与多模态大模型](KDD.md#vlm) (5)
-- [Medical LLMs, Agents & Reasoning｜医学大语言模型、智能体与推理](KDD.md#llm) (8)
-- [Clinical & Biomedical NLP｜临床与生物医学自然语言处理](KDD.md#nlp) (2)
-- [Foundation Models & Multimodal Representation Learning｜基础模型与多模态表征学习](KDD.md#foundation) (2)
-- [Trustworthy & Robust AI: Fairness, Privacy, Generalization & Explainability｜可信与鲁棒AI：公平、隐私、泛化与可解释](KDD.md#trust) (2)
-- [Datasets & Benchmarks｜数据集与基准](KDD.md#dataset) (1)
-- [Shape Modeling, Atlases & Digital Twins｜形状建模、图谱与数字孪生](KDD.md#shape) (1)
-- [Human-Centered Health & Interaction Design｜以人为中心的健康与交互设计](KDD.md#hci) (1)
+[分割 33](CVPR.md#segmentation) · [计算病理 24](CVPR.md#pathology) · [医学视觉语言模型 21](CVPR.md#vlm) · [脑机接口与神经信号 13](CVPR.md#neuro) · [组学与细胞生物学 12](CVPR.md#omics) · [重建与增强 12](CVPR.md#reconstruction) · [手术与介入机器人 11](CVPR.md#surgery) · [图像生成 11](CVPR.md#synthesis) · [医学报告生成 8](CVPR.md#report) · [诊断与检测 7](CVPR.md#diagnosis) · [医学大模型与智能体 6](CVPR.md#llm) · [基础模型与表征学习 5](CVPR.md#foundation) · [生理信号与可穿戴设备 3](CVPR.md#signal) · [药物发现与治疗 3](CVPR.md#drug) · [电子病历与决策支持 3](CVPR.md#ehr) · [可信与鲁棒 AI 3](CVPR.md#trust) · [配准 2](CVPR.md#registration) · [临床与生物医学 NLP 2](CVPR.md#nlp) · [数据集与基准 2](CVPR.md#dataset) · [心理健康 1](CVPR.md#mental)
 
-## [MICCAI 2026](MICCAI.md) · 1165 篇
+</details>
 
-- [Medical Report Generation｜医学报告生成](MICCAI.md#report) (42)
-- [Mental Health & Psychiatry｜心理健康与精神疾病](MICCAI.md#mental) (9)
-- [Surgery, Endoscopy & Interventional Robotics｜手术、内镜与介入机器人](MICCAI.md#surgery) (99)
-- [Rehabilitation, Prosthetics & Assistive Technology｜康复、假肢与辅助技术](MICCAI.md#rehab) (1)
-- [Brain Decoding, BCI & Neural Signals｜脑解码、脑机接口与神经信号](MICCAI.md#neuro) (56)
-- [Physiological Signals & Wearable Health｜生理信号与可穿戴健康](MICCAI.md#signal) (18)
-- [Computational Pathology｜计算病理](MICCAI.md#pathology) (90)
-- [Public Health & Epidemiology｜公共卫生与流行病学](MICCAI.md#publichealth) (2)
-- [Drug Discovery, Therapeutics & Treatment Planning｜药物发现、治疗与治疗规划](MICCAI.md#drug) (8)
-- [Genomics, Omics & Cell Biology｜基因组、组学与细胞生物学](MICCAI.md#omics) (20)
-- [EHR, Clinical Prediction & Decision Support｜电子病历、临床预测与决策支持](MICCAI.md#ehr) (42)
-- [Segmentation｜分割](MICCAI.md#segmentation) (210)
-- [Registration｜配准](MICCAI.md#registration) (16)
-- [Reconstruction & Image Enhancement｜重建与图像增强](MICCAI.md#reconstruction) (87)
-- [Image Synthesis, Generation & Augmentation｜图像合成、生成与数据增强](MICCAI.md#synthesis) (79)
-- [Medical Vision-Language & Multimodal LLMs｜医学视觉-语言与多模态大模型](MICCAI.md#vlm) (46)
-- [Medical LLMs, Agents & Reasoning｜医学大语言模型、智能体与推理](MICCAI.md#llm) (51)
-- [Clinical & Biomedical NLP｜临床与生物医学自然语言处理](MICCAI.md#nlp) (14)
-- [Foundation Models & Multimodal Representation Learning｜基础模型与多模态表征学习](MICCAI.md#foundation) (63)
-- [Trustworthy & Robust AI: Fairness, Privacy, Generalization & Explainability｜可信与鲁棒AI：公平、隐私、泛化与可解释](MICCAI.md#trust) (53)
-- [Datasets & Benchmarks｜数据集与基准](MICCAI.md#dataset) (12)
-- [Shape Modeling, Atlases & Digital Twins｜形状建模、图谱与数字孪生](MICCAI.md#shape) (25)
-- [Diagnosis, Detection & Classification｜诊断、检测与分类](MICCAI.md#diagnosis) (104)
-- [Human-Centered Health & Interaction Design｜以人为中心的健康与交互设计](MICCAI.md#hci) (4)
-- [Others｜其他](MICCAI.md#other) (14)
+<details><summary>DASFAA · 8 个主题</summary>
 
-## [UAI 2026](UAI.md) · 6 篇
+[药物发现与治疗 8](DASFAA.md#drug) · [脑机接口与神经信号 3](DASFAA.md#neuro) · [组学与细胞生物学 3](DASFAA.md#omics) · [心理健康 2](DASFAA.md#mental) · [医学视觉语言模型 2](DASFAA.md#vlm) · [生理信号与可穿戴设备 1](DASFAA.md#signal) · [医学大模型与智能体 1](DASFAA.md#llm) · [基础模型与表征学习 1](DASFAA.md#foundation)
 
-- [Rehabilitation, Prosthetics & Assistive Technology｜康复、假肢与辅助技术](UAI.md#rehab) (1)
-- [Public Health & Epidemiology｜公共卫生与流行病学](UAI.md#publichealth) (2)
-- [Drug Discovery, Therapeutics & Treatment Planning｜药物发现、治疗与治疗规划](UAI.md#drug) (2)
-- [EHR, Clinical Prediction & Decision Support｜电子病历、临床预测与决策支持](UAI.md#ehr) (1)
+</details>
 
-## [ECCV 2026](ECCV.md) · 122 篇
+<details><summary>ECCV · 19 个主题</summary>
 
-- [Medical Report Generation｜医学报告生成](ECCV.md#report) (8)
-- [Mental Health & Psychiatry｜心理健康与精神疾病](ECCV.md#mental) (1)
-- [Surgery, Endoscopy & Interventional Robotics｜手术、内镜与介入机器人](ECCV.md#surgery) (2)
-- [Rehabilitation, Prosthetics & Assistive Technology｜康复、假肢与辅助技术](ECCV.md#rehab) (1)
-- [Brain Decoding, BCI & Neural Signals｜脑解码、脑机接口与神经信号](ECCV.md#neuro) (5)
-- [Physiological Signals & Wearable Health｜生理信号与可穿戴健康](ECCV.md#signal) (6)
-- [Computational Pathology｜计算病理](ECCV.md#pathology) (17)
-- [Genomics, Omics & Cell Biology｜基因组、组学与细胞生物学](ECCV.md#omics) (8)
-- [EHR, Clinical Prediction & Decision Support｜电子病历、临床预测与决策支持](ECCV.md#ehr) (3)
-- [Segmentation｜分割](ECCV.md#segmentation) (20)
-- [Registration｜配准](ECCV.md#registration) (1)
-- [Reconstruction & Image Enhancement｜重建与图像增强](ECCV.md#reconstruction) (14)
-- [Image Synthesis, Generation & Augmentation｜图像合成、生成与数据增强](ECCV.md#synthesis) (9)
-- [Medical Vision-Language & Multimodal LLMs｜医学视觉-语言与多模态大模型](ECCV.md#vlm) (10)
-- [Medical LLMs, Agents & Reasoning｜医学大语言模型、智能体与推理](ECCV.md#llm) (6)
-- [Clinical & Biomedical NLP｜临床与生物医学自然语言处理](ECCV.md#nlp) (2)
-- [Foundation Models & Multimodal Representation Learning｜基础模型与多模态表征学习](ECCV.md#foundation) (1)
-- [Datasets & Benchmarks｜数据集与基准](ECCV.md#dataset) (1)
-- [Diagnosis, Detection & Classification｜诊断、检测与分类](ECCV.md#diagnosis) (7)
+[分割 20](ECCV.md#segmentation) · [计算病理 17](ECCV.md#pathology) · [重建与增强 14](ECCV.md#reconstruction) · [医学视觉语言模型 10](ECCV.md#vlm) · [图像生成 9](ECCV.md#synthesis) · [医学报告生成 8](ECCV.md#report) · [组学与细胞生物学 8](ECCV.md#omics) · [诊断与检测 7](ECCV.md#diagnosis) · [生理信号与可穿戴设备 6](ECCV.md#signal) · [医学大模型与智能体 6](ECCV.md#llm) · [脑机接口与神经信号 5](ECCV.md#neuro) · [电子病历与决策支持 3](ECCV.md#ehr) · [手术与介入机器人 2](ECCV.md#surgery) · [临床与生物医学 NLP 2](ECCV.md#nlp) · [心理健康 1](ECCV.md#mental) · [康复与辅助技术 1](ECCV.md#rehab) · [配准 1](ECCV.md#registration) · [基础模型与表征学习 1](ECCV.md#foundation) · [数据集与基准 1](ECCV.md#dataset)
 
-## [SDM 2026](SDM.md) · 3 篇
+</details>
 
-- [Genomics, Omics & Cell Biology｜基因组、组学与细胞生物学](SDM.md#omics) (1)
-- [Medical LLMs, Agents & Reasoning｜医学大语言模型、智能体与推理](SDM.md#llm) (1)
-- [Diagnosis, Detection & Classification｜诊断、检测与分类](SDM.md#diagnosis) (1)
+<details><summary>EMNLP · 19 个主题</summary>
 
-## [NeurIPS 2026](NeurIPS.md) · 392 篇
+[医学大模型与智能体 90](EMNLP.md#llm) · [心理健康 43](EMNLP.md#mental) · [电子病历与决策支持 26](EMNLP.md#ehr) · [医学视觉语言模型 26](EMNLP.md#vlm) · [临床与生物医学 NLP 20](EMNLP.md#nlp) · [医学报告生成 15](EMNLP.md#report) · [药物发现与治疗 15](EMNLP.md#drug) · [公共卫生 6](EMNLP.md#publichealth) · [诊断与检测 6](EMNLP.md#diagnosis) · [生理信号与可穿戴设备 5](EMNLP.md#signal) · [组学与细胞生物学 5](EMNLP.md#omics) · [手术与介入机器人 4](EMNLP.md#surgery) · [可信与鲁棒 AI 4](EMNLP.md#trust) · [图像生成 3](EMNLP.md#synthesis) · [数据集与基准 3](EMNLP.md#dataset) · [脑机接口与神经信号 2](EMNLP.md#neuro) · [基础模型与表征学习 2](EMNLP.md#foundation) · [健康交互设计 2](EMNLP.md#hci) · [计算病理 1](EMNLP.md#pathology)
 
-- [Medical Report Generation｜医学报告生成](NeurIPS.md#report) (10)
-- [Mental Health & Psychiatry｜心理健康与精神疾病](NeurIPS.md#mental) (7)
-- [Surgery, Endoscopy & Interventional Robotics｜手术、内镜与介入机器人](NeurIPS.md#surgery) (7)
-- [Rehabilitation, Prosthetics & Assistive Technology｜康复、假肢与辅助技术](NeurIPS.md#rehab) (2)
-- [Brain Decoding, BCI & Neural Signals｜脑解码、脑机接口与神经信号](NeurIPS.md#neuro) (50)
-- [Physiological Signals & Wearable Health｜生理信号与可穿戴健康](NeurIPS.md#signal) (16)
-- [Computational Pathology｜计算病理](NeurIPS.md#pathology) (28)
-- [Public Health & Epidemiology｜公共卫生与流行病学](NeurIPS.md#publichealth) (5)
-- [Drug Discovery, Therapeutics & Treatment Planning｜药物发现、治疗与治疗规划](NeurIPS.md#drug) (31)
-- [Genomics, Omics & Cell Biology｜基因组、组学与细胞生物学](NeurIPS.md#omics) (70)
-- [EHR, Clinical Prediction & Decision Support｜电子病历、临床预测与决策支持](NeurIPS.md#ehr) (27)
-- [Segmentation｜分割](NeurIPS.md#segmentation) (20)
-- [Registration｜配准](NeurIPS.md#registration) (2)
-- [Reconstruction & Image Enhancement｜重建与图像增强](NeurIPS.md#reconstruction) (6)
-- [Image Synthesis, Generation & Augmentation｜图像合成、生成与数据增强](NeurIPS.md#synthesis) (12)
-- [Medical Vision-Language & Multimodal LLMs｜医学视觉-语言与多模态大模型](NeurIPS.md#vlm) (22)
-- [Medical LLMs, Agents & Reasoning｜医学大语言模型、智能体与推理](NeurIPS.md#llm) (37)
-- [Clinical & Biomedical NLP｜临床与生物医学自然语言处理](NeurIPS.md#nlp) (2)
-- [Foundation Models & Multimodal Representation Learning｜基础模型与多模态表征学习](NeurIPS.md#foundation) (10)
-- [Trustworthy & Robust AI: Fairness, Privacy, Generalization & Explainability｜可信与鲁棒AI：公平、隐私、泛化与可解释](NeurIPS.md#trust) (8)
-- [Datasets & Benchmarks｜数据集与基准](NeurIPS.md#dataset) (6)
-- [Shape Modeling, Atlases & Digital Twins｜形状建模、图谱与数字孪生](NeurIPS.md#shape) (4)
-- [Diagnosis, Detection & Classification｜诊断、检测与分类](NeurIPS.md#diagnosis) (8)
-- [Others｜其他](NeurIPS.md#other) (2)
+</details>
 
-## [EMNLP 2026](EMNLP.md) · 278 篇
+<details><summary>ICASSP · 23 个主题</summary>
 
-- [Medical Report Generation｜医学报告生成](EMNLP.md#report) (15)
-- [Mental Health & Psychiatry｜心理健康与精神疾病](EMNLP.md#mental) (43)
-- [Surgery, Endoscopy & Interventional Robotics｜手术、内镜与介入机器人](EMNLP.md#surgery) (4)
-- [Brain Decoding, BCI & Neural Signals｜脑解码、脑机接口与神经信号](EMNLP.md#neuro) (2)
-- [Physiological Signals & Wearable Health｜生理信号与可穿戴健康](EMNLP.md#signal) (5)
-- [Computational Pathology｜计算病理](EMNLP.md#pathology) (1)
-- [Public Health & Epidemiology｜公共卫生与流行病学](EMNLP.md#publichealth) (6)
-- [Drug Discovery, Therapeutics & Treatment Planning｜药物发现、治疗与治疗规划](EMNLP.md#drug) (15)
-- [Genomics, Omics & Cell Biology｜基因组、组学与细胞生物学](EMNLP.md#omics) (5)
-- [EHR, Clinical Prediction & Decision Support｜电子病历、临床预测与决策支持](EMNLP.md#ehr) (26)
-- [Image Synthesis, Generation & Augmentation｜图像合成、生成与数据增强](EMNLP.md#synthesis) (3)
-- [Medical Vision-Language & Multimodal LLMs｜医学视觉-语言与多模态大模型](EMNLP.md#vlm) (26)
-- [Medical LLMs, Agents & Reasoning｜医学大语言模型、智能体与推理](EMNLP.md#llm) (90)
-- [Clinical & Biomedical NLP｜临床与生物医学自然语言处理](EMNLP.md#nlp) (20)
-- [Foundation Models & Multimodal Representation Learning｜基础模型与多模态表征学习](EMNLP.md#foundation) (2)
-- [Trustworthy & Robust AI: Fairness, Privacy, Generalization & Explainability｜可信与鲁棒AI：公平、隐私、泛化与可解释](EMNLP.md#trust) (4)
-- [Datasets & Benchmarks｜数据集与基准](EMNLP.md#dataset) (3)
-- [Diagnosis, Detection & Classification｜诊断、检测与分类](EMNLP.md#diagnosis) (6)
-- [Human-Centered Health & Interaction Design｜以人为中心的健康与交互设计](EMNLP.md#hci) (2)
+[脑机接口与神经信号 89](ICASSP.md#neuro) · [分割 83](ICASSP.md#segmentation) · [生理信号与可穿戴设备 76](ICASSP.md#signal) · [诊断与检测 35](ICASSP.md#diagnosis) · [重建与增强 31](ICASSP.md#reconstruction) · [心理健康 30](ICASSP.md#mental) · [计算病理 27](ICASSP.md#pathology) · [医学大模型与智能体 20](ICASSP.md#llm) · [手术与介入机器人 17](ICASSP.md#surgery) · [图像生成 16](ICASSP.md#synthesis) · [康复与辅助技术 12](ICASSP.md#rehab) · [医学报告生成 11](ICASSP.md#report) · [医学视觉语言模型 11](ICASSP.md#vlm) · [可信与鲁棒 AI 11](ICASSP.md#trust) · [药物发现与治疗 10](ICASSP.md#drug) · [临床与生物医学 NLP 9](ICASSP.md#nlp) · [组学与细胞生物学 8](ICASSP.md#omics) · [电子病历与决策支持 7](ICASSP.md#ehr) · [基础模型与表征学习 7](ICASSP.md#foundation) · [配准 4](ICASSP.md#registration) · [公共卫生 3](ICASSP.md#publichealth) · [健康交互设计 2](ICASSP.md#hci) · [数据集与基准 1](ICASSP.md#dataset)
 
-## [AAAI 2026](AAAI.md) · 296 篇
+</details>
 
-- [Medical Report Generation｜医学报告生成](AAAI.md#report) (15)
-- [Mental Health & Psychiatry｜心理健康与精神疾病](AAAI.md#mental) (26)
-- [Surgery, Endoscopy & Interventional Robotics｜手术、内镜与介入机器人](AAAI.md#surgery) (13)
-- [Rehabilitation, Prosthetics & Assistive Technology｜康复、假肢与辅助技术](AAAI.md#rehab) (2)
-- [Brain Decoding, BCI & Neural Signals｜脑解码、脑机接口与神经信号](AAAI.md#neuro) (24)
-- [Physiological Signals & Wearable Health｜生理信号与可穿戴健康](AAAI.md#signal) (11)
-- [Computational Pathology｜计算病理](AAAI.md#pathology) (16)
-- [Public Health & Epidemiology｜公共卫生与流行病学](AAAI.md#publichealth) (9)
-- [Drug Discovery, Therapeutics & Treatment Planning｜药物发现、治疗与治疗规划](AAAI.md#drug) (15)
-- [Genomics, Omics & Cell Biology｜基因组、组学与细胞生物学](AAAI.md#omics) (24)
-- [EHR, Clinical Prediction & Decision Support｜电子病历、临床预测与决策支持](AAAI.md#ehr) (17)
-- [Segmentation｜分割](AAAI.md#segmentation) (29)
-- [Registration｜配准](AAAI.md#registration) (1)
-- [Reconstruction & Image Enhancement｜重建与图像增强](AAAI.md#reconstruction) (12)
-- [Image Synthesis, Generation & Augmentation｜图像合成、生成与数据增强](AAAI.md#synthesis) (8)
-- [Medical Vision-Language & Multimodal LLMs｜医学视觉-语言与多模态大模型](AAAI.md#vlm) (14)
-- [Medical LLMs, Agents & Reasoning｜医学大语言模型、智能体与推理](AAAI.md#llm) (24)
-- [Clinical & Biomedical NLP｜临床与生物医学自然语言处理](AAAI.md#nlp) (3)
-- [Foundation Models & Multimodal Representation Learning｜基础模型与多模态表征学习](AAAI.md#foundation) (5)
-- [Trustworthy & Robust AI: Fairness, Privacy, Generalization & Explainability｜可信与鲁棒AI：公平、隐私、泛化与可解释](AAAI.md#trust) (13)
-- [Datasets & Benchmarks｜数据集与基准](AAAI.md#dataset) (1)
-- [Diagnosis, Detection & Classification｜诊断、检测与分类](AAAI.md#diagnosis) (13)
-- [Others｜其他](AAAI.md#other) (1)
+<details><summary>ICML · 21 个主题</summary>
 
-## [CHI 2026](CHI.md) · 172 篇
+[组学与细胞生物学 47](ICML.md#omics) · [脑机接口与神经信号 25](ICML.md#neuro) · [电子病历与决策支持 21](ICML.md#ehr) · [医学大模型与智能体 19](ICML.md#llm) · [生理信号与可穿戴设备 14](ICML.md#signal) · [药物发现与治疗 13](ICML.md#drug) · [计算病理 9](ICML.md#pathology) · [手术与介入机器人 6](ICML.md#surgery) · [公共卫生 6](ICML.md#publichealth) · [分割 6](ICML.md#segmentation) · [医学视觉语言模型 6](ICML.md#vlm) · [重建与增强 5](ICML.md#reconstruction) · [基础模型与表征学习 5](ICML.md#foundation) · [可信与鲁棒 AI 5](ICML.md#trust) · [心理健康 4](ICML.md#mental) · [诊断与检测 4](ICML.md#diagnosis) · [数据集与基准 3](ICML.md#dataset) · [医学报告生成 2](ICML.md#report) · [图像生成 2](ICML.md#synthesis) · [康复与辅助技术 1](ICML.md#rehab) · [形状建模与数字孪生 1](ICML.md#shape)
 
-- [Mental Health & Psychiatry｜心理健康与精神疾病](CHI.md#mental) (54)
-- [Surgery, Endoscopy & Interventional Robotics｜手术、内镜与介入机器人](CHI.md#surgery) (7)
-- [Rehabilitation, Prosthetics & Assistive Technology｜康复、假肢与辅助技术](CHI.md#rehab) (11)
-- [Brain Decoding, BCI & Neural Signals｜脑解码、脑机接口与神经信号](CHI.md#neuro) (2)
-- [Physiological Signals & Wearable Health｜生理信号与可穿戴健康](CHI.md#signal) (12)
-- [Public Health & Epidemiology｜公共卫生与流行病学](CHI.md#publichealth) (2)
-- [Drug Discovery, Therapeutics & Treatment Planning｜药物发现、治疗与治疗规划](CHI.md#drug) (1)
-- [Genomics, Omics & Cell Biology｜基因组、组学与细胞生物学](CHI.md#omics) (1)
-- [EHR, Clinical Prediction & Decision Support｜电子病历、临床预测与决策支持](CHI.md#ehr) (11)
-- [Medical LLMs, Agents & Reasoning｜医学大语言模型、智能体与推理](CHI.md#llm) (15)
-- [Clinical & Biomedical NLP｜临床与生物医学自然语言处理](CHI.md#nlp) (5)
-- [Trustworthy & Robust AI: Fairness, Privacy, Generalization & Explainability｜可信与鲁棒AI：公平、隐私、泛化与可解释](CHI.md#trust) (6)
-- [Datasets & Benchmarks｜数据集与基准](CHI.md#dataset) (4)
-- [Diagnosis, Detection & Classification｜诊断、检测与分类](CHI.md#diagnosis) (13)
-- [Human-Centered Health & Interaction Design｜以人为中心的健康与交互设计](CHI.md#hci) (27)
-- [Others｜其他](CHI.md#other) (1)
+</details>
 
-## [ICRA 2026](ICRA.md) · 104 篇
+<details><summary>ICRA · 8 个主题</summary>
 
-- [Mental Health & Psychiatry｜心理健康与精神疾病](ICRA.md#mental) (3)
-- [Surgery, Endoscopy & Interventional Robotics｜手术、内镜与介入机器人](ICRA.md#surgery) (60)
-- [Rehabilitation, Prosthetics & Assistive Technology｜康复、假肢与辅助技术](ICRA.md#rehab) (25)
-- [Brain Decoding, BCI & Neural Signals｜脑解码、脑机接口与神经信号](ICRA.md#neuro) (5)
-- [Physiological Signals & Wearable Health｜生理信号与可穿戴健康](ICRA.md#signal) (2)
-- [Clinical & Biomedical NLP｜临床与生物医学自然语言处理](ICRA.md#nlp) (2)
-- [Shape Modeling, Atlases & Digital Twins｜形状建模、图谱与数字孪生](ICRA.md#shape) (2)
-- [Diagnosis, Detection & Classification｜诊断、检测与分类](ICRA.md#diagnosis) (5)
+[手术与介入机器人 60](ICRA.md#surgery) · [康复与辅助技术 25](ICRA.md#rehab) · [脑机接口与神经信号 5](ICRA.md#neuro) · [诊断与检测 5](ICRA.md#diagnosis) · [心理健康 3](ICRA.md#mental) · [生理信号与可穿戴设备 2](ICRA.md#signal) · [临床与生物医学 NLP 2](ICRA.md#nlp) · [形状建模与数字孪生 2](ICRA.md#shape)
 
-## [ICASSP 2026](ICASSP.md) · 520 篇
+</details>
 
-- [Medical Report Generation｜医学报告生成](ICASSP.md#report) (11)
-- [Mental Health & Psychiatry｜心理健康与精神疾病](ICASSP.md#mental) (30)
-- [Surgery, Endoscopy & Interventional Robotics｜手术、内镜与介入机器人](ICASSP.md#surgery) (17)
-- [Rehabilitation, Prosthetics & Assistive Technology｜康复、假肢与辅助技术](ICASSP.md#rehab) (12)
-- [Brain Decoding, BCI & Neural Signals｜脑解码、脑机接口与神经信号](ICASSP.md#neuro) (89)
-- [Physiological Signals & Wearable Health｜生理信号与可穿戴健康](ICASSP.md#signal) (76)
-- [Computational Pathology｜计算病理](ICASSP.md#pathology) (27)
-- [Public Health & Epidemiology｜公共卫生与流行病学](ICASSP.md#publichealth) (3)
-- [Drug Discovery, Therapeutics & Treatment Planning｜药物发现、治疗与治疗规划](ICASSP.md#drug) (10)
-- [Genomics, Omics & Cell Biology｜基因组、组学与细胞生物学](ICASSP.md#omics) (8)
-- [EHR, Clinical Prediction & Decision Support｜电子病历、临床预测与决策支持](ICASSP.md#ehr) (7)
-- [Segmentation｜分割](ICASSP.md#segmentation) (83)
-- [Registration｜配准](ICASSP.md#registration) (4)
-- [Reconstruction & Image Enhancement｜重建与图像增强](ICASSP.md#reconstruction) (31)
-- [Image Synthesis, Generation & Augmentation｜图像合成、生成与数据增强](ICASSP.md#synthesis) (16)
-- [Medical Vision-Language & Multimodal LLMs｜医学视觉-语言与多模态大模型](ICASSP.md#vlm) (11)
-- [Medical LLMs, Agents & Reasoning｜医学大语言模型、智能体与推理](ICASSP.md#llm) (20)
-- [Clinical & Biomedical NLP｜临床与生物医学自然语言处理](ICASSP.md#nlp) (9)
-- [Foundation Models & Multimodal Representation Learning｜基础模型与多模态表征学习](ICASSP.md#foundation) (7)
-- [Trustworthy & Robust AI: Fairness, Privacy, Generalization & Explainability｜可信与鲁棒AI：公平、隐私、泛化与可解释](ICASSP.md#trust) (11)
-- [Datasets & Benchmarks｜数据集与基准](ICASSP.md#dataset) (1)
-- [Diagnosis, Detection & Classification｜诊断、检测与分类](ICASSP.md#diagnosis) (35)
-- [Human-Centered Health & Interaction Design｜以人为中心的健康与交互设计](ICASSP.md#hci) (2)
+<details><summary>IJCAI · 20 个主题</summary>
 
-## [CVPR 2026](CVPR.md) · 182 篇
+[组学与细胞生物学 11](IJCAI.md#omics) · [电子病历与决策支持 9](IJCAI.md#ehr) · [分割 9](IJCAI.md#segmentation) · [医学大模型与智能体 9](IJCAI.md#llm) · [药物发现与治疗 8](IJCAI.md#drug) · [脑机接口与神经信号 7](IJCAI.md#neuro) · [可信与鲁棒 AI 7](IJCAI.md#trust) · [图像生成 6](IJCAI.md#synthesis) · [生理信号与可穿戴设备 5](IJCAI.md#signal) · [公共卫生 5](IJCAI.md#publichealth) · [诊断与检测 5](IJCAI.md#diagnosis) · [计算病理 4](IJCAI.md#pathology) · [重建与增强 4](IJCAI.md#reconstruction) · [手术与介入机器人 3](IJCAI.md#surgery) · [医学视觉语言模型 3](IJCAI.md#vlm) · [临床与生物医学 NLP 3](IJCAI.md#nlp) · [医学报告生成 2](IJCAI.md#report) · [心理健康 2](IJCAI.md#mental) · [基础模型与表征学习 2](IJCAI.md#foundation) · [数据集与基准 1](IJCAI.md#dataset)
 
-- [Medical Report Generation｜医学报告生成](CVPR.md#report) (8)
-- [Mental Health & Psychiatry｜心理健康与精神疾病](CVPR.md#mental) (1)
-- [Surgery, Endoscopy & Interventional Robotics｜手术、内镜与介入机器人](CVPR.md#surgery) (11)
-- [Brain Decoding, BCI & Neural Signals｜脑解码、脑机接口与神经信号](CVPR.md#neuro) (13)
-- [Physiological Signals & Wearable Health｜生理信号与可穿戴健康](CVPR.md#signal) (3)
-- [Computational Pathology｜计算病理](CVPR.md#pathology) (24)
-- [Drug Discovery, Therapeutics & Treatment Planning｜药物发现、治疗与治疗规划](CVPR.md#drug) (3)
-- [Genomics, Omics & Cell Biology｜基因组、组学与细胞生物学](CVPR.md#omics) (12)
-- [EHR, Clinical Prediction & Decision Support｜电子病历、临床预测与决策支持](CVPR.md#ehr) (3)
-- [Segmentation｜分割](CVPR.md#segmentation) (33)
-- [Registration｜配准](CVPR.md#registration) (2)
-- [Reconstruction & Image Enhancement｜重建与图像增强](CVPR.md#reconstruction) (12)
-- [Image Synthesis, Generation & Augmentation｜图像合成、生成与数据增强](CVPR.md#synthesis) (11)
-- [Medical Vision-Language & Multimodal LLMs｜医学视觉-语言与多模态大模型](CVPR.md#vlm) (21)
-- [Medical LLMs, Agents & Reasoning｜医学大语言模型、智能体与推理](CVPR.md#llm) (6)
-- [Clinical & Biomedical NLP｜临床与生物医学自然语言处理](CVPR.md#nlp) (2)
-- [Foundation Models & Multimodal Representation Learning｜基础模型与多模态表征学习](CVPR.md#foundation) (5)
-- [Trustworthy & Robust AI: Fairness, Privacy, Generalization & Explainability｜可信与鲁棒AI：公平、隐私、泛化与可解释](CVPR.md#trust) (3)
-- [Datasets & Benchmarks｜数据集与基准](CVPR.md#dataset) (2)
-- [Diagnosis, Detection & Classification｜诊断、检测与分类](CVPR.md#diagnosis) (7)
+</details>
 
-## [DASFAA 2026](DASFAA.md) · 21 篇
+<details><summary>ISMB · 6 个主题</summary>
 
-- [Mental Health & Psychiatry｜心理健康与精神疾病](DASFAA.md#mental) (2)
-- [Brain Decoding, BCI & Neural Signals｜脑解码、脑机接口与神经信号](DASFAA.md#neuro) (3)
-- [Physiological Signals & Wearable Health｜生理信号与可穿戴健康](DASFAA.md#signal) (1)
-- [Drug Discovery, Therapeutics & Treatment Planning｜药物发现、治疗与治疗规划](DASFAA.md#drug) (8)
-- [Genomics, Omics & Cell Biology｜基因组、组学与细胞生物学](DASFAA.md#omics) (3)
-- [Medical Vision-Language & Multimodal LLMs｜医学视觉-语言与多模态大模型](DASFAA.md#vlm) (2)
-- [Medical LLMs, Agents & Reasoning｜医学大语言模型、智能体与推理](DASFAA.md#llm) (1)
-- [Foundation Models & Multimodal Representation Learning｜基础模型与多模态表征学习](DASFAA.md#foundation) (1)
+[组学与细胞生物学 28](ISMB.md#omics) · [药物发现与治疗 4](ISMB.md#drug) · [医学大模型与智能体 2](ISMB.md#llm) · [诊断与检测 2](ISMB.md#diagnosis) · [临床与生物医学 NLP 1](ISMB.md#nlp) · [可信与鲁棒 AI 1](ISMB.md#trust)
+
+</details>
+
+<details><summary>KDD · 16 个主题</summary>
+
+[组学与细胞生物学 27](KDD.md#omics) · [药物发现与治疗 18](KDD.md#drug) · [电子病历与决策支持 14](KDD.md#ehr) · [脑机接口与神经信号 8](KDD.md#neuro) · [生理信号与可穿戴设备 8](KDD.md#signal) · [医学大模型与智能体 8](KDD.md#llm) · [心理健康 5](KDD.md#mental) · [公共卫生 5](KDD.md#publichealth) · [医学视觉语言模型 5](KDD.md#vlm) · [计算病理 3](KDD.md#pathology) · [临床与生物医学 NLP 2](KDD.md#nlp) · [基础模型与表征学习 2](KDD.md#foundation) · [可信与鲁棒 AI 2](KDD.md#trust) · [数据集与基准 1](KDD.md#dataset) · [形状建模与数字孪生 1](KDD.md#shape) · [健康交互设计 1](KDD.md#hci)
+
+</details>
+
+<details><summary>MICCAI · 25 个主题</summary>
+
+[分割 210](MICCAI.md#segmentation) · [诊断与检测 104](MICCAI.md#diagnosis) · [手术与介入机器人 99](MICCAI.md#surgery) · [计算病理 90](MICCAI.md#pathology) · [重建与增强 87](MICCAI.md#reconstruction) · [图像生成 79](MICCAI.md#synthesis) · [基础模型与表征学习 63](MICCAI.md#foundation) · [脑机接口与神经信号 56](MICCAI.md#neuro) · [可信与鲁棒 AI 53](MICCAI.md#trust) · [医学大模型与智能体 51](MICCAI.md#llm) · [医学视觉语言模型 46](MICCAI.md#vlm) · [医学报告生成 42](MICCAI.md#report) · [电子病历与决策支持 42](MICCAI.md#ehr) · [形状建模与数字孪生 25](MICCAI.md#shape) · [组学与细胞生物学 20](MICCAI.md#omics) · [生理信号与可穿戴设备 18](MICCAI.md#signal) · [配准 16](MICCAI.md#registration) · [临床与生物医学 NLP 14](MICCAI.md#nlp) · [其他 14](MICCAI.md#other) · [数据集与基准 12](MICCAI.md#dataset) · [心理健康 9](MICCAI.md#mental) · [药物发现与治疗 8](MICCAI.md#drug) · [健康交互设计 4](MICCAI.md#hci) · [公共卫生 2](MICCAI.md#publichealth) · [康复与辅助技术 1](MICCAI.md#rehab)
+
+</details>
+
+<details><summary>NeurIPS · 24 个主题</summary>
+
+[组学与细胞生物学 70](NeurIPS.md#omics) · [脑机接口与神经信号 50](NeurIPS.md#neuro) · [医学大模型与智能体 37](NeurIPS.md#llm) · [药物发现与治疗 31](NeurIPS.md#drug) · [计算病理 28](NeurIPS.md#pathology) · [电子病历与决策支持 27](NeurIPS.md#ehr) · [医学视觉语言模型 22](NeurIPS.md#vlm) · [分割 20](NeurIPS.md#segmentation) · [生理信号与可穿戴设备 16](NeurIPS.md#signal) · [图像生成 12](NeurIPS.md#synthesis) · [医学报告生成 10](NeurIPS.md#report) · [基础模型与表征学习 10](NeurIPS.md#foundation) · [可信与鲁棒 AI 8](NeurIPS.md#trust) · [诊断与检测 8](NeurIPS.md#diagnosis) · [心理健康 7](NeurIPS.md#mental) · [手术与介入机器人 7](NeurIPS.md#surgery) · [重建与增强 6](NeurIPS.md#reconstruction) · [数据集与基准 6](NeurIPS.md#dataset) · [公共卫生 5](NeurIPS.md#publichealth) · [形状建模与数字孪生 4](NeurIPS.md#shape) · [康复与辅助技术 2](NeurIPS.md#rehab) · [配准 2](NeurIPS.md#registration) · [临床与生物医学 NLP 2](NeurIPS.md#nlp) · [其他 2](NeurIPS.md#other)
+
+</details>
+
+<details><summary>SDM · 3 个主题</summary>
+
+[组学与细胞生物学 1](SDM.md#omics) · [医学大模型与智能体 1](SDM.md#llm) · [诊断与检测 1](SDM.md#diagnosis)
+
+</details>
+
+<details><summary>UAI · 4 个主题</summary>
+
+[公共卫生 2](UAI.md#publichealth) · [药物发现与治疗 2](UAI.md#drug) · [康复与辅助技术 1](UAI.md#rehab) · [电子病历与决策支持 1](UAI.md#ehr)
+
+</details>

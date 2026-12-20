@@ -1,39 +1,78 @@
-# ICASSP 2026 · 医学 AI 论文
+[首页](../README.md) / [2026](README.md) / ICASSP　·　[ICASSP 2025](../2025/ICASSP.md)　·　[跨会议查找](../TOPICS.md)
 
-> **IEEE International Conference on Acoustics, Speech and Signal Processing** · 级别 B · 相关 Track：Biomedical Imaging & Signal Processing  
-> 收录 **520** 篇 · 范围：IEEE proceedings (main conference) · 来源：[Crossref metadata (DOI links)](https://api.crossref.org/)
+# ICASSP 2026
 
-[← 2026 年目录](README.md) · [← 首页](../README.md)
+IEEE International Conference on Acoustics, Speech and Signal Processing
+
+**520 篇** · 23 个主题 · [Crossref metadata (DOI links)](https://api.crossref.org/) · [投稿方向](../docs/DEADLINES.md#icassp)
+
+> IEEE proceedings (main conference)
 
 ## 目录
 
-- [Medical Report Generation｜医学报告生成](#report) (11)
-- [Mental Health & Psychiatry｜心理健康与精神疾病](#mental) (30)
-- [Surgery, Endoscopy & Interventional Robotics｜手术、内镜与介入机器人](#surgery) (17)
-- [Rehabilitation, Prosthetics & Assistive Technology｜康复、假肢与辅助技术](#rehab) (12)
-- [Brain Decoding, BCI & Neural Signals｜脑解码、脑机接口与神经信号](#neuro) (89)
-- [Physiological Signals & Wearable Health｜生理信号与可穿戴健康](#signal) (76)
-- [Computational Pathology｜计算病理](#pathology) (27)
-- [Public Health & Epidemiology｜公共卫生与流行病学](#publichealth) (3)
-- [Drug Discovery, Therapeutics & Treatment Planning｜药物发现、治疗与治疗规划](#drug) (10)
-- [Genomics, Omics & Cell Biology｜基因组、组学与细胞生物学](#omics) (8)
-- [EHR, Clinical Prediction & Decision Support｜电子病历、临床预测与决策支持](#ehr) (7)
-- [Segmentation｜分割](#segmentation) (83)
-- [Registration｜配准](#registration) (4)
-- [Reconstruction & Image Enhancement｜重建与图像增强](#reconstruction) (31)
-- [Image Synthesis, Generation & Augmentation｜图像合成、生成与数据增强](#synthesis) (16)
-- [Medical Vision-Language & Multimodal LLMs｜医学视觉-语言与多模态大模型](#vlm) (11)
-- [Medical LLMs, Agents & Reasoning｜医学大语言模型、智能体与推理](#llm) (20)
-- [Clinical & Biomedical NLP｜临床与生物医学自然语言处理](#nlp) (9)
-- [Foundation Models & Multimodal Representation Learning｜基础模型与多模态表征学习](#foundation) (7)
-- [Trustworthy & Robust AI: Fairness, Privacy, Generalization & Explainability｜可信与鲁棒AI：公平、隐私、泛化与可解释](#trust) (11)
-- [Datasets & Benchmarks｜数据集与基准](#dataset) (1)
-- [Diagnosis, Detection & Classification｜诊断、检测与分类](#diagnosis) (35)
-- [Human-Centered Health & Interaction Design｜以人为中心的健康与交互设计](#hci) (2)
+| 方向 | 主题与篇数 |
+| :--- | :--- |
+| 语言与基础模型 | [医学大模型与智能体 20](#llm) · [医学视觉语言模型 11](#vlm) · [医学报告生成 11](#report) · [临床与生物医学 NLP 9](#nlp) · [基础模型与表征学习 7](#foundation) |
+| 影像与诊断 | [分割 83](#segmentation) · [诊断与检测 35](#diagnosis) · [计算病理 27](#pathology) · [重建与增强 31](#reconstruction) · [图像生成 16](#synthesis) · [配准 4](#registration) |
+| 临床与健康 | [电子病历与决策支持 7](#ehr) · [心理健康 30](#mental) · [公共卫生 3](#publichealth) · [健康交互设计 2](#hci) |
+| 信号与机器人 | [脑机接口与神经信号 89](#neuro) · [生理信号与可穿戴设备 76](#signal) · [手术与介入机器人 17](#surgery) · [康复与辅助技术 12](#rehab) |
+| 生物医学 | [组学与细胞生物学 8](#omics) · [药物发现与治疗 10](#drug) |
+| 通用方法 | [可信与鲁棒 AI 11](#trust) · [数据集与基准 1](#dataset) |
+
+<a id="llm"></a>
+
+## 医学大语言模型、智能体与推理 · 20 篇
+
+Medical LLMs, Agents & Reasoning
+
+- [A Dataset of Robot-Patient and Doctor-Patient Medical Dialogues for Spoken Language Processing Tasks](https://doi.org/10.1109/icassp55912.2026.11461707)
+- [An Unsupervised Alignment Feature Fusion System for Spoken Language-Based Dementia Detection](https://doi.org/10.1109/icassp55912.2026.11460500)
+- [Biomed-R 2 : Joint Diversity Retrieval and Evidence Reasoning for Biomedical Question Answering](https://doi.org/10.1109/icassp55912.2026.11463381)
+- [BrainBLIP: Bootstrapping Language-Image Pretraining from MRI and Cognition Alignment to Diagnose Multiple Brain Disorders](https://doi.org/10.1109/icassp55912.2026.11461812)
+- [Cancer of Unknown Primary Prediction Via Semantic Prompting and Tumor Environment-Aware Patch Selection](https://doi.org/10.1109/icassp55912.2026.11461807)
+- [Cardiocot: Multimodal Prediction of Mace Recurrence Risk with Hierarchical Chain-of-Thought Reasoning](https://doi.org/10.1109/icassp55912.2026.11461484)
+- [DoctorAgent-RL: A Multi-Agent Collaborative Reinforcement Learning System for Multi-Turn Clinical Dialogue](https://doi.org/10.1109/icassp55912.2026.11460976)
+- [Fine-Tuning Large Audio-Language Models with Lora for Precise Temporal Localization of Prolonged Exposure Therapy Elements](https://doi.org/10.1109/icassp55912.2026.11461247)
+- [From Pixels to Diagnoses: Towards Interpretable Medical Image Retrieval Via LLM-Driven Semantic Enhancement](https://doi.org/10.1109/icassp55912.2026.11462895)
+- [Game-Theoretic Insights into Multi-Agent LLM Debate for Enhanced Clinical Question Answering](https://doi.org/10.1109/icassp55912.2026.11461952)
+- [Learning Class-Conditional Temperature with Entropy Alignment for Medical Image Classification](https://doi.org/10.1109/icassp55912.2026.11461570)
+- [LLM-Enhanced Multimodal Fusion of VOCs, Blood Biomarkers, and Clinical Text for Lung Cancer Screening](https://doi.org/10.1109/icassp55912.2026.11462857)
+- [MAIA: A Multidimensional Benchmark for Assessing Medical AI Agents](https://doi.org/10.1109/icassp55912.2026.11464246)
+- [Med-DGCP: Enhancing Medical Domain Generalization with Distribution-Guided Consistency Prompting](https://doi.org/10.1109/icassp55912.2026.11465001)
+- [Medical ASR Enhancement by Domain-Specific Reinforcement Fine-Tuning](https://doi.org/10.1109/icassp55912.2026.11464359)
+- [MedSpeak: A Knowledge Graph-Aided ASR Error Correction Framework for Spoken Medical QA](https://doi.org/10.1109/icassp55912.2026.11464058)
+- [ONCORAG: A Knowledge Graph-Augmented Rag Framework for Mechanism-Aware Oncology Recommendations](https://doi.org/10.1109/icassp55912.2026.11460327)
+- [Semantic-Guided Modal Alignment for Multimodal Cardiovascular Disease Detection](https://doi.org/10.1109/icassp55912.2026.11462156)
+- [Stress Prediction from Temporal Emotion Trajectories in Clinical Patient-Physician Conversations](https://doi.org/10.1109/icassp55912.2026.11464699)
+- [Ultrasound Image Despeckling Using Deep Reinforcement Learning](https://doi.org/10.1109/icassp55912.2026.11461487)
+
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#llm)
+
+<a id="vlm"></a>
+
+## 医学视觉-语言与多模态大模型 · 11 篇
+
+Medical Vision-Language & Multimodal LLMs
+
+- [A Medical Multimodal Diagnostic Framework Integrating Vision-Language Models and Logic Tree Reasoning](https://doi.org/10.1109/icassp55912.2026.11464831)
+- [Cross-Lingual Alzheimer’s Disease Detection with Multimodal LLMs via Speech Cue-Augmented Prompting and Instruction Tuning](https://doi.org/10.1109/icassp55912.2026.11462438)
+- [Dual-Guided Multi-Granularity Implicit Alignment Network for Medical Visual Question Answering](https://doi.org/10.1109/icassp55912.2026.11461438)
+- [Entropy-Aware Multimodal Preference Optimization for Factuality Alignment in Medical Visual Question Answering](https://doi.org/10.1109/icassp55912.2026.11460518)
+- [Making Medical Vision-Language Models Think Causally Across Modalities with Retrieval-Augmented Cross-Modal Reasoning](https://doi.org/10.1109/icassp55912.2026.11462104)
+- [MedCutMix: A Data-Centric Approach to Improve Radiology Vision-Language Pre-Training with Disease Awareness](https://doi.org/10.1109/icassp55912.2026.11462043)
+- [MedMoVE-HRMLLM: A Mixture-of-Vision-Experts MLLM for Fine-Grained High-Resolution Medical Image Understanding](https://doi.org/10.1109/icassp55912.2026.11462242)
+- [MMRQA: Signal-Enhanced Multimodal Large Language Models for MRI Quality Assessment](https://doi.org/10.1109/icassp55912.2026.11463698)
+- [Multimodal LLMs as Expert Speech Annotators: Acoustic Macro-Descriptors for Parkinson's Detection](https://doi.org/10.1109/icassp55912.2026.11463481)
+- [SpeechCT-CLIP: Distilling Text-Image Knowledge to Speech for Voice-Native Multimodal CT Analysis](https://doi.org/10.1109/icassp55912.2026.11460675)
+- [UTI-LLM: A Personalized Articulatory-Speech Therapy Assistance System Based on Multimodal Large Language Model](https://doi.org/10.1109/icassp55912.2026.11461943)
+
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#vlm)
 
 <a id="report"></a>
 
-## Medical Report Generation｜医学报告生成
+## 医学报告生成 · 11 篇
+
+Medical Report Generation
 
 - [Abnormality-Aware Knowledge Graph and Hierarchical Cross-Attention in LLM for Radiology Report Generation](https://doi.org/10.1109/icassp55912.2026.11464520)
 - [Beyond Averaging: All-Rounder Capability Evaluation for Radiology Report Generation](https://doi.org/10.1109/icassp55912.2026.11461738)
@@ -47,11 +86,313 @@
 - [SURE-Med: Systematic Uncertainty Reduction for Enhanced Reliability in Medical Report Generation](https://doi.org/10.1109/icassp55912.2026.11462049)
 - [TaRA: Token-Aware Recalibration and Attention for Explainable Pathology Reports Classification](https://doi.org/10.1109/icassp55912.2026.11460938)
 
-[↑ 回到目录](#目录)
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#report)
+
+<a id="nlp"></a>
+
+## 临床与生物医学自然语言处理 · 9 篇
+
+Clinical & Biomedical NLP
+
+- [A Long-Form Single-Speaker Real-Time MRI Speech Dataset and Benchmark](https://doi.org/10.1109/icassp55912.2026.11463793)
+- [Agri-Mix:Mutual Information-Guided Hierarchical Fusion for Agricultural Disease Multimodal Relation Extraction](https://doi.org/10.1109/icassp55912.2026.11463045)
+- [Breaking Data Efficiency Dilemma: A Federated and Augmented Learning Framework for Alzheimer’s Disease Detection Via Speech](https://doi.org/10.1109/icassp55912.2026.11463930)
+- [Closed-Loop Co-Adaptive Retinal Coding with Joint Topological-Spectral Feature Learning](https://doi.org/10.1109/icassp55912.2026.11465148)
+- [Estimation of the Hurst Exponent of Noisy or Blurred Fractal Textures. Application to Computer-Aided Mammogram Analysis](https://doi.org/10.1109/icassp55912.2026.11461373)
+- [Interpretable Alzheimer’s Disease Detection Via Multi-Scale Fusion of Disentangled Speech Features](https://doi.org/10.1109/icassp55912.2026.11460895)
+- [Patient Journey Modeling Through Multi-Modal Even Fusion for Early ICD Coding](https://doi.org/10.1109/icassp55912.2026.11463054)
+- [SHARK: Modeling Semantic Hierarchy of Medical Code via Residual K-Means Quantization](https://doi.org/10.1109/icassp55912.2026.11462768)
+- [The Speech Analysis for Neurodegenerative Diseases Challenge](https://doi.org/10.1109/icassp55912.2026.11463257)
+
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#nlp)
+
+<a id="foundation"></a>
+
+## 基础模型与多模态表征学习 · 7 篇
+
+Foundation Models & Multimodal Representation Learning
+
+- [Boot-and-Feedback Framework for Generalist-Expert Model Collaboration in Breast Ultrasound Diagnosis](https://doi.org/10.1109/icassp55912.2026.11460659)
+- [Disentangled Representation Learning with Cross-Factor Constraints for Medical Image Analysis](https://doi.org/10.1109/icassp55912.2026.11461818)
+- [Dynamic Gating Fusion and Multimodal Contrastive Learning for Graph-Based Disease Diagnosis](https://doi.org/10.1109/icassp55912.2026.11461004)
+- [Noise-Robust Contrastive Learning with an MFCC-Conformer for Coronary Artery Disease Detection](https://doi.org/10.1109/icassp55912.2026.11462216)
+- [Optimizing Domain-Adaptive Self-Supervised Learning for Clinical Voice-Based Disease Classification](https://doi.org/10.1109/icassp55912.2026.11464028)
+- [RHV-GACN: A Riemannian Hamiltonian Variational Graph Adversarial Contrastive Network for Brain Age Prediction](https://doi.org/10.1109/icassp55912.2026.11460891)
+- [Robust Multimodal Representation Learning in Healthcare](https://doi.org/10.1109/icassp55912.2026.11464483)
+
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#foundation)
+
+<a id="segmentation"></a>
+
+## 分割 · 83 篇
+
+Segmentation
+
+- [A DyL-UNet Framework Based on Dynamic Learning for Temporally Consistent Echocardiographic Segmentation](https://doi.org/10.1109/icassp55912.2026.11465035)
+- [A Lightweight Semantic Segmentation System for 3D Medical Image](https://doi.org/10.1109/icassp55912.2026.11461368)
+- [A Text-Image Fusion Method with Data Augmentation Capabilities for Referring Medical Image Segmentation](https://doi.org/10.1109/icassp55912.2026.11463850)
+- [ABP-SAM: A Sam-Based Method with Auto Bbox Prompter for Medical Image Segmentation](https://doi.org/10.1109/icassp55912.2026.11462884)
+- [AC-Net: Robust Medical Image Segmentation Using Asymmetric Convolution and Cross-Sparse Attention](https://doi.org/10.1109/icassp55912.2026.11463547)
+- [Adaptive Prototype-Aligned Unpaired Multi-Task Network for Glioma Classification and Segmentation](https://doi.org/10.1109/icassp55912.2026.11463252)
+- [Aligning What You Separate: Denoised Patch Mixing for Source-Free Domain Adaptation in Medical Image Segmentation](https://doi.org/10.1109/icassp55912.2026.11463987)
+- [Auxiliary Tasks Benefit Skin Lesion Segmentation](https://doi.org/10.1109/icassp55912.2026.11462926)
+- [Bidirectional Enhancement Network for Colorectal Polyp Segmentation](https://doi.org/10.1109/icassp55912.2026.11461743)
+- [Boundary-Enhanced Vision Mamba U-Net for Medical Image Segmentation](https://doi.org/10.1109/icassp55912.2026.11465069)
+- [Bridging Intensity and Structure Gaps in Cross-Modality Medical Image Segmentation via Dual Alignment](https://doi.org/10.1109/icassp55912.2026.11460469)
+- [Car-DNet: Dual-Cognitive Few-Shot Medical Image Segmentation Based on Contextual Anchored Semantic Remapping](https://doi.org/10.1109/icassp55912.2026.11462330)
+- [Causal-SAM-LLM: Large Language Models as Causal Reasoners for Robust Medical Segmentation](https://doi.org/10.1109/icassp55912.2026.11460869)
+- [CFAI-Net: Cross-Stage Frequency-Aware Interaction Network For Fine-Grained Medical Image Segmentation](https://doi.org/10.1109/icassp55912.2026.11461950)
+- [ConfMamba-SAM: Structured State Space Modeling with Memory-Augmented Prompting for Automatic Brain Lesion Segmentation](https://doi.org/10.1109/icassp55912.2026.11464340)
+- [Context-Aware 3D Vessel Segmentation with Anatomical Guidance](https://doi.org/10.1109/icassp55912.2026.11465038)
+- [CrossViL: Fusing Cross-Dimensional Features with Rotational Vision-LSTM for Efficient Medical Image Segmentation](https://doi.org/10.1109/icassp55912.2026.11463114)
+- [DCA-Net: An Efficient Network with Dynamic Context-Aware Mechanism for Medical Image Segmentation](https://doi.org/10.1109/icassp55912.2026.11464069)
+- [DCSFF-Net: A Deformable Cross-Scale Feature Fusion Network for Efficient Ultrasound Image Segmentation](https://doi.org/10.1109/icassp55912.2026.11462689)
+- [DDMAMBA: Dual-Scale Constrained Deformable Convolution with Mamba for Medical Image Segmentation](https://doi.org/10.1109/icassp55912.2026.11464750)
+- [DISCERN: Discrepancy Learning for Weakly Supervised Medical Image Segmentation](https://doi.org/10.1109/icassp55912.2026.11464619)
+- [Domain-Invariant Mixed-Domain Semi-Supervised Medical Image Segmentation with Clustered Maximum Mean Discrepancy Alignment](https://doi.org/10.1109/icassp55912.2026.11464345)
+- [DSTCS: Dual-Student Teacher Framework with Segment Anything Model For Semi-Supervised Pubic Symphysis-Fetal Head Segmentation](https://doi.org/10.1109/icassp55912.2026.11464871)
+- [DSVM-UNET : Enhancing VM-UNET With Dual Self-Distillation For Medical Image Segmentation](https://doi.org/10.1109/icassp55912.2026.11464398)
+- [Dual Prototype Learning and Multi-Stream Perturbation for Robust Semi-Supervised Medical Image Segmentation](https://doi.org/10.1109/icassp55912.2026.11463058)
+- [Dual-Decoder Network with Topology Prompting and Edge Refinement for Vascular Segmentation in X-Ray Angiography](https://doi.org/10.1109/icassp55912.2026.11464093)
+- [Dual-Path Latent Diffusion with Multi-Task Interaction for CT-to-PET Translation and Tumor Segmentation](https://doi.org/10.1109/icassp55912.2026.11464494)
+- [E2-CAM: Edge-Enhanced Prototype-Based Class Activation Map for Weakly Supervised Medical Image Segmentation](https://doi.org/10.1109/icassp55912.2026.11463101)
+- [ELAMIX: Towards Stable and Diverse Learning for Semi-Supervised Medical Image Segmentation](https://doi.org/10.1109/icassp55912.2026.11460588)
+- [EU-Mamba as a Convolution-Augmented State Space Models for Efficient Intrapartum Ultrasound Image Segmentation](https://doi.org/10.1109/icassp55912.2026.11462679)
+- [FLE-Umamba: A Vision Mamba-Based Unet for Feature Localization and Extraction in Medical Image Segmentation](https://doi.org/10.1109/icassp55912.2026.11462638)
+- [Frequency-Aware Mamba: Exploiting Frequency-Domain Priors to Alleviate Class Imbalance in Medical Image Segmentation](https://doi.org/10.1109/icassp55912.2026.11463436)
+- [From Coarse to Fine: Multi-Stage Progressive Network for Colon Polyp Segmentation](https://doi.org/10.1109/icassp55912.2026.11461882)
+- [From Lightweight Client Models to a Foundation Model in One Shot with Generative Distillation for Medical Image Segmentation](https://doi.org/10.1109/icassp55912.2026.11464658)
+- [FS-SAM: Lightweight Cross-Domain Few-Shot Segmentation for Breast Ultrasound Image](https://doi.org/10.1109/icassp55912.2026.11460756)
+- [FTST-Net: A Frequency-Enhanced Two-Stage Transformer Network for 3D Segmentation of HIE Small Diffuse Lesions](https://doi.org/10.1109/icassp55912.2026.11461993)
+- [GUSAM: A General Segmentation Model for Multi-Source and Multi-Organ Ultrasound Medical Images](https://doi.org/10.1109/icassp55912.2026.11464072)
+- [HGFormer: High-Frequency Guided Transformer for Accurate Polyp Segmentation](https://doi.org/10.1109/icassp55912.2026.11461887)
+- [Interactive Consistency and Mutual Independence in Causality for Semi-Supervised Medical Image Segmentation](https://doi.org/10.1109/icassp55912.2026.11461680)
+- [Intra-Class Subdivision for Pixel Contrastive Learning: Application to Semi-Supervised Cardiac Image Segmentation](https://doi.org/10.1109/icassp55912.2026.11462091)
+- [Kalman Filter Based Linear Deformable for Retinal Vessel Segmentation](https://doi.org/10.1109/icassp55912.2026.11462647)
+- [KR-Mamba: Integrating KAN with Reverse-Channel Attention Mamba for Medical Image Segmentation](https://doi.org/10.1109/icassp55912.2026.11463255)
+- [Learning from Disagreement: A Group Decision Simulation Framework for Robust Medical Image Segmentation](https://doi.org/10.1109/icassp55912.2026.11464465)
+- [Learning to See with Words: Text-Guided Boundary-Aware Segmentation of Skin Cancer with Bilateral Decoders](https://doi.org/10.1109/icassp55912.2026.11463844)
+- [Light Yet Effective Adaptations for Multi-Modal Multi-Task 3D Medical Image Segmentation](https://doi.org/10.1109/icassp55912.2026.11462024)
+- [LLM-Guided SAM for Left Ventricle Segmentation and Functional Analysis in Echocardiography](https://doi.org/10.1109/icassp55912.2026.11464908)
+- [LoPr: Loss Prediction-Driven Data Selection for Semi-Supervised Medical Image Segmentation](https://doi.org/10.1109/icassp55912.2026.11463581)
+- [Magic: Masked Anatomical Group Intra Contrastive Learning Framework for 3D Medical Image Segmentation](https://doi.org/10.1109/icassp55912.2026.11464879)
+- [Magnitude-Aware Semantics-Regularized Test-Time Adaptation for Medical Image Segmentation](https://doi.org/10.1109/icassp55912.2026.11463202)
+- [MaHaWave-Net: A Lightweight Multi-Scale Model for Fine-Grained Medical Image Segmentation](https://doi.org/10.1109/icassp55912.2026.11464582)
+- [MambaDATG: Domain-Adaptive Tri-Plane-Gated Pre-training for 3D Abdominal Segmentation](https://doi.org/10.1109/icassp55912.2026.11462566)
+- [MCANet: A Multi-Scale Cross-Level Attention Network for Colorectal Polyp Image Segmentation](https://doi.org/10.1109/icassp55912.2026.11462374)
+- [Modeling Inter-Segment Relationships in Speech for Dementia Detection with Audio Spectrogram Transformers and Graph Attention Networks](https://doi.org/10.1109/icassp55912.2026.11464316)
+- [MQ-UNet: Boundary-Aware Adapter Tuning of SAM2 for Colorectal Polyp Segmentation](https://doi.org/10.1109/icassp55912.2026.11464535)
+- [MQA-NET: Multi-Query Adaptive Network for Generalizable Medical Image Segmentation](https://doi.org/10.1109/icassp55912.2026.11460934)
+- [Multi-Agent Diagnostic Collaboration and Segmentation-Aware Residual Decoding for Hallucination-Resistant Medical VQA](https://doi.org/10.1109/icassp55912.2026.11464397)
+- [Multi-View Echocardiography Segmentation with a Prototype-Prior Guided Multi-Directional UMamba Network](https://doi.org/10.1109/icassp55912.2026.11463317)
+- [Patch-Based Active Source-Free Domain Adaptation for Annotation-Efficient Medical Image Segmentation](https://doi.org/10.1109/icassp55912.2026.11463922)
+- [pFedSAM: Personalized Federated Learning of Segment Anything Model for Medical Image Segmentation](https://doi.org/10.1109/icassp55912.2026.11464856)
+- [PGA: A Prompt-Guided Adapter for Enhancing Deeply Supervised Polyp Segmentation Models](https://doi.org/10.1109/icassp55912.2026.11463028)
+- [Physiologically Informed Attention: Tackling Class Imbalance in Myocardial Infarction Localization with an ST-Segment Guided Transformer](https://doi.org/10.1109/icassp55912.2026.11461424)
+- [PMSS-NeXt: An Efficient Polarized Multi-Scale Synergy Network for Complex Medical Image Segmentation](https://doi.org/10.1109/icassp55912.2026.11463384)
+- [Prototype Learning-Based Few-Shot Medical Image Segmentation Framework Using Clip-Aided U-Net Model](https://doi.org/10.1109/icassp55912.2026.11464542)
+- [SAM-GT: SAM as a General Teacher Enhances Medical Image Segmentation by Distilling Only What Matters](https://doi.org/10.1109/icassp55912.2026.11462955)
+- [SAMM: Segment Anything Mamba Model for General Medical Image Segmentation](https://doi.org/10.1109/icassp55912.2026.11465002)
+- [SCMC-Net: Leveraging Self-Calibrated Channel Attention and Multiple Convolutions for Robust Skin Lesion Segmentation](https://doi.org/10.1109/icassp55912.2026.11463750)
+- [SegMaDiff: Segmentation-Guided Mamba Dynamic Diffusion Model for Anatomy-Preserving MRI Generation](https://doi.org/10.1109/icassp55912.2026.11464098)
+- [Semi-Supervised Mamba Network with Edge Adaptation for Brain Tumor Segmentation](https://doi.org/10.1109/icassp55912.2026.11464014)
+- [Semi-Supervised Medical Image Segmentation with Progressive Reliable Feature Enhancement Learning](https://doi.org/10.1109/icassp55912.2026.11461919)
+- [Semi-Supervised Segmentation Of Teeth And Root Canals For Bitewing X-Ray Images Incorporating One-Dimensional Anatomical Priors](https://doi.org/10.1109/icassp55912.2026.11462988)
+- [SemiTooth: A Generalizable Semi-Supervised Framework for Multi-Source Tooth Segmentation](https://doi.org/10.1109/icassp55912.2026.11465099)
+- [SF-SEG: Optimizing Spatial-Frequency Domain for Fetal Head and Pubic Symphysis Segmentation in Ultrasound Images Analysis](https://doi.org/10.1109/icassp55912.2026.11462848)
+- [SKIN-PAS: Skin Lesion Segmentation Through Parameter-Efficient Adaptation of SAMv2](https://doi.org/10.1109/icassp55912.2026.11464586)
+- [SPC-Seg: A Sam-Guided Progressive Consistency Framework with Anatomical Priors for Scribble-Supervised Segmentation](https://doi.org/10.1109/icassp55912.2026.11463864)
+- [TCATSEG: A Tooth Center-Wise Attention Network for 3D Dental Model Semantic Segmentation](https://doi.org/10.1109/icassp55912.2026.11460537)
+- [TGME-Net: Text-Guided Multi-Scale Enhancement Network for Semi-Supervised Medical Image Segmentation](https://doi.org/10.1109/icassp55912.2026.11463310)
+- [Uncertainty-Gated Deformable Network for Breast Tumor Segmentation in MR Images](https://doi.org/10.1109/icassp55912.2026.11462597)
+- [Unsupervised Domain Adaptation with Contrastive Learning for Cross-Modality and Cross-Site Medical Image Segmentation](https://doi.org/10.1109/icassp55912.2026.11463524)
+- [VasGuideNet: Vascular Topology-Guided Couinaud Liver Segmentation with Structural Contrastive Loss](https://doi.org/10.1109/icassp55912.2026.11464656)
+- [WAM-UNet: A Hybrid U-Net Architecture with WMAA and AEMamba for Medical Image Segmentation](https://doi.org/10.1109/icassp55912.2026.11461437)
+- [Wave-GMS: Lightweight Multi-Scale Generative Model for Medical Image Segmentation](https://doi.org/10.1109/icassp55912.2026.11460419)
+- [Weakly Supervised Medical Image Segmentation with Feature Reference Enhanced Prompt](https://doi.org/10.1109/icassp55912.2026.11460635)
+- [XNET-DT: Direction-Aware and Resource-Balanced Dual-Tree Complex Wavelet Network for Fully- and Semi-Supervised Coronary Artery Segmentation](https://doi.org/10.1109/icassp55912.2026.11460651)
+
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#segmentation)
+
+<a id="diagnosis"></a>
+
+## 诊断、检测与分类 · 35 篇
+
+Diagnosis, Detection & Classification
+
+- [A Mixed Precision FFT with Applications in MRI](https://doi.org/10.1109/icassp55912.2026.11462990)
+- [Adaptive Static-Dynamic Functional Connectivity Feature Fusion for Diagnosis of Mild Cognitive Impairment](https://doi.org/10.1109/icassp55912.2026.11460687)
+- [Adaptive Token-Sparse CNN-Transformer (ATS-CT) for Multi-Center FDG-PET Differential Diagnosis of Parkinsonian Disorders](https://doi.org/10.1109/icassp55912.2026.11461531)
+- [AERIS-RTDetR: Ultrasound-Aware Real-Time Detection with Orthogonal Aniso-Scale Blocks And Echogenicity-Guided Fusion](https://doi.org/10.1109/icassp55912.2026.11461699)
+- [Automatic Identification of Retinopathy From Optical Coherence Tomography Images Via A Similarity Matching Approach](https://doi.org/10.1109/icassp55912.2026.11462450)
+- [Bidirectional Variational Learning with Modal-Scale Experts: Advancing Few-Shot 1P/19Q Co-Deletion Prediction in Glioma MRI](https://doi.org/10.1109/icassp55912.2026.11460806)
+- [CANDY-Net: Cross-Modal Aligned Dual-Stream Network with Hierarchical Spatial-Frequency Features for Alzheimer’s Disease Classification](https://doi.org/10.1109/icassp55912.2026.11463439)
+- [CCTB-YOLO: A Framework Based on Cross-Channel and Cell-Density Attention for Tumor Budding Detection in Colorectal Cancer](https://doi.org/10.1109/icassp55912.2026.11464897)
+- [CSD-Fusion: A Common-Specific Decoupling Multimodal Medical Image Fusion Framework](https://doi.org/10.1109/icassp55912.2026.11462320)
+- [DCFusion: Dynamic Continuous Fusion of Medical Images Based on Intensity-Varying Flow](https://doi.org/10.1109/icassp55912.2026.11464090)
+- [DD-SimuNet: A Dual-Domain Deep Learning Framework for Accurate and Efficient MRI Bloch Simulation](https://doi.org/10.1109/icassp55912.2026.11462448)
+- [DS-CD Fusion: A Dual-Stream Cross-Domain Multimodal Medical Image Fusion Model](https://doi.org/10.1109/icassp55912.2026.11463410)
+- [DSGPNet: Graph Propagation Network Based on Dynamic Tracking and Static Synchronization for Brain Disorder Identification](https://doi.org/10.1109/icassp55912.2026.11463099)
+- [Duotracker: Confidence-Routed Eye Tracking for Digital Biomarkers in Clinical Screening](https://doi.org/10.1109/icassp55912.2026.11461000)
+- [Dynamic Puncture Positioning Detection for Thyroid Nodules Via Local-Global Temporal Fusion](https://doi.org/10.1109/icassp55912.2026.11464654)
+- [F2G-AMD: Feature-to-Graph Affinity with Large-Kernel Attention for AMD Grading Using Fundus Images](https://doi.org/10.1109/icassp55912.2026.11462802)
+- [FATE-YOLO: Fourier-Taylor Convolution and Entropy-Gated Dual-Affinity for Brain Tumor Detection](https://doi.org/10.1109/icassp55912.2026.11463467)
+- [FetalUS-Net: A Hybrid Mamba-Attention Network for Automated Recognition of Standard Fetal Ultrasound Planes](https://doi.org/10.1109/icassp55912.2026.11463995)
+- [From HSV to Lab: Color Semantic Modulation and Perceptual Constraints in Multimodal Medical Image Fusion](https://doi.org/10.1109/icassp55912.2026.11460384)
+- [Hybrid Hierarchical-Pyramid Transformer Cascade Class-Aware Selector for Colorectal Lesion Classification](https://doi.org/10.1109/icassp55912.2026.11461292)
+- [LoFemEcho: Resource-Efficient and Scalable Echocardiographic Cardiac Function Assessment](https://doi.org/10.1109/icassp55912.2026.11461659)
+- [MammoDINO: Anatomically Aware Self-Supervision for Mammographic Images](https://doi.org/10.1109/icassp55912.2026.11463730)
+- [MSDFNET: An Aggregation Perception-Based Multi-Modal Skin Lesion Classification Network](https://doi.org/10.1109/icassp55912.2026.11463118)
+- [Multi-Modal Deep Learning Framework with Attention-Based Fusion and Personalized Baseline Modeling for Automated Movement Disorder Pattern Recognition in Clinical Video Analysis](https://doi.org/10.1109/icassp55912.2026.11465085)
+- [Multimodal Palpation Sensing for Precise Prediction of Breast Lump Hardness and Size](https://doi.org/10.1109/icassp55912.2026.11464121)
+- [Pairs, Not Labels: Predicting Protein-Phenotype Associations via Link Prediction](https://doi.org/10.1109/icassp55912.2026.11464357)
+- [PEAG-Det: A Dual-Stream Phase- and Edge-Aware Framework with Adaptive Gating for Cross-Phase Tumor Detection](https://doi.org/10.1109/icassp55912.2026.11465124)
+- [Quantitative Assessment of Pleural Sliding Velocity using Lung Ultrasound Spectroscopy: First Clinical Study on in-vivo Radio-Frequency Data](https://doi.org/10.1109/icassp55912.2026.11465109)
+- [Resource-Efficient Vision Transformers for Multi-Scale Chest X-Ray Analysis with Distillation, Compression, and Coresets](https://doi.org/10.1109/icassp55912.2026.11464164)
+- [Salient Diagnostic Value Perception For Preoperative Posterior Fossa Tumor Diagnosis](https://doi.org/10.1109/icassp55912.2026.11460465)
+- [Simu-Net-3D: Ultra-Fast 3D Bloch Simulation of Magnetic Resonance Imaging Based on Deep Learning](https://doi.org/10.1109/icassp55912.2026.11461912)
+- [Sparsity-based learning enables absorption contrast of mixed-contrast objects in tomographic X-ray near-field holography](https://doi.org/10.1109/icassp55912.2026.11461296)
+- [Structural Complexity of Brain Mri Reveals Age-Associated Patterns](https://doi.org/10.1109/icassp55912.2026.11463337)
+- [Token Differential Neural Computer for 3D Biomedical Image Analysis](https://doi.org/10.1109/icassp55912.2026.11462503)
+- [VoxTST: A Voxel-Level Temporal-Spatial Transformer for Brain Disorder Diagnosis](https://doi.org/10.1109/icassp55912.2026.11461382)
+
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#diagnosis)
+
+<a id="pathology"></a>
+
+## 计算病理 · 27 篇
+
+Computational Pathology
+
+- [Attention Alignment for Single Domain Generalization in Histopathology](https://doi.org/10.1109/icassp55912.2026.11462561)
+- [BAHOP: Similarity-Based Basin Hopping for A Fast Hyper-Parameter Search in WSI Classification](https://doi.org/10.1109/icassp55912.2026.11464884)
+- [Conditional Random Fields for Interactive Refinement of Histopathological Predictions](https://doi.org/10.1109/icassp55912.2026.11460329)
+- [CPMIL: Compound Prototype-Based Multiple Instance Learning for Whole Slide Image Classification](https://doi.org/10.1109/icassp55912.2026.11462655)
+- [Deformable Attention Graph Representation Learning for Histopathology Whole Slide Image Analysis](https://doi.org/10.1109/icassp55912.2026.11464653)
+- [Dual-Granularity Intracranial Hemorrhage Detection Based on Multiple Instance Learning](https://doi.org/10.1109/icassp55912.2026.11462565)
+- [Enhancing Small Cell Detection in Whole Slide Images with Saliency-Guided Transformers](https://doi.org/10.1109/icassp55912.2026.11461218)
+- [FreqMIL: Frequency-Aware Mamba Multi-Instance Learning for Acute Leukemia Typing](https://doi.org/10.1109/icassp55912.2026.11464840)
+- [Global Context-Aware Multi-Instance Learning for Whole Slide Image Classification](https://doi.org/10.1109/icassp55912.2026.11465150)
+- [Individualized Brain Asymmetry Modeling with Multimodal Pathological Consistency for Alzheimer’s Disease Diagnosis](https://doi.org/10.1109/icassp55912.2026.11461533)
+- [Knowledge-Guided Dynamic Contextual Feature Aggregation for Few-Shot Whole Slide Image Classification](https://doi.org/10.1109/icassp55912.2026.11463300)
+- [MERI-VL-MIL: Multi-Expert Reasoning-Informed Vision-Language Multi-Instance Learning for Few-Shot Cancer Subtyping](https://doi.org/10.1109/icassp55912.2026.11463619)
+- [Morphological Prior-Guided Multiple Instance Learning for Robust Out-of-domain Whole Slide Image Classification](https://doi.org/10.1109/icassp55912.2026.11463085)
+- [PDCL-AligNet: Progressive Contrastive Learning Network with Cross-View Feature Alignment for cell Classification](https://doi.org/10.1109/icassp55912.2026.11463510)
+- [Personalized Cell Segmentation: Benchmark and Framework for Reference-Guided Cell Type Segmentation](https://doi.org/10.1109/icassp55912.2026.11460778)
+- [Precise Segmentation of Pathological Liver in 3D CT Scans Using Adaptive Shape Guidance from Prior Appearance](https://doi.org/10.1109/icassp55912.2026.11462741)
+- [Prototype-Based Graph Information Bottleneck for Whole Slide Image Analysis via Task-Relevant Subgraph Extraction](https://doi.org/10.1109/icassp55912.2026.11460328)
+- [QPath: A Question-Aware Multi-Resolution Vision Language Framework for Computational Pathology](https://doi.org/10.1109/icassp55912.2026.11463111)
+- [ReinPath: A Multimodal Reinforcement Learning Approach for Pathology](https://doi.org/10.1109/icassp55912.2026.11463211)
+- [SAM-ALE: Enhancing SAM for Low-Shot Digital Pathology Semantic Segmentation Via an Auxiliary Lightweight Encoder](https://doi.org/10.1109/icassp55912.2026.11462115)
+- [SemaMIL: Semantic-Aware Multiple Instance Learning with Retrieval-Guided State Space Modeling for Whole Slide Images](https://doi.org/10.1109/icassp55912.2026.11464264)
+- [StainPIDR: A Stain Normalization Method for Pathological Images Via Decoupling And Color Codebook-Based Reconstruction](https://doi.org/10.1109/icassp55912.2026.11463417)
+- [Super-Resolution Diffusion Model for Explainable Microscopic Peripheral Blood Cell Image Synthesis](https://doi.org/10.1109/icassp55912.2026.11460898)
+- [Text-Driven Virtual Immunohistochemical Stain Transfer](https://doi.org/10.1109/icassp55912.2026.11461775)
+- [Time-Resolved Neuronal Network Dynamics Distinguish Pathological States in Organoid Models](https://doi.org/10.1109/icassp55912.2026.11461496)
+- [Vector Quantized Stain Disentanglement Network For Stain Normalization Of H&E-Stained Pathological Images](https://doi.org/10.1109/icassp55912.2026.11461403)
+- [Weakly Supervised Cell Segmentation and Tracking with Transformer](https://doi.org/10.1109/icassp55912.2026.11461601)
+
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#pathology)
+
+<a id="reconstruction"></a>
+
+## 重建与图像增强 · 31 篇
+
+Reconstruction & Image Enhancement
+
+- [3D-DOPAMIN: Diffusion-Optimized Projection Algorithm for 3D Multi-Coil MRI Reconstruction](https://doi.org/10.1109/icassp55912.2026.11462255)
+- [A Complex-Domain Coil-Slice Sensitive (CSS) Noise Simulation for MRI: Enabling Strong Generalization in Real Denoising Scenarios](https://doi.org/10.1109/icassp55912.2026.11462036)
+- [A Neural Boosting Framework for Contemporary Trackerless Freehand 3D Ultrasound Reconstruction Estimators](https://doi.org/10.1109/icassp55912.2026.11463870)
+- [Alignment-Aware Unrolling Network for Multimodal MRI Reconstruction](https://doi.org/10.1109/icassp55912.2026.11462916)
+- [Bayesian Uncertainty-Aware MRI Reconstruction](https://doi.org/10.1109/icassp55912.2026.11460398)
+- [C-DCA: Cold-Diffusion Based Domain Adaptation for Pediatric Fast-Scan Pet Denoising](https://doi.org/10.1109/icassp55912.2026.11464764)
+- [CBR: A Cardinal B-Spline Representation for Sparse-View CT Reconstruction](https://doi.org/10.1109/icassp55912.2026.11462215)
+- [CE-DDIM: Conditional Efficient Diffusion Method for Cone-Beam CT Enhancement](https://doi.org/10.1109/icassp55912.2026.11464976)
+- [Decoupled Reconstruction for Low-Dose CT: from SR-Perceptual Recovering to Frequency-Contrastive Fidelity Rebuilding](https://doi.org/10.1109/icassp55912.2026.11461268)
+- [Direct Rician-Domain Processing for Noise-Aware MRI Denoising and Microstructure Preservation](https://doi.org/10.1109/icassp55912.2026.11464216)
+- [DSV-CTGS: Dynamic Sparse-View CT Reconstruction Based on Gaussian Splatting and Prior Transfer](https://doi.org/10.1109/icassp55912.2026.11464624)
+- [Dual-Domain Neural Operators for Discretization Invariant MRI Reconstruction](https://doi.org/10.1109/icassp55912.2026.11462129)
+- [GDNAF-Net: Gaussian Diffusion Combined Neural Attenuation Field Network for Sparse-Angle CBCT Reconstruction](https://doi.org/10.1109/icassp55912.2026.11463247)
+- [HICT: High-Precision 3D CBCT Reconstruction From A Single X-ray](https://doi.org/10.1109/icassp55912.2026.11464420)
+- [Information-Seeking Transmit Beamforming for Cognitive Ultrasound](https://doi.org/10.1109/icassp55912.2026.11463288)
+- [Lamigauss: Pitching Radiative Gaussian for Sparse-View X-Ray Laminography Reconstruction](https://doi.org/10.1109/icassp55912.2026.11460905)
+- [Mem4Teeth: Memory-Guided Point Cloud Completion for Dental Reconstruction](https://doi.org/10.1109/icassp55912.2026.11462500)
+- [Multi-Expert Distillation for Degradation-Aware Low-Dose CT Enhancement](https://doi.org/10.1109/icassp55912.2026.11464452)
+- [Orthotvnet: A Self-Supervised Denoising Method on Raw Mesh for Complex Dental Geometry](https://doi.org/10.1109/icassp55912.2026.11462012)
+- [Physics-Driven 3D Gaussian Rendering for Zero-Shot MRI Super-Resolution](https://doi.org/10.1109/icassp55912.2026.11462033)
+- [Physics-Guided Ultrasound Neural Radiance Fields Via Conical Acoustic Sampling and Integrated Positional Encoding](https://doi.org/10.1109/icassp55912.2026.11460684)
+- [Plug-in-and-Play Dual-Domain Mixup Augmentation Network for PET Denoising at Multiple Dose Levels](https://doi.org/10.1109/icassp55912.2026.11461611)
+- [Progressively Texture-Aware Diffusion for Contrast-Enhanced Sparse-View CT](https://doi.org/10.1109/icassp55912.2026.11460726)
+- [Regularizing INR with Diffusion Prior for Self-Supervised 3D Reconstruction OF Neutron Computed Tomography Data](https://doi.org/10.1109/icassp55912.2026.11464479)
+- [Rethinking Multi-Scale Representations in Low-Dose CT Denoising](https://doi.org/10.1109/icassp55912.2026.11464293)
+- [Self-Supervised Deep Convolutional Reconstruction for Low-Light X-Ray Fluorescence Ghost Imaging](https://doi.org/10.1109/icassp55912.2026.11464923)
+- [SSCM: A Spatial-Semantic Consistent Model for Multi-Contrast MRI Super-Resolution](https://doi.org/10.1109/icassp55912.2026.11464902)
+- [Task-Based Adaptive Transmit Beamforming for Efficient Ultrasound Quantification](https://doi.org/10.1109/icassp55912.2026.11461349)
+- [Unified MRI Harmonization with Parameter and Image-Style-Conditioned Multi-Modal Contrastive Constraints](https://doi.org/10.1109/icassp55912.2026.11460841)
+- [Wavelet-Consistent Diffusion Posterior Sampling for Limited-Angle and Sparse-View CT Reconstruction](https://doi.org/10.1109/icassp55912.2026.11463988)
+- [X-Ray Near-Field Holotomography Reconstruction Using Implicit Neural Representations](https://doi.org/10.1109/icassp55912.2026.11463026)
+
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#reconstruction)
+
+<a id="synthesis"></a>
+
+## 图像合成、生成与数据增强 · 16 篇
+
+Image Synthesis, Generation & Augmentation
+
+- [A Competition-Cooperation Graph Adversarial Augmentation Learning with Application to Brain Disease Detection](https://doi.org/10.1109/icassp55912.2026.11461227)
+- [AWDiff: An a Trous Wavelet Diffusion Model for Lung Ultrasound Image Synthesis](https://doi.org/10.1109/icassp55912.2026.11462636)
+- [Beyond Diffusion: Rethinking Brain MRI Translation with Shortflow’s Bidirectional Arbitrary-Step Transport](https://doi.org/10.1109/icassp55912.2026.11464930)
+- [Cross-Modal Guidance for Fast Diffusion-Based Computed Tomography](https://doi.org/10.1109/icassp55912.2026.11460705)
+- [Decoupling Geometry and Appearance: Synthesizing 3D Medical Images with Intrinsic Correspondence](https://doi.org/10.1109/icassp55912.2026.11462785)
+- [Diffusion Bridges with Dual Conditioning and Trajectory Consistency for Multi-Contrast MRI Translation](https://doi.org/10.1109/icassp55912.2026.11464319)
+- [Diffusion-Driven Facial Expression Synthesis and Multi-Scale Feature Fusion: Advancing Early Diagnosis of Parkinson’s Disease](https://doi.org/10.1109/icassp55912.2026.11462858)
+- [Disentangling Physiology from Fidelity: Latent-Guided Diffusion Models for Cross-Modal Cardiac Synthesis](https://doi.org/10.1109/icassp55912.2026.11464795)
+- [FlowDiff: Integrating Optical Flow Priors with Diffusion for High-Fidelity Medical Image Interpolation](https://doi.org/10.1109/icassp55912.2026.11460807)
+- [Leveraging Text-to-Speech and Voice Conversion as Data Augmentation for Alzheimer's Disease Detection from Spontaneous Speech](https://doi.org/10.1109/icassp55912.2026.11462646)
+- [MedFact-R1: Towards Factual Medical Reasoning Via Pseudo-Label Augmentation](https://doi.org/10.1109/icassp55912.2026.11462237)
+- [Print2Volume: Synthetic OCT-based 3D Fingerprint Volume Generator](https://doi.org/10.1109/icassp55912.2026.11461675)
+- [PRISM-UNET: A Physics-Guided, Projection-Regularized, Informed State-Space Multiresolution Unet for Medical Image Translation](https://doi.org/10.1109/icassp55912.2026.11460876)
+- [Structured Light Centerline Extraction for Intraoral Images Via Synthetic Data Augmentation with Synthetic Stripe Renderer](https://doi.org/10.1109/icassp55912.2026.11462787)
+- [TArchVGAN: Automatic Tooth Arrangement via Dental Arch Variability-Aware Gan](https://doi.org/10.1109/icassp55912.2026.11463150)
+- [Uncovering Overconfident Failures in CXR Models via Augmentation-Sensitivity Risk Scoring](https://doi.org/10.1109/icassp55912.2026.11463914)
+
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#synthesis)
+
+<a id="registration"></a>
+
+## 配准 · 4 篇
+
+Registration
+
+- [An Edge-Guided Effective Spatial Domain Registration Network for Brain MRI](https://doi.org/10.1109/icassp55912.2026.11461914)
+- [BTRFusion: Misaligned Medical Image Fusion via Bidirectional Translation and Registration](https://doi.org/10.1109/icassp55912.2026.11460786)
+- [From Organ to Pixel: Hierarchical Contrastive Learning for Cross-Modality Medical Image Registration](https://doi.org/10.1109/icassp55912.2026.11461832)
+- [Unsupervised Multi-Modal Medical Image Registration via Structure-Preserving Modality Translation and Incremental Patch-Wise Contrastive Learning](https://doi.org/10.1109/icassp55912.2026.11460910)
+
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#registration)
+
+<a id="ehr"></a>
+
+## 电子病历、临床预测与决策支持 · 7 篇
+
+EHR, Clinical Prediction & Decision Support
+
+- [An Anomaly-Aware and Audio-Enhanced Dual-Pathway Framework for Alzheimer’s Disease Progression Classification](https://doi.org/10.1109/icassp55912.2026.11465047)
+- [Collaborative Standardization of Multi-Center Clinical Data Using Distribution-Aware LLM Fusion](https://doi.org/10.1109/icassp55912.2026.11462003)
+- [CoMoS: A Multi-Modal Cancer Survival Prediction Framework Based on Morphological-Spatial Collaborative Compression](https://doi.org/10.1109/icassp55912.2026.11462269)
+- [Cross-Representation Benchmarking in Time-Series Electronic Health Records for Clinical Outcome Prediction](https://doi.org/10.1109/icassp55912.2026.11462127)
+- [OT-AMF: An Optimal Transport-Based Adaptive Multi-Scale Fusion Framework for Cancer Survival Prediction](https://doi.org/10.1109/icassp55912.2026.11460638)
+- [VP-GNN: A Unified Graph Framework for Variable-Wise and Patch-Wise Modeling of Irregular Clinical Time Series](https://doi.org/10.1109/icassp55912.2026.11461796)
+- [When Voice Matters: A Controlled Study of Audio LLM Behavior in Clinical Decision-Making](https://doi.org/10.1109/icassp55912.2026.11463343)
+
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#ehr)
 
 <a id="mental"></a>
 
-## Mental Health & Psychiatry｜心理健康与精神疾病
+## 心理健康与精神疾病 · 30 篇
+
+Mental Health & Psychiatry
 
 - [A Consistent Learning Depression Detection Framework Integrating Multi-View Attention](https://doi.org/10.1109/icassp55912.2026.11464848)
 - [A Point Process Model of Skin Conductance Responses in a Stroop Task for Predicting Depression and Suicidal Ideation](https://doi.org/10.1109/icassp55912.2026.11460710)
@@ -84,54 +425,36 @@
 - [Speaker Anonymisation for Speech-Based Suicide Risk Detection](https://doi.org/10.1109/icassp55912.2026.11462291)
 - [Tensorformer-Based Multimodal Depression Detection from Concurrent Gait Patterns and Physiological Signals](https://doi.org/10.1109/icassp55912.2026.11462947)
 
-[↑ 回到目录](#目录)
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#mental)
 
-<a id="surgery"></a>
+<a id="publichealth"></a>
 
-## Surgery, Endoscopy & Interventional Robotics｜手术、内镜与介入机器人
+## 公共卫生与流行病学 · 3 篇
 
-- [A Differential Denoising Transformer for Polyp Segmentation in Colonoscopy](https://doi.org/10.1109/icassp55912.2026.11460470)
-- [A Video Perspective on Electrocardiograms: Attention-Based Spatiotemporal Modeling](https://doi.org/10.1109/icassp55912.2026.11460566)
-- [CauCLIP: Bridging The Sim-To-Real Gap In Surgical Video Understanding Via Causality-Inspired Vision-Language Modeling](https://doi.org/10.1109/icassp55912.2026.11460411)
-- [Cross-Modal Similar Video Retrieval in Laparoscopic Cholecystectomy Videos Considering Temporal and Hierarchical Information](https://doi.org/10.1109/icassp55912.2026.11461482)
-- [Dense RGB-D Slam for Endoscopic Surgery Via Quadratic Gaussian Splatting, EndoQS-Slam](https://doi.org/10.1109/icassp55912.2026.11464150)
-- [ENDO-G 2 T: Geometry-Guided & Temporally Aware Time-Embedded 4DGS for Endoscopic Scenes](https://doi.org/10.1109/icassp55912.2026.11460625)
-- [Endocaver: Handling Fog, Blur and Glare in Endoscopic Images Via Joint Deblurring-Segmentation](https://doi.org/10.1109/icassp55912.2026.11461918)
-- [HED-GS: High-Fidelity Dynamic Surgical Scene Reconstruction with Hash-Grid Encoder Deformable Gaussian Splatting](https://doi.org/10.1109/icassp55912.2026.11464742)
-- [High-Frequency Aware Adaptation of Foundation Models for Monocular Endoscopic Depth Estimation](https://doi.org/10.1109/icassp55912.2026.11464550)
-- [Knowledge-Contrastive Fine-Grained Attention for CVS Recognition in Cholecystectomy without Dense Labels](https://doi.org/10.1109/icassp55912.2026.11465051)
-- [LED: Real-Time Endoscopic Low-Light Image Enhancement Via Dual-Architecture and Dual-Domain Collaboration](https://doi.org/10.1109/icassp55912.2026.11461679)
-- [Multimodal Fusion-Based IPCLIP Network for Mixed Reality Surgical Assistance](https://doi.org/10.1109/icassp55912.2026.11462313)
-- [Neonatal EEG Seizure Prediction with Quantum-Inspired Continuous-Variable (Bosonic) Reservoir Computing](https://doi.org/10.1109/icassp55912.2026.11460556)
-- [Robust Colonoscopy Polyp Tracking via Online Coreset Appearance Clustering](https://doi.org/10.1109/icassp55912.2026.11463585)
-- [Specular-Aware Lambert Reconstruction for Monocular Endoscopic Depth Estimation](https://doi.org/10.1109/icassp55912.2026.11464281)
-- [Structure-to-Image: Zero-Shot Depth Estimation in Colonoscopy via High-Fidelity Sim-to-Real Adaptation](https://doi.org/10.1109/icassp55912.2026.11462869)
-- [Surgical-Clip: A Dual-Branch Temporal Clip for Surgical Video Recognition](https://doi.org/10.1109/icassp55912.2026.11465022)
+Public Health & Epidemiology
 
-[↑ 回到目录](#目录)
+- [A Scaled Poisson Bayesian Model for Viral Epidemic Monitoring](https://doi.org/10.1109/icassp55912.2026.11463666)
+- [EGMR-YOLO: Advanced Tuberculosis Diagnosis via a Refined YOLO Model](https://doi.org/10.1109/icassp55912.2026.11464766)
+- [M2DP: A Multi-Scale Association Learning Framework for Multi-Category Demand Prediction Under Public Health Emergencies](https://doi.org/10.1109/icassp55912.2026.11462086)
 
-<a id="rehab"></a>
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#publichealth)
 
-## Rehabilitation, Prosthetics & Assistive Technology｜康复、假肢与辅助技术
+<a id="hci"></a>
 
-- [Acoustic Feedback Cancellation in Hearing Aids Exploiting an Inertial Sensor](https://doi.org/10.1109/icassp55912.2026.11462231)
-- [Beamforming Using Virtual Microphones for Hearing Aid Applications](https://doi.org/10.1109/icassp55912.2026.11462612)
-- [Brain-Informed Speech Separation for Cochlear Implants](https://doi.org/10.1109/icassp55912.2026.11462713)
-- [Bringing Multimodal Foundation Models to Hearing Aids](https://doi.org/10.1109/icassp55912.2026.11464213)
-- [DAT-CFTNet: Speech Enhancement for Cochlear Implant Recipients using Attention-based Dual-Path Recurrent Neural Network](https://doi.org/10.1109/icassp55912.2026.11463084)
-- [Decoding Neural Mechanisms of Emotional Processing in Tinnitus: ERP and Gamma-Band EEG Analysis](https://doi.org/10.1109/icassp55912.2026.11464247)
-- [Deep Learning-Based Joint Optimization of Adaptive Feedback Cancellation and Residual Feedback Suppression for Hearing Aids](https://doi.org/10.1109/icassp55912.2026.11463154)
-- [Enhancing Speech Intelligibility Prediction for Hearing Aids with Complementary Speech Foundation Model Representations](https://doi.org/10.1109/icassp55912.2026.11463862)
-- [Low-Power End-to-End Cochlear Implant Speech Denoising with Spiking Neural Networks](https://doi.org/10.1109/icassp55912.2026.11464775)
-- [Multi-Speaker DOA Estimation in Binaural Hearing aids Using Deep Learning and Speaker Count Fusion](https://doi.org/10.1109/icassp55912.2026.11462573)
-- [The 3rd Clarity Prediction Challenge: A Machine Learning Challenge for Hearing aid Speech Intelligibility Prediction](https://doi.org/10.1109/icassp55912.2026.11461465)
-- [Utilizing Information Theoretic Approach to Study Cochlear Neural Degeneration](https://doi.org/10.1109/icassp55912.2026.11460958)
+## 以人为中心的健康与交互设计 · 2 篇
 
-[↑ 回到目录](#目录)
+Human-Centered Health & Interaction Design
+
+- [GRASP: Group-Shapley Feature Selection for Patients](https://doi.org/10.1109/icassp55912.2026.11462660)
+- [Probabilistic Graphical Modeling for Biomedical Signal Completion with Non-Random Missingness on Patient Networks](https://doi.org/10.1109/icassp55912.2026.11463704)
+
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#hci)
 
 <a id="neuro"></a>
 
-## Brain Decoding, BCI & Neural Signals｜脑解码、脑机接口与神经信号
+## 脑解码、脑机接口与神经信号 · 89 篇
+
+Brain Decoding, BCI & Neural Signals
 
 - [A Disentanglement-Driven Dynamic Graph Learning Framework for Interpretable Multimodal Brain Network Analysis](https://doi.org/10.1109/icassp55912.2026.11461585)
 - [A Dual Cross-Attention Graph Transformer for MCI Subtypes Classification on Dense Brain Networks](https://doi.org/10.1109/icassp55912.2026.11460673)
@@ -223,11 +546,13 @@
 - [Temporal Context and Architecture: A Benchmark for Naturalistic EEG Decoding](https://doi.org/10.1109/icassp55912.2026.11460974)
 - [VisCortex: Hierarchical Cortical Fusion for fMRI Image Decoding](https://doi.org/10.1109/icassp55912.2026.11461928)
 
-[↑ 回到目录](#目录)
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#neuro)
 
 <a id="signal"></a>
 
-## Physiological Signals & Wearable Health｜生理信号与可穿戴健康
+## 生理信号与可穿戴健康 · 76 篇
+
+Physiological Signals & Wearable Health
 
 - [A Dual Adaptive Graph Convolution Network for Sleep Stage Classification](https://doi.org/10.1109/icassp55912.2026.11464674)
 - [A Hierarchical Coarse-to-Fine Whisper Adaptation Framework for ALS Dysarthria Severity Estimation](https://doi.org/10.1109/icassp55912.2026.11463559)
@@ -306,55 +631,77 @@
 - [Weighted Temporal Decay Loss for Learning Wearable PPG Data with Sparse Clinical Labels](https://doi.org/10.1109/icassp55912.2026.11462259)
 - [When Children Talk and Machines Listen: Toward an Interpretable Speech-Based Screener for Dutch Developmental Language Disorder](https://doi.org/10.1109/icassp55912.2026.11462967)
 
-[↑ 回到目录](#目录)
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#signal)
 
-<a id="pathology"></a>
+<a id="surgery"></a>
 
-## Computational Pathology｜计算病理
+## 手术、内镜与介入机器人 · 17 篇
 
-- [Attention Alignment for Single Domain Generalization in Histopathology](https://doi.org/10.1109/icassp55912.2026.11462561)
-- [BAHOP: Similarity-Based Basin Hopping for A Fast Hyper-Parameter Search in WSI Classification](https://doi.org/10.1109/icassp55912.2026.11464884)
-- [Conditional Random Fields for Interactive Refinement of Histopathological Predictions](https://doi.org/10.1109/icassp55912.2026.11460329)
-- [CPMIL: Compound Prototype-Based Multiple Instance Learning for Whole Slide Image Classification](https://doi.org/10.1109/icassp55912.2026.11462655)
-- [Deformable Attention Graph Representation Learning for Histopathology Whole Slide Image Analysis](https://doi.org/10.1109/icassp55912.2026.11464653)
-- [Dual-Granularity Intracranial Hemorrhage Detection Based on Multiple Instance Learning](https://doi.org/10.1109/icassp55912.2026.11462565)
-- [Enhancing Small Cell Detection in Whole Slide Images with Saliency-Guided Transformers](https://doi.org/10.1109/icassp55912.2026.11461218)
-- [FreqMIL: Frequency-Aware Mamba Multi-Instance Learning for Acute Leukemia Typing](https://doi.org/10.1109/icassp55912.2026.11464840)
-- [Global Context-Aware Multi-Instance Learning for Whole Slide Image Classification](https://doi.org/10.1109/icassp55912.2026.11465150)
-- [Individualized Brain Asymmetry Modeling with Multimodal Pathological Consistency for Alzheimer’s Disease Diagnosis](https://doi.org/10.1109/icassp55912.2026.11461533)
-- [Knowledge-Guided Dynamic Contextual Feature Aggregation for Few-Shot Whole Slide Image Classification](https://doi.org/10.1109/icassp55912.2026.11463300)
-- [MERI-VL-MIL: Multi-Expert Reasoning-Informed Vision-Language Multi-Instance Learning for Few-Shot Cancer Subtyping](https://doi.org/10.1109/icassp55912.2026.11463619)
-- [Morphological Prior-Guided Multiple Instance Learning for Robust Out-of-domain Whole Slide Image Classification](https://doi.org/10.1109/icassp55912.2026.11463085)
-- [PDCL-AligNet: Progressive Contrastive Learning Network with Cross-View Feature Alignment for cell Classification](https://doi.org/10.1109/icassp55912.2026.11463510)
-- [Personalized Cell Segmentation: Benchmark and Framework for Reference-Guided Cell Type Segmentation](https://doi.org/10.1109/icassp55912.2026.11460778)
-- [Precise Segmentation of Pathological Liver in 3D CT Scans Using Adaptive Shape Guidance from Prior Appearance](https://doi.org/10.1109/icassp55912.2026.11462741)
-- [Prototype-Based Graph Information Bottleneck for Whole Slide Image Analysis via Task-Relevant Subgraph Extraction](https://doi.org/10.1109/icassp55912.2026.11460328)
-- [QPath: A Question-Aware Multi-Resolution Vision Language Framework for Computational Pathology](https://doi.org/10.1109/icassp55912.2026.11463111)
-- [ReinPath: A Multimodal Reinforcement Learning Approach for Pathology](https://doi.org/10.1109/icassp55912.2026.11463211)
-- [SAM-ALE: Enhancing SAM for Low-Shot Digital Pathology Semantic Segmentation Via an Auxiliary Lightweight Encoder](https://doi.org/10.1109/icassp55912.2026.11462115)
-- [SemaMIL: Semantic-Aware Multiple Instance Learning with Retrieval-Guided State Space Modeling for Whole Slide Images](https://doi.org/10.1109/icassp55912.2026.11464264)
-- [StainPIDR: A Stain Normalization Method for Pathological Images Via Decoupling And Color Codebook-Based Reconstruction](https://doi.org/10.1109/icassp55912.2026.11463417)
-- [Super-Resolution Diffusion Model for Explainable Microscopic Peripheral Blood Cell Image Synthesis](https://doi.org/10.1109/icassp55912.2026.11460898)
-- [Text-Driven Virtual Immunohistochemical Stain Transfer](https://doi.org/10.1109/icassp55912.2026.11461775)
-- [Time-Resolved Neuronal Network Dynamics Distinguish Pathological States in Organoid Models](https://doi.org/10.1109/icassp55912.2026.11461496)
-- [Vector Quantized Stain Disentanglement Network For Stain Normalization Of H&E-Stained Pathological Images](https://doi.org/10.1109/icassp55912.2026.11461403)
-- [Weakly Supervised Cell Segmentation and Tracking with Transformer](https://doi.org/10.1109/icassp55912.2026.11461601)
+Surgery, Endoscopy & Interventional Robotics
 
-[↑ 回到目录](#目录)
+- [A Differential Denoising Transformer for Polyp Segmentation in Colonoscopy](https://doi.org/10.1109/icassp55912.2026.11460470)
+- [A Video Perspective on Electrocardiograms: Attention-Based Spatiotemporal Modeling](https://doi.org/10.1109/icassp55912.2026.11460566)
+- [CauCLIP: Bridging The Sim-To-Real Gap In Surgical Video Understanding Via Causality-Inspired Vision-Language Modeling](https://doi.org/10.1109/icassp55912.2026.11460411)
+- [Cross-Modal Similar Video Retrieval in Laparoscopic Cholecystectomy Videos Considering Temporal and Hierarchical Information](https://doi.org/10.1109/icassp55912.2026.11461482)
+- [Dense RGB-D Slam for Endoscopic Surgery Via Quadratic Gaussian Splatting, EndoQS-Slam](https://doi.org/10.1109/icassp55912.2026.11464150)
+- [ENDO-G 2 T: Geometry-Guided & Temporally Aware Time-Embedded 4DGS for Endoscopic Scenes](https://doi.org/10.1109/icassp55912.2026.11460625)
+- [Endocaver: Handling Fog, Blur and Glare in Endoscopic Images Via Joint Deblurring-Segmentation](https://doi.org/10.1109/icassp55912.2026.11461918)
+- [HED-GS: High-Fidelity Dynamic Surgical Scene Reconstruction with Hash-Grid Encoder Deformable Gaussian Splatting](https://doi.org/10.1109/icassp55912.2026.11464742)
+- [High-Frequency Aware Adaptation of Foundation Models for Monocular Endoscopic Depth Estimation](https://doi.org/10.1109/icassp55912.2026.11464550)
+- [Knowledge-Contrastive Fine-Grained Attention for CVS Recognition in Cholecystectomy without Dense Labels](https://doi.org/10.1109/icassp55912.2026.11465051)
+- [LED: Real-Time Endoscopic Low-Light Image Enhancement Via Dual-Architecture and Dual-Domain Collaboration](https://doi.org/10.1109/icassp55912.2026.11461679)
+- [Multimodal Fusion-Based IPCLIP Network for Mixed Reality Surgical Assistance](https://doi.org/10.1109/icassp55912.2026.11462313)
+- [Neonatal EEG Seizure Prediction with Quantum-Inspired Continuous-Variable (Bosonic) Reservoir Computing](https://doi.org/10.1109/icassp55912.2026.11460556)
+- [Robust Colonoscopy Polyp Tracking via Online Coreset Appearance Clustering](https://doi.org/10.1109/icassp55912.2026.11463585)
+- [Specular-Aware Lambert Reconstruction for Monocular Endoscopic Depth Estimation](https://doi.org/10.1109/icassp55912.2026.11464281)
+- [Structure-to-Image: Zero-Shot Depth Estimation in Colonoscopy via High-Fidelity Sim-to-Real Adaptation](https://doi.org/10.1109/icassp55912.2026.11462869)
+- [Surgical-Clip: A Dual-Branch Temporal Clip for Surgical Video Recognition](https://doi.org/10.1109/icassp55912.2026.11465022)
 
-<a id="publichealth"></a>
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#surgery)
 
-## Public Health & Epidemiology｜公共卫生与流行病学
+<a id="rehab"></a>
 
-- [A Scaled Poisson Bayesian Model for Viral Epidemic Monitoring](https://doi.org/10.1109/icassp55912.2026.11463666)
-- [EGMR-YOLO: Advanced Tuberculosis Diagnosis via a Refined YOLO Model](https://doi.org/10.1109/icassp55912.2026.11464766)
-- [M2DP: A Multi-Scale Association Learning Framework for Multi-Category Demand Prediction Under Public Health Emergencies](https://doi.org/10.1109/icassp55912.2026.11462086)
+## 康复、假肢与辅助技术 · 12 篇
 
-[↑ 回到目录](#目录)
+Rehabilitation, Prosthetics & Assistive Technology
+
+- [Acoustic Feedback Cancellation in Hearing Aids Exploiting an Inertial Sensor](https://doi.org/10.1109/icassp55912.2026.11462231)
+- [Beamforming Using Virtual Microphones for Hearing Aid Applications](https://doi.org/10.1109/icassp55912.2026.11462612)
+- [Brain-Informed Speech Separation for Cochlear Implants](https://doi.org/10.1109/icassp55912.2026.11462713)
+- [Bringing Multimodal Foundation Models to Hearing Aids](https://doi.org/10.1109/icassp55912.2026.11464213)
+- [DAT-CFTNet: Speech Enhancement for Cochlear Implant Recipients using Attention-based Dual-Path Recurrent Neural Network](https://doi.org/10.1109/icassp55912.2026.11463084)
+- [Decoding Neural Mechanisms of Emotional Processing in Tinnitus: ERP and Gamma-Band EEG Analysis](https://doi.org/10.1109/icassp55912.2026.11464247)
+- [Deep Learning-Based Joint Optimization of Adaptive Feedback Cancellation and Residual Feedback Suppression for Hearing Aids](https://doi.org/10.1109/icassp55912.2026.11463154)
+- [Enhancing Speech Intelligibility Prediction for Hearing Aids with Complementary Speech Foundation Model Representations](https://doi.org/10.1109/icassp55912.2026.11463862)
+- [Low-Power End-to-End Cochlear Implant Speech Denoising with Spiking Neural Networks](https://doi.org/10.1109/icassp55912.2026.11464775)
+- [Multi-Speaker DOA Estimation in Binaural Hearing aids Using Deep Learning and Speaker Count Fusion](https://doi.org/10.1109/icassp55912.2026.11462573)
+- [The 3rd Clarity Prediction Challenge: A Machine Learning Challenge for Hearing aid Speech Intelligibility Prediction](https://doi.org/10.1109/icassp55912.2026.11461465)
+- [Utilizing Information Theoretic Approach to Study Cochlear Neural Degeneration](https://doi.org/10.1109/icassp55912.2026.11460958)
+
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#rehab)
+
+<a id="omics"></a>
+
+## 基因组、组学与细胞生物学 · 8 篇
+
+Genomics, Omics & Cell Biology
+
+- [A New Adaptive Hybrid Representation Method for Single-Cell Data](https://doi.org/10.1109/icassp55912.2026.11462130)
+- [Impact of PCR Cycles and Mutation Rate on Linear DNA Barcode Detection](https://doi.org/10.1109/icassp55912.2026.11462641)
+- [Leveraging Large Language Models for Single-Cell Foundation Models: Gene Expression Prompting for Cell Type Classification](https://doi.org/10.1109/icassp55912.2026.11462727)
+- [M 2 Reg: Unsupervised Multi-Scale Registration for Multimodal Microscopy](https://doi.org/10.1109/icassp55912.2026.11462169)
+- [Multi-Scale Conditional Generative Modeling for Microscopic Image Restoration](https://doi.org/10.1109/icassp55912.2026.11464102)
+- [Sputter-Aware Focused Particle Beam Microscopy](https://doi.org/10.1109/icassp55912.2026.11464646)
+- [Task-Aware Modality-as-Experts Fusion of NIR and Microscopic Image for Textile Analysis](https://doi.org/10.1109/icassp55912.2026.11464954)
+- [Toward Robust Spatial Multi-Omics Integration: Spatial Multi-Omics Integration via Alignment and Scheduled Diffusion](https://doi.org/10.1109/icassp55912.2026.11461685)
+
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#omics)
 
 <a id="drug"></a>
 
-## Drug Discovery, Therapeutics & Treatment Planning｜药物发现、治疗与治疗规划
+## 药物发现、治疗与治疗规划 · 10 篇
+
+Drug Discovery, Therapeutics & Treatment Planning
 
 - [BICGDDI: Dual-View Learning of Smiles Sequences and Molecular Graphs for Multi-Class Pharmacodynamic Drugdrug Interaction Prediction](https://doi.org/10.1109/icassp55912.2026.11463727)
 - [Compact Representation Learning for Multimodal Drug-Drug Interaction Event Prediction](https://doi.org/10.1109/icassp55912.2026.11462094)
@@ -367,277 +714,13 @@
 - [SwinCBAM-Net: Swin-Transformer-Enhanced Convolutional Block Attention Module-Based Image Refinement Network for CBCT-Guided Radiotherapy](https://doi.org/10.1109/icassp55912.2026.11463997)
 - [TopoBind: Multi-Modal Prediction of Antibody-Antigen Binding Free Energy via Sequence Embeddings and Structural Topology](https://doi.org/10.1109/icassp55912.2026.11463600)
 
-[↑ 回到目录](#目录)
-
-<a id="omics"></a>
-
-## Genomics, Omics & Cell Biology｜基因组、组学与细胞生物学
-
-- [A New Adaptive Hybrid Representation Method for Single-Cell Data](https://doi.org/10.1109/icassp55912.2026.11462130)
-- [Impact of PCR Cycles and Mutation Rate on Linear DNA Barcode Detection](https://doi.org/10.1109/icassp55912.2026.11462641)
-- [Leveraging Large Language Models for Single-Cell Foundation Models: Gene Expression Prompting for Cell Type Classification](https://doi.org/10.1109/icassp55912.2026.11462727)
-- [M 2 Reg: Unsupervised Multi-Scale Registration for Multimodal Microscopy](https://doi.org/10.1109/icassp55912.2026.11462169)
-- [Multi-Scale Conditional Generative Modeling for Microscopic Image Restoration](https://doi.org/10.1109/icassp55912.2026.11464102)
-- [Sputter-Aware Focused Particle Beam Microscopy](https://doi.org/10.1109/icassp55912.2026.11464646)
-- [Task-Aware Modality-as-Experts Fusion of NIR and Microscopic Image for Textile Analysis](https://doi.org/10.1109/icassp55912.2026.11464954)
-- [Toward Robust Spatial Multi-Omics Integration: Spatial Multi-Omics Integration via Alignment and Scheduled Diffusion](https://doi.org/10.1109/icassp55912.2026.11461685)
-
-[↑ 回到目录](#目录)
-
-<a id="ehr"></a>
-
-## EHR, Clinical Prediction & Decision Support｜电子病历、临床预测与决策支持
-
-- [An Anomaly-Aware and Audio-Enhanced Dual-Pathway Framework for Alzheimer’s Disease Progression Classification](https://doi.org/10.1109/icassp55912.2026.11465047)
-- [Collaborative Standardization of Multi-Center Clinical Data Using Distribution-Aware LLM Fusion](https://doi.org/10.1109/icassp55912.2026.11462003)
-- [CoMoS: A Multi-Modal Cancer Survival Prediction Framework Based on Morphological-Spatial Collaborative Compression](https://doi.org/10.1109/icassp55912.2026.11462269)
-- [Cross-Representation Benchmarking in Time-Series Electronic Health Records for Clinical Outcome Prediction](https://doi.org/10.1109/icassp55912.2026.11462127)
-- [OT-AMF: An Optimal Transport-Based Adaptive Multi-Scale Fusion Framework for Cancer Survival Prediction](https://doi.org/10.1109/icassp55912.2026.11460638)
-- [VP-GNN: A Unified Graph Framework for Variable-Wise and Patch-Wise Modeling of Irregular Clinical Time Series](https://doi.org/10.1109/icassp55912.2026.11461796)
-- [When Voice Matters: A Controlled Study of Audio LLM Behavior in Clinical Decision-Making](https://doi.org/10.1109/icassp55912.2026.11463343)
-
-[↑ 回到目录](#目录)
-
-<a id="segmentation"></a>
-
-## Segmentation｜分割
-
-- [A DyL-UNet Framework Based on Dynamic Learning for Temporally Consistent Echocardiographic Segmentation](https://doi.org/10.1109/icassp55912.2026.11465035)
-- [A Lightweight Semantic Segmentation System for 3D Medical Image](https://doi.org/10.1109/icassp55912.2026.11461368)
-- [A Text-Image Fusion Method with Data Augmentation Capabilities for Referring Medical Image Segmentation](https://doi.org/10.1109/icassp55912.2026.11463850)
-- [ABP-SAM: A Sam-Based Method with Auto Bbox Prompter for Medical Image Segmentation](https://doi.org/10.1109/icassp55912.2026.11462884)
-- [AC-Net: Robust Medical Image Segmentation Using Asymmetric Convolution and Cross-Sparse Attention](https://doi.org/10.1109/icassp55912.2026.11463547)
-- [Adaptive Prototype-Aligned Unpaired Multi-Task Network for Glioma Classification and Segmentation](https://doi.org/10.1109/icassp55912.2026.11463252)
-- [Aligning What You Separate: Denoised Patch Mixing for Source-Free Domain Adaptation in Medical Image Segmentation](https://doi.org/10.1109/icassp55912.2026.11463987)
-- [Auxiliary Tasks Benefit Skin Lesion Segmentation](https://doi.org/10.1109/icassp55912.2026.11462926)
-- [Bidirectional Enhancement Network for Colorectal Polyp Segmentation](https://doi.org/10.1109/icassp55912.2026.11461743)
-- [Boundary-Enhanced Vision Mamba U-Net for Medical Image Segmentation](https://doi.org/10.1109/icassp55912.2026.11465069)
-- [Bridging Intensity and Structure Gaps in Cross-Modality Medical Image Segmentation via Dual Alignment](https://doi.org/10.1109/icassp55912.2026.11460469)
-- [Car-DNet: Dual-Cognitive Few-Shot Medical Image Segmentation Based on Contextual Anchored Semantic Remapping](https://doi.org/10.1109/icassp55912.2026.11462330)
-- [Causal-SAM-LLM: Large Language Models as Causal Reasoners for Robust Medical Segmentation](https://doi.org/10.1109/icassp55912.2026.11460869)
-- [CFAI-Net: Cross-Stage Frequency-Aware Interaction Network For Fine-Grained Medical Image Segmentation](https://doi.org/10.1109/icassp55912.2026.11461950)
-- [ConfMamba-SAM: Structured State Space Modeling with Memory-Augmented Prompting for Automatic Brain Lesion Segmentation](https://doi.org/10.1109/icassp55912.2026.11464340)
-- [Context-Aware 3D Vessel Segmentation with Anatomical Guidance](https://doi.org/10.1109/icassp55912.2026.11465038)
-- [CrossViL: Fusing Cross-Dimensional Features with Rotational Vision-LSTM for Efficient Medical Image Segmentation](https://doi.org/10.1109/icassp55912.2026.11463114)
-- [DCA-Net: An Efficient Network with Dynamic Context-Aware Mechanism for Medical Image Segmentation](https://doi.org/10.1109/icassp55912.2026.11464069)
-- [DCSFF-Net: A Deformable Cross-Scale Feature Fusion Network for Efficient Ultrasound Image Segmentation](https://doi.org/10.1109/icassp55912.2026.11462689)
-- [DDMAMBA: Dual-Scale Constrained Deformable Convolution with Mamba for Medical Image Segmentation](https://doi.org/10.1109/icassp55912.2026.11464750)
-- [DISCERN: Discrepancy Learning for Weakly Supervised Medical Image Segmentation](https://doi.org/10.1109/icassp55912.2026.11464619)
-- [Domain-Invariant Mixed-Domain Semi-Supervised Medical Image Segmentation with Clustered Maximum Mean Discrepancy Alignment](https://doi.org/10.1109/icassp55912.2026.11464345)
-- [DSTCS: Dual-Student Teacher Framework with Segment Anything Model For Semi-Supervised Pubic Symphysis-Fetal Head Segmentation](https://doi.org/10.1109/icassp55912.2026.11464871)
-- [DSVM-UNET : Enhancing VM-UNET With Dual Self-Distillation For Medical Image Segmentation](https://doi.org/10.1109/icassp55912.2026.11464398)
-- [Dual Prototype Learning and Multi-Stream Perturbation for Robust Semi-Supervised Medical Image Segmentation](https://doi.org/10.1109/icassp55912.2026.11463058)
-- [Dual-Decoder Network with Topology Prompting and Edge Refinement for Vascular Segmentation in X-Ray Angiography](https://doi.org/10.1109/icassp55912.2026.11464093)
-- [Dual-Path Latent Diffusion with Multi-Task Interaction for CT-to-PET Translation and Tumor Segmentation](https://doi.org/10.1109/icassp55912.2026.11464494)
-- [E2-CAM: Edge-Enhanced Prototype-Based Class Activation Map for Weakly Supervised Medical Image Segmentation](https://doi.org/10.1109/icassp55912.2026.11463101)
-- [ELAMIX: Towards Stable and Diverse Learning for Semi-Supervised Medical Image Segmentation](https://doi.org/10.1109/icassp55912.2026.11460588)
-- [EU-Mamba as a Convolution-Augmented State Space Models for Efficient Intrapartum Ultrasound Image Segmentation](https://doi.org/10.1109/icassp55912.2026.11462679)
-- [FLE-Umamba: A Vision Mamba-Based Unet for Feature Localization and Extraction in Medical Image Segmentation](https://doi.org/10.1109/icassp55912.2026.11462638)
-- [Frequency-Aware Mamba: Exploiting Frequency-Domain Priors to Alleviate Class Imbalance in Medical Image Segmentation](https://doi.org/10.1109/icassp55912.2026.11463436)
-- [From Coarse to Fine: Multi-Stage Progressive Network for Colon Polyp Segmentation](https://doi.org/10.1109/icassp55912.2026.11461882)
-- [From Lightweight Client Models to a Foundation Model in One Shot with Generative Distillation for Medical Image Segmentation](https://doi.org/10.1109/icassp55912.2026.11464658)
-- [FS-SAM: Lightweight Cross-Domain Few-Shot Segmentation for Breast Ultrasound Image](https://doi.org/10.1109/icassp55912.2026.11460756)
-- [FTST-Net: A Frequency-Enhanced Two-Stage Transformer Network for 3D Segmentation of HIE Small Diffuse Lesions](https://doi.org/10.1109/icassp55912.2026.11461993)
-- [GUSAM: A General Segmentation Model for Multi-Source and Multi-Organ Ultrasound Medical Images](https://doi.org/10.1109/icassp55912.2026.11464072)
-- [HGFormer: High-Frequency Guided Transformer for Accurate Polyp Segmentation](https://doi.org/10.1109/icassp55912.2026.11461887)
-- [Interactive Consistency and Mutual Independence in Causality for Semi-Supervised Medical Image Segmentation](https://doi.org/10.1109/icassp55912.2026.11461680)
-- [Intra-Class Subdivision for Pixel Contrastive Learning: Application to Semi-Supervised Cardiac Image Segmentation](https://doi.org/10.1109/icassp55912.2026.11462091)
-- [Kalman Filter Based Linear Deformable for Retinal Vessel Segmentation](https://doi.org/10.1109/icassp55912.2026.11462647)
-- [KR-Mamba: Integrating KAN with Reverse-Channel Attention Mamba for Medical Image Segmentation](https://doi.org/10.1109/icassp55912.2026.11463255)
-- [Learning from Disagreement: A Group Decision Simulation Framework for Robust Medical Image Segmentation](https://doi.org/10.1109/icassp55912.2026.11464465)
-- [Learning to See with Words: Text-Guided Boundary-Aware Segmentation of Skin Cancer with Bilateral Decoders](https://doi.org/10.1109/icassp55912.2026.11463844)
-- [Light Yet Effective Adaptations for Multi-Modal Multi-Task 3D Medical Image Segmentation](https://doi.org/10.1109/icassp55912.2026.11462024)
-- [LLM-Guided SAM for Left Ventricle Segmentation and Functional Analysis in Echocardiography](https://doi.org/10.1109/icassp55912.2026.11464908)
-- [LoPr: Loss Prediction-Driven Data Selection for Semi-Supervised Medical Image Segmentation](https://doi.org/10.1109/icassp55912.2026.11463581)
-- [Magic: Masked Anatomical Group Intra Contrastive Learning Framework for 3D Medical Image Segmentation](https://doi.org/10.1109/icassp55912.2026.11464879)
-- [Magnitude-Aware Semantics-Regularized Test-Time Adaptation for Medical Image Segmentation](https://doi.org/10.1109/icassp55912.2026.11463202)
-- [MaHaWave-Net: A Lightweight Multi-Scale Model for Fine-Grained Medical Image Segmentation](https://doi.org/10.1109/icassp55912.2026.11464582)
-- [MambaDATG: Domain-Adaptive Tri-Plane-Gated Pre-training for 3D Abdominal Segmentation](https://doi.org/10.1109/icassp55912.2026.11462566)
-- [MCANet: A Multi-Scale Cross-Level Attention Network for Colorectal Polyp Image Segmentation](https://doi.org/10.1109/icassp55912.2026.11462374)
-- [Modeling Inter-Segment Relationships in Speech for Dementia Detection with Audio Spectrogram Transformers and Graph Attention Networks](https://doi.org/10.1109/icassp55912.2026.11464316)
-- [MQ-UNet: Boundary-Aware Adapter Tuning of SAM2 for Colorectal Polyp Segmentation](https://doi.org/10.1109/icassp55912.2026.11464535)
-- [MQA-NET: Multi-Query Adaptive Network for Generalizable Medical Image Segmentation](https://doi.org/10.1109/icassp55912.2026.11460934)
-- [Multi-Agent Diagnostic Collaboration and Segmentation-Aware Residual Decoding for Hallucination-Resistant Medical VQA](https://doi.org/10.1109/icassp55912.2026.11464397)
-- [Multi-View Echocardiography Segmentation with a Prototype-Prior Guided Multi-Directional UMamba Network](https://doi.org/10.1109/icassp55912.2026.11463317)
-- [Patch-Based Active Source-Free Domain Adaptation for Annotation-Efficient Medical Image Segmentation](https://doi.org/10.1109/icassp55912.2026.11463922)
-- [pFedSAM: Personalized Federated Learning of Segment Anything Model for Medical Image Segmentation](https://doi.org/10.1109/icassp55912.2026.11464856)
-- [PGA: A Prompt-Guided Adapter for Enhancing Deeply Supervised Polyp Segmentation Models](https://doi.org/10.1109/icassp55912.2026.11463028)
-- [Physiologically Informed Attention: Tackling Class Imbalance in Myocardial Infarction Localization with an ST-Segment Guided Transformer](https://doi.org/10.1109/icassp55912.2026.11461424)
-- [PMSS-NeXt: An Efficient Polarized Multi-Scale Synergy Network for Complex Medical Image Segmentation](https://doi.org/10.1109/icassp55912.2026.11463384)
-- [Prototype Learning-Based Few-Shot Medical Image Segmentation Framework Using Clip-Aided U-Net Model](https://doi.org/10.1109/icassp55912.2026.11464542)
-- [SAM-GT: SAM as a General Teacher Enhances Medical Image Segmentation by Distilling Only What Matters](https://doi.org/10.1109/icassp55912.2026.11462955)
-- [SAMM: Segment Anything Mamba Model for General Medical Image Segmentation](https://doi.org/10.1109/icassp55912.2026.11465002)
-- [SCMC-Net: Leveraging Self-Calibrated Channel Attention and Multiple Convolutions for Robust Skin Lesion Segmentation](https://doi.org/10.1109/icassp55912.2026.11463750)
-- [SegMaDiff: Segmentation-Guided Mamba Dynamic Diffusion Model for Anatomy-Preserving MRI Generation](https://doi.org/10.1109/icassp55912.2026.11464098)
-- [Semi-Supervised Mamba Network with Edge Adaptation for Brain Tumor Segmentation](https://doi.org/10.1109/icassp55912.2026.11464014)
-- [Semi-Supervised Medical Image Segmentation with Progressive Reliable Feature Enhancement Learning](https://doi.org/10.1109/icassp55912.2026.11461919)
-- [Semi-Supervised Segmentation Of Teeth And Root Canals For Bitewing X-Ray Images Incorporating One-Dimensional Anatomical Priors](https://doi.org/10.1109/icassp55912.2026.11462988)
-- [SemiTooth: A Generalizable Semi-Supervised Framework for Multi-Source Tooth Segmentation](https://doi.org/10.1109/icassp55912.2026.11465099)
-- [SF-SEG: Optimizing Spatial-Frequency Domain for Fetal Head and Pubic Symphysis Segmentation in Ultrasound Images Analysis](https://doi.org/10.1109/icassp55912.2026.11462848)
-- [SKIN-PAS: Skin Lesion Segmentation Through Parameter-Efficient Adaptation of SAMv2](https://doi.org/10.1109/icassp55912.2026.11464586)
-- [SPC-Seg: A Sam-Guided Progressive Consistency Framework with Anatomical Priors for Scribble-Supervised Segmentation](https://doi.org/10.1109/icassp55912.2026.11463864)
-- [TCATSEG: A Tooth Center-Wise Attention Network for 3D Dental Model Semantic Segmentation](https://doi.org/10.1109/icassp55912.2026.11460537)
-- [TGME-Net: Text-Guided Multi-Scale Enhancement Network for Semi-Supervised Medical Image Segmentation](https://doi.org/10.1109/icassp55912.2026.11463310)
-- [Uncertainty-Gated Deformable Network for Breast Tumor Segmentation in MR Images](https://doi.org/10.1109/icassp55912.2026.11462597)
-- [Unsupervised Domain Adaptation with Contrastive Learning for Cross-Modality and Cross-Site Medical Image Segmentation](https://doi.org/10.1109/icassp55912.2026.11463524)
-- [VasGuideNet: Vascular Topology-Guided Couinaud Liver Segmentation with Structural Contrastive Loss](https://doi.org/10.1109/icassp55912.2026.11464656)
-- [WAM-UNet: A Hybrid U-Net Architecture with WMAA and AEMamba for Medical Image Segmentation](https://doi.org/10.1109/icassp55912.2026.11461437)
-- [Wave-GMS: Lightweight Multi-Scale Generative Model for Medical Image Segmentation](https://doi.org/10.1109/icassp55912.2026.11460419)
-- [Weakly Supervised Medical Image Segmentation with Feature Reference Enhanced Prompt](https://doi.org/10.1109/icassp55912.2026.11460635)
-- [XNET-DT: Direction-Aware and Resource-Balanced Dual-Tree Complex Wavelet Network for Fully- and Semi-Supervised Coronary Artery Segmentation](https://doi.org/10.1109/icassp55912.2026.11460651)
-
-[↑ 回到目录](#目录)
-
-<a id="registration"></a>
-
-## Registration｜配准
-
-- [An Edge-Guided Effective Spatial Domain Registration Network for Brain MRI](https://doi.org/10.1109/icassp55912.2026.11461914)
-- [BTRFusion: Misaligned Medical Image Fusion via Bidirectional Translation and Registration](https://doi.org/10.1109/icassp55912.2026.11460786)
-- [From Organ to Pixel: Hierarchical Contrastive Learning for Cross-Modality Medical Image Registration](https://doi.org/10.1109/icassp55912.2026.11461832)
-- [Unsupervised Multi-Modal Medical Image Registration via Structure-Preserving Modality Translation and Incremental Patch-Wise Contrastive Learning](https://doi.org/10.1109/icassp55912.2026.11460910)
-
-[↑ 回到目录](#目录)
-
-<a id="reconstruction"></a>
-
-## Reconstruction & Image Enhancement｜重建与图像增强
-
-- [3D-DOPAMIN: Diffusion-Optimized Projection Algorithm for 3D Multi-Coil MRI Reconstruction](https://doi.org/10.1109/icassp55912.2026.11462255)
-- [A Complex-Domain Coil-Slice Sensitive (CSS) Noise Simulation for MRI: Enabling Strong Generalization in Real Denoising Scenarios](https://doi.org/10.1109/icassp55912.2026.11462036)
-- [A Neural Boosting Framework for Contemporary Trackerless Freehand 3D Ultrasound Reconstruction Estimators](https://doi.org/10.1109/icassp55912.2026.11463870)
-- [Alignment-Aware Unrolling Network for Multimodal MRI Reconstruction](https://doi.org/10.1109/icassp55912.2026.11462916)
-- [Bayesian Uncertainty-Aware MRI Reconstruction](https://doi.org/10.1109/icassp55912.2026.11460398)
-- [C-DCA: Cold-Diffusion Based Domain Adaptation for Pediatric Fast-Scan Pet Denoising](https://doi.org/10.1109/icassp55912.2026.11464764)
-- [CBR: A Cardinal B-Spline Representation for Sparse-View CT Reconstruction](https://doi.org/10.1109/icassp55912.2026.11462215)
-- [CE-DDIM: Conditional Efficient Diffusion Method for Cone-Beam CT Enhancement](https://doi.org/10.1109/icassp55912.2026.11464976)
-- [Decoupled Reconstruction for Low-Dose CT: from SR-Perceptual Recovering to Frequency-Contrastive Fidelity Rebuilding](https://doi.org/10.1109/icassp55912.2026.11461268)
-- [Direct Rician-Domain Processing for Noise-Aware MRI Denoising and Microstructure Preservation](https://doi.org/10.1109/icassp55912.2026.11464216)
-- [DSV-CTGS: Dynamic Sparse-View CT Reconstruction Based on Gaussian Splatting and Prior Transfer](https://doi.org/10.1109/icassp55912.2026.11464624)
-- [Dual-Domain Neural Operators for Discretization Invariant MRI Reconstruction](https://doi.org/10.1109/icassp55912.2026.11462129)
-- [GDNAF-Net: Gaussian Diffusion Combined Neural Attenuation Field Network for Sparse-Angle CBCT Reconstruction](https://doi.org/10.1109/icassp55912.2026.11463247)
-- [HICT: High-Precision 3D CBCT Reconstruction From A Single X-ray](https://doi.org/10.1109/icassp55912.2026.11464420)
-- [Information-Seeking Transmit Beamforming for Cognitive Ultrasound](https://doi.org/10.1109/icassp55912.2026.11463288)
-- [Lamigauss: Pitching Radiative Gaussian for Sparse-View X-Ray Laminography Reconstruction](https://doi.org/10.1109/icassp55912.2026.11460905)
-- [Mem4Teeth: Memory-Guided Point Cloud Completion for Dental Reconstruction](https://doi.org/10.1109/icassp55912.2026.11462500)
-- [Multi-Expert Distillation for Degradation-Aware Low-Dose CT Enhancement](https://doi.org/10.1109/icassp55912.2026.11464452)
-- [Orthotvnet: A Self-Supervised Denoising Method on Raw Mesh for Complex Dental Geometry](https://doi.org/10.1109/icassp55912.2026.11462012)
-- [Physics-Driven 3D Gaussian Rendering for Zero-Shot MRI Super-Resolution](https://doi.org/10.1109/icassp55912.2026.11462033)
-- [Physics-Guided Ultrasound Neural Radiance Fields Via Conical Acoustic Sampling and Integrated Positional Encoding](https://doi.org/10.1109/icassp55912.2026.11460684)
-- [Plug-in-and-Play Dual-Domain Mixup Augmentation Network for PET Denoising at Multiple Dose Levels](https://doi.org/10.1109/icassp55912.2026.11461611)
-- [Progressively Texture-Aware Diffusion for Contrast-Enhanced Sparse-View CT](https://doi.org/10.1109/icassp55912.2026.11460726)
-- [Regularizing INR with Diffusion Prior for Self-Supervised 3D Reconstruction OF Neutron Computed Tomography Data](https://doi.org/10.1109/icassp55912.2026.11464479)
-- [Rethinking Multi-Scale Representations in Low-Dose CT Denoising](https://doi.org/10.1109/icassp55912.2026.11464293)
-- [Self-Supervised Deep Convolutional Reconstruction for Low-Light X-Ray Fluorescence Ghost Imaging](https://doi.org/10.1109/icassp55912.2026.11464923)
-- [SSCM: A Spatial-Semantic Consistent Model for Multi-Contrast MRI Super-Resolution](https://doi.org/10.1109/icassp55912.2026.11464902)
-- [Task-Based Adaptive Transmit Beamforming for Efficient Ultrasound Quantification](https://doi.org/10.1109/icassp55912.2026.11461349)
-- [Unified MRI Harmonization with Parameter and Image-Style-Conditioned Multi-Modal Contrastive Constraints](https://doi.org/10.1109/icassp55912.2026.11460841)
-- [Wavelet-Consistent Diffusion Posterior Sampling for Limited-Angle and Sparse-View CT Reconstruction](https://doi.org/10.1109/icassp55912.2026.11463988)
-- [X-Ray Near-Field Holotomography Reconstruction Using Implicit Neural Representations](https://doi.org/10.1109/icassp55912.2026.11463026)
-
-[↑ 回到目录](#目录)
-
-<a id="synthesis"></a>
-
-## Image Synthesis, Generation & Augmentation｜图像合成、生成与数据增强
-
-- [A Competition-Cooperation Graph Adversarial Augmentation Learning with Application to Brain Disease Detection](https://doi.org/10.1109/icassp55912.2026.11461227)
-- [AWDiff: An a Trous Wavelet Diffusion Model for Lung Ultrasound Image Synthesis](https://doi.org/10.1109/icassp55912.2026.11462636)
-- [Beyond Diffusion: Rethinking Brain MRI Translation with Shortflow’s Bidirectional Arbitrary-Step Transport](https://doi.org/10.1109/icassp55912.2026.11464930)
-- [Cross-Modal Guidance for Fast Diffusion-Based Computed Tomography](https://doi.org/10.1109/icassp55912.2026.11460705)
-- [Decoupling Geometry and Appearance: Synthesizing 3D Medical Images with Intrinsic Correspondence](https://doi.org/10.1109/icassp55912.2026.11462785)
-- [Diffusion Bridges with Dual Conditioning and Trajectory Consistency for Multi-Contrast MRI Translation](https://doi.org/10.1109/icassp55912.2026.11464319)
-- [Diffusion-Driven Facial Expression Synthesis and Multi-Scale Feature Fusion: Advancing Early Diagnosis of Parkinson’s Disease](https://doi.org/10.1109/icassp55912.2026.11462858)
-- [Disentangling Physiology from Fidelity: Latent-Guided Diffusion Models for Cross-Modal Cardiac Synthesis](https://doi.org/10.1109/icassp55912.2026.11464795)
-- [FlowDiff: Integrating Optical Flow Priors with Diffusion for High-Fidelity Medical Image Interpolation](https://doi.org/10.1109/icassp55912.2026.11460807)
-- [Leveraging Text-to-Speech and Voice Conversion as Data Augmentation for Alzheimer's Disease Detection from Spontaneous Speech](https://doi.org/10.1109/icassp55912.2026.11462646)
-- [MedFact-R1: Towards Factual Medical Reasoning Via Pseudo-Label Augmentation](https://doi.org/10.1109/icassp55912.2026.11462237)
-- [Print2Volume: Synthetic OCT-based 3D Fingerprint Volume Generator](https://doi.org/10.1109/icassp55912.2026.11461675)
-- [PRISM-UNET: A Physics-Guided, Projection-Regularized, Informed State-Space Multiresolution Unet for Medical Image Translation](https://doi.org/10.1109/icassp55912.2026.11460876)
-- [Structured Light Centerline Extraction for Intraoral Images Via Synthetic Data Augmentation with Synthetic Stripe Renderer](https://doi.org/10.1109/icassp55912.2026.11462787)
-- [TArchVGAN: Automatic Tooth Arrangement via Dental Arch Variability-Aware Gan](https://doi.org/10.1109/icassp55912.2026.11463150)
-- [Uncovering Overconfident Failures in CXR Models via Augmentation-Sensitivity Risk Scoring](https://doi.org/10.1109/icassp55912.2026.11463914)
-
-[↑ 回到目录](#目录)
-
-<a id="vlm"></a>
-
-## Medical Vision-Language & Multimodal LLMs｜医学视觉-语言与多模态大模型
-
-- [A Medical Multimodal Diagnostic Framework Integrating Vision-Language Models and Logic Tree Reasoning](https://doi.org/10.1109/icassp55912.2026.11464831)
-- [Cross-Lingual Alzheimer’s Disease Detection with Multimodal LLMs via Speech Cue-Augmented Prompting and Instruction Tuning](https://doi.org/10.1109/icassp55912.2026.11462438)
-- [Dual-Guided Multi-Granularity Implicit Alignment Network for Medical Visual Question Answering](https://doi.org/10.1109/icassp55912.2026.11461438)
-- [Entropy-Aware Multimodal Preference Optimization for Factuality Alignment in Medical Visual Question Answering](https://doi.org/10.1109/icassp55912.2026.11460518)
-- [Making Medical Vision-Language Models Think Causally Across Modalities with Retrieval-Augmented Cross-Modal Reasoning](https://doi.org/10.1109/icassp55912.2026.11462104)
-- [MedCutMix: A Data-Centric Approach to Improve Radiology Vision-Language Pre-Training with Disease Awareness](https://doi.org/10.1109/icassp55912.2026.11462043)
-- [MedMoVE-HRMLLM: A Mixture-of-Vision-Experts MLLM for Fine-Grained High-Resolution Medical Image Understanding](https://doi.org/10.1109/icassp55912.2026.11462242)
-- [MMRQA: Signal-Enhanced Multimodal Large Language Models for MRI Quality Assessment](https://doi.org/10.1109/icassp55912.2026.11463698)
-- [Multimodal LLMs as Expert Speech Annotators: Acoustic Macro-Descriptors for Parkinson's Detection](https://doi.org/10.1109/icassp55912.2026.11463481)
-- [SpeechCT-CLIP: Distilling Text-Image Knowledge to Speech for Voice-Native Multimodal CT Analysis](https://doi.org/10.1109/icassp55912.2026.11460675)
-- [UTI-LLM: A Personalized Articulatory-Speech Therapy Assistance System Based on Multimodal Large Language Model](https://doi.org/10.1109/icassp55912.2026.11461943)
-
-[↑ 回到目录](#目录)
-
-<a id="llm"></a>
-
-## Medical LLMs, Agents & Reasoning｜医学大语言模型、智能体与推理
-
-- [A Dataset of Robot-Patient and Doctor-Patient Medical Dialogues for Spoken Language Processing Tasks](https://doi.org/10.1109/icassp55912.2026.11461707)
-- [An Unsupervised Alignment Feature Fusion System for Spoken Language-Based Dementia Detection](https://doi.org/10.1109/icassp55912.2026.11460500)
-- [Biomed-R 2 : Joint Diversity Retrieval and Evidence Reasoning for Biomedical Question Answering](https://doi.org/10.1109/icassp55912.2026.11463381)
-- [BrainBLIP: Bootstrapping Language-Image Pretraining from MRI and Cognition Alignment to Diagnose Multiple Brain Disorders](https://doi.org/10.1109/icassp55912.2026.11461812)
-- [Cancer of Unknown Primary Prediction Via Semantic Prompting and Tumor Environment-Aware Patch Selection](https://doi.org/10.1109/icassp55912.2026.11461807)
-- [Cardiocot: Multimodal Prediction of Mace Recurrence Risk with Hierarchical Chain-of-Thought Reasoning](https://doi.org/10.1109/icassp55912.2026.11461484)
-- [DoctorAgent-RL: A Multi-Agent Collaborative Reinforcement Learning System for Multi-Turn Clinical Dialogue](https://doi.org/10.1109/icassp55912.2026.11460976)
-- [Fine-Tuning Large Audio-Language Models with Lora for Precise Temporal Localization of Prolonged Exposure Therapy Elements](https://doi.org/10.1109/icassp55912.2026.11461247)
-- [From Pixels to Diagnoses: Towards Interpretable Medical Image Retrieval Via LLM-Driven Semantic Enhancement](https://doi.org/10.1109/icassp55912.2026.11462895)
-- [Game-Theoretic Insights into Multi-Agent LLM Debate for Enhanced Clinical Question Answering](https://doi.org/10.1109/icassp55912.2026.11461952)
-- [Learning Class-Conditional Temperature with Entropy Alignment for Medical Image Classification](https://doi.org/10.1109/icassp55912.2026.11461570)
-- [LLM-Enhanced Multimodal Fusion of VOCs, Blood Biomarkers, and Clinical Text for Lung Cancer Screening](https://doi.org/10.1109/icassp55912.2026.11462857)
-- [MAIA: A Multidimensional Benchmark for Assessing Medical AI Agents](https://doi.org/10.1109/icassp55912.2026.11464246)
-- [Med-DGCP: Enhancing Medical Domain Generalization with Distribution-Guided Consistency Prompting](https://doi.org/10.1109/icassp55912.2026.11465001)
-- [Medical ASR Enhancement by Domain-Specific Reinforcement Fine-Tuning](https://doi.org/10.1109/icassp55912.2026.11464359)
-- [MedSpeak: A Knowledge Graph-Aided ASR Error Correction Framework for Spoken Medical QA](https://doi.org/10.1109/icassp55912.2026.11464058)
-- [ONCORAG: A Knowledge Graph-Augmented Rag Framework for Mechanism-Aware Oncology Recommendations](https://doi.org/10.1109/icassp55912.2026.11460327)
-- [Semantic-Guided Modal Alignment for Multimodal Cardiovascular Disease Detection](https://doi.org/10.1109/icassp55912.2026.11462156)
-- [Stress Prediction from Temporal Emotion Trajectories in Clinical Patient-Physician Conversations](https://doi.org/10.1109/icassp55912.2026.11464699)
-- [Ultrasound Image Despeckling Using Deep Reinforcement Learning](https://doi.org/10.1109/icassp55912.2026.11461487)
-
-[↑ 回到目录](#目录)
-
-<a id="nlp"></a>
-
-## Clinical & Biomedical NLP｜临床与生物医学自然语言处理
-
-- [A Long-Form Single-Speaker Real-Time MRI Speech Dataset and Benchmark](https://doi.org/10.1109/icassp55912.2026.11463793)
-- [Agri-Mix:Mutual Information-Guided Hierarchical Fusion for Agricultural Disease Multimodal Relation Extraction](https://doi.org/10.1109/icassp55912.2026.11463045)
-- [Breaking Data Efficiency Dilemma: A Federated and Augmented Learning Framework for Alzheimer’s Disease Detection Via Speech](https://doi.org/10.1109/icassp55912.2026.11463930)
-- [Closed-Loop Co-Adaptive Retinal Coding with Joint Topological-Spectral Feature Learning](https://doi.org/10.1109/icassp55912.2026.11465148)
-- [Estimation of the Hurst Exponent of Noisy or Blurred Fractal Textures. Application to Computer-Aided Mammogram Analysis](https://doi.org/10.1109/icassp55912.2026.11461373)
-- [Interpretable Alzheimer’s Disease Detection Via Multi-Scale Fusion of Disentangled Speech Features](https://doi.org/10.1109/icassp55912.2026.11460895)
-- [Patient Journey Modeling Through Multi-Modal Even Fusion for Early ICD Coding](https://doi.org/10.1109/icassp55912.2026.11463054)
-- [SHARK: Modeling Semantic Hierarchy of Medical Code via Residual K-Means Quantization](https://doi.org/10.1109/icassp55912.2026.11462768)
-- [The Speech Analysis for Neurodegenerative Diseases Challenge](https://doi.org/10.1109/icassp55912.2026.11463257)
-
-[↑ 回到目录](#目录)
-
-<a id="foundation"></a>
-
-## Foundation Models & Multimodal Representation Learning｜基础模型与多模态表征学习
-
-- [Boot-and-Feedback Framework for Generalist-Expert Model Collaboration in Breast Ultrasound Diagnosis](https://doi.org/10.1109/icassp55912.2026.11460659)
-- [Disentangled Representation Learning with Cross-Factor Constraints for Medical Image Analysis](https://doi.org/10.1109/icassp55912.2026.11461818)
-- [Dynamic Gating Fusion and Multimodal Contrastive Learning for Graph-Based Disease Diagnosis](https://doi.org/10.1109/icassp55912.2026.11461004)
-- [Noise-Robust Contrastive Learning with an MFCC-Conformer for Coronary Artery Disease Detection](https://doi.org/10.1109/icassp55912.2026.11462216)
-- [Optimizing Domain-Adaptive Self-Supervised Learning for Clinical Voice-Based Disease Classification](https://doi.org/10.1109/icassp55912.2026.11464028)
-- [RHV-GACN: A Riemannian Hamiltonian Variational Graph Adversarial Contrastive Network for Brain Age Prediction](https://doi.org/10.1109/icassp55912.2026.11460891)
-- [Robust Multimodal Representation Learning in Healthcare](https://doi.org/10.1109/icassp55912.2026.11464483)
-
-[↑ 回到目录](#目录)
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#drug)
 
 <a id="trust"></a>
 
-## Trustworthy & Robust AI: Fairness, Privacy, Generalization & Explainability｜可信与鲁棒AI：公平、隐私、泛化与可解释
+## 可信与鲁棒AI：公平、隐私、泛化与可解释 · 11 篇
+
+Trustworthy & Robust AI: Fairness, Privacy, Generalization & Explainability
 
 - [A Robust KNN Approach for Multi-Class Laryngeal Disease Detection using MFCC Features](https://doi.org/10.1109/icassp55912.2026.11463127)
 - [Bayesian Modelling for Enhanced Uncertainty, Consistency, and Calibration in Multi-Disease Chest X-Ray Diagnosis](https://doi.org/10.1109/icassp55912.2026.11463494)
@@ -651,63 +734,14 @@
 - [Robust In-Bed Human Pose and Shape Estimation from Pressure Images with Clinical Awareness](https://doi.org/10.1109/icassp55912.2026.11462963)
 - [Semi-Supervised Concept Infused Pseudo-Label Refining For Interpretable Diabetic Retinopathy Grading](https://doi.org/10.1109/icassp55912.2026.11462792)
 
-[↑ 回到目录](#目录)
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#trust)
 
 <a id="dataset"></a>
 
-## Datasets & Benchmarks｜数据集与基准
+## 数据集与基准 · 1 篇
+
+Datasets & Benchmarks
 
 - [MedParam: Template-Based Dataset Parameterization for Medical Data Sharing](https://doi.org/10.1109/icassp55912.2026.11462016)
 
-[↑ 回到目录](#目录)
-
-<a id="diagnosis"></a>
-
-## Diagnosis, Detection & Classification｜诊断、检测与分类
-
-- [A Mixed Precision FFT with Applications in MRI](https://doi.org/10.1109/icassp55912.2026.11462990)
-- [Adaptive Static-Dynamic Functional Connectivity Feature Fusion for Diagnosis of Mild Cognitive Impairment](https://doi.org/10.1109/icassp55912.2026.11460687)
-- [Adaptive Token-Sparse CNN-Transformer (ATS-CT) for Multi-Center FDG-PET Differential Diagnosis of Parkinsonian Disorders](https://doi.org/10.1109/icassp55912.2026.11461531)
-- [AERIS-RTDetR: Ultrasound-Aware Real-Time Detection with Orthogonal Aniso-Scale Blocks And Echogenicity-Guided Fusion](https://doi.org/10.1109/icassp55912.2026.11461699)
-- [Automatic Identification of Retinopathy From Optical Coherence Tomography Images Via A Similarity Matching Approach](https://doi.org/10.1109/icassp55912.2026.11462450)
-- [Bidirectional Variational Learning with Modal-Scale Experts: Advancing Few-Shot 1P/19Q Co-Deletion Prediction in Glioma MRI](https://doi.org/10.1109/icassp55912.2026.11460806)
-- [CANDY-Net: Cross-Modal Aligned Dual-Stream Network with Hierarchical Spatial-Frequency Features for Alzheimer’s Disease Classification](https://doi.org/10.1109/icassp55912.2026.11463439)
-- [CCTB-YOLO: A Framework Based on Cross-Channel and Cell-Density Attention for Tumor Budding Detection in Colorectal Cancer](https://doi.org/10.1109/icassp55912.2026.11464897)
-- [CSD-Fusion: A Common-Specific Decoupling Multimodal Medical Image Fusion Framework](https://doi.org/10.1109/icassp55912.2026.11462320)
-- [DCFusion: Dynamic Continuous Fusion of Medical Images Based on Intensity-Varying Flow](https://doi.org/10.1109/icassp55912.2026.11464090)
-- [DD-SimuNet: A Dual-Domain Deep Learning Framework for Accurate and Efficient MRI Bloch Simulation](https://doi.org/10.1109/icassp55912.2026.11462448)
-- [DS-CD Fusion: A Dual-Stream Cross-Domain Multimodal Medical Image Fusion Model](https://doi.org/10.1109/icassp55912.2026.11463410)
-- [DSGPNet: Graph Propagation Network Based on Dynamic Tracking and Static Synchronization for Brain Disorder Identification](https://doi.org/10.1109/icassp55912.2026.11463099)
-- [Duotracker: Confidence-Routed Eye Tracking for Digital Biomarkers in Clinical Screening](https://doi.org/10.1109/icassp55912.2026.11461000)
-- [Dynamic Puncture Positioning Detection for Thyroid Nodules Via Local-Global Temporal Fusion](https://doi.org/10.1109/icassp55912.2026.11464654)
-- [F2G-AMD: Feature-to-Graph Affinity with Large-Kernel Attention for AMD Grading Using Fundus Images](https://doi.org/10.1109/icassp55912.2026.11462802)
-- [FATE-YOLO: Fourier-Taylor Convolution and Entropy-Gated Dual-Affinity for Brain Tumor Detection](https://doi.org/10.1109/icassp55912.2026.11463467)
-- [FetalUS-Net: A Hybrid Mamba-Attention Network for Automated Recognition of Standard Fetal Ultrasound Planes](https://doi.org/10.1109/icassp55912.2026.11463995)
-- [From HSV to Lab: Color Semantic Modulation and Perceptual Constraints in Multimodal Medical Image Fusion](https://doi.org/10.1109/icassp55912.2026.11460384)
-- [Hybrid Hierarchical-Pyramid Transformer Cascade Class-Aware Selector for Colorectal Lesion Classification](https://doi.org/10.1109/icassp55912.2026.11461292)
-- [LoFemEcho: Resource-Efficient and Scalable Echocardiographic Cardiac Function Assessment](https://doi.org/10.1109/icassp55912.2026.11461659)
-- [MammoDINO: Anatomically Aware Self-Supervision for Mammographic Images](https://doi.org/10.1109/icassp55912.2026.11463730)
-- [MSDFNET: An Aggregation Perception-Based Multi-Modal Skin Lesion Classification Network](https://doi.org/10.1109/icassp55912.2026.11463118)
-- [Multi-Modal Deep Learning Framework with Attention-Based Fusion and Personalized Baseline Modeling for Automated Movement Disorder Pattern Recognition in Clinical Video Analysis](https://doi.org/10.1109/icassp55912.2026.11465085)
-- [Multimodal Palpation Sensing for Precise Prediction of Breast Lump Hardness and Size](https://doi.org/10.1109/icassp55912.2026.11464121)
-- [Pairs, Not Labels: Predicting Protein-Phenotype Associations via Link Prediction](https://doi.org/10.1109/icassp55912.2026.11464357)
-- [PEAG-Det: A Dual-Stream Phase- and Edge-Aware Framework with Adaptive Gating for Cross-Phase Tumor Detection](https://doi.org/10.1109/icassp55912.2026.11465124)
-- [Quantitative Assessment of Pleural Sliding Velocity using Lung Ultrasound Spectroscopy: First Clinical Study on in-vivo Radio-Frequency Data](https://doi.org/10.1109/icassp55912.2026.11465109)
-- [Resource-Efficient Vision Transformers for Multi-Scale Chest X-Ray Analysis with Distillation, Compression, and Coresets](https://doi.org/10.1109/icassp55912.2026.11464164)
-- [Salient Diagnostic Value Perception For Preoperative Posterior Fossa Tumor Diagnosis](https://doi.org/10.1109/icassp55912.2026.11460465)
-- [Simu-Net-3D: Ultra-Fast 3D Bloch Simulation of Magnetic Resonance Imaging Based on Deep Learning](https://doi.org/10.1109/icassp55912.2026.11461912)
-- [Sparsity-based learning enables absorption contrast of mixed-contrast objects in tomographic X-ray near-field holography](https://doi.org/10.1109/icassp55912.2026.11461296)
-- [Structural Complexity of Brain Mri Reveals Age-Associated Patterns](https://doi.org/10.1109/icassp55912.2026.11463337)
-- [Token Differential Neural Computer for 3D Biomedical Image Analysis](https://doi.org/10.1109/icassp55912.2026.11462503)
-- [VoxTST: A Voxel-Level Temporal-Spatial Transformer for Brain Disorder Diagnosis](https://doi.org/10.1109/icassp55912.2026.11461382)
-
-[↑ 回到目录](#目录)
-
-<a id="hci"></a>
-
-## Human-Centered Health & Interaction Design｜以人为中心的健康与交互设计
-
-- [GRASP: Group-Shapley Feature Selection for Patients](https://doi.org/10.1109/icassp55912.2026.11462660)
-- [Probabilistic Graphical Modeling for Biomedical Signal Completion with Non-Random Missingness on Patient Networks](https://doi.org/10.1109/icassp55912.2026.11463704)
-
-[↑ 回到目录](#目录)
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#dataset)

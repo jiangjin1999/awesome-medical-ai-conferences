@@ -73,9 +73,12 @@ def fetch(flt, out):
         if len(items) >= m['total-results']:
             break
         time.sleep(1)
-    with open(out, 'w') as f:
+    if not items and os.path.isfile(out) and os.path.getsize(out):
+        raise RuntimeError(f'Empty response, kept existing {out}')
+    with open(out + '.tmp', 'w', encoding='utf-8') as f:
         for it in items:
             f.write(json.dumps(it) + '\n')
+    os.replace(out + '.tmp', out)
     return len(items)
 
 

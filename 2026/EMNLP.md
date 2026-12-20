@@ -1,270 +1,29 @@
-# EMNLP 2026 · 医学 AI 论文
+[首页](../README.md) / [2026](README.md) / EMNLP　·　[EMNLP 2025](../2025/EMNLP.md)　·　[跨会议查找](../TOPICS.md)
 
-> **Conference on Empirical Methods in Natural Language Processing** · 级别 B · 相关 Track：Clinical and Biomedical Applications  
-> 收录 **278** 篇 · 范围：Main + Findings · 来源：[ACL Anthology](https://aclanthology.org/events/emnlp-2026/)
+# EMNLP 2026
 
-[← 2026 年目录](README.md) · [← 首页](../README.md)
+Conference on Empirical Methods in Natural Language Processing
+
+**278 篇** · 19 个主题 · [ACL Anthology](https://aclanthology.org/events/emnlp-2026/) · [投稿方向](../docs/DEADLINES.md#emnlp)
+
+> Main + Findings
 
 ## 目录
 
-- [Medical Report Generation｜医学报告生成](#report) (15)
-- [Mental Health & Psychiatry｜心理健康与精神疾病](#mental) (43)
-- [Surgery, Endoscopy & Interventional Robotics｜手术、内镜与介入机器人](#surgery) (4)
-- [Brain Decoding, BCI & Neural Signals｜脑解码、脑机接口与神经信号](#neuro) (2)
-- [Physiological Signals & Wearable Health｜生理信号与可穿戴健康](#signal) (5)
-- [Computational Pathology｜计算病理](#pathology) (1)
-- [Public Health & Epidemiology｜公共卫生与流行病学](#publichealth) (6)
-- [Drug Discovery, Therapeutics & Treatment Planning｜药物发现、治疗与治疗规划](#drug) (15)
-- [Genomics, Omics & Cell Biology｜基因组、组学与细胞生物学](#omics) (5)
-- [EHR, Clinical Prediction & Decision Support｜电子病历、临床预测与决策支持](#ehr) (26)
-- [Image Synthesis, Generation & Augmentation｜图像合成、生成与数据增强](#synthesis) (3)
-- [Medical Vision-Language & Multimodal LLMs｜医学视觉-语言与多模态大模型](#vlm) (26)
-- [Medical LLMs, Agents & Reasoning｜医学大语言模型、智能体与推理](#llm) (90)
-- [Clinical & Biomedical NLP｜临床与生物医学自然语言处理](#nlp) (20)
-- [Foundation Models & Multimodal Representation Learning｜基础模型与多模态表征学习](#foundation) (2)
-- [Trustworthy & Robust AI: Fairness, Privacy, Generalization & Explainability｜可信与鲁棒AI：公平、隐私、泛化与可解释](#trust) (4)
-- [Datasets & Benchmarks｜数据集与基准](#dataset) (3)
-- [Diagnosis, Detection & Classification｜诊断、检测与分类](#diagnosis) (6)
-- [Human-Centered Health & Interaction Design｜以人为中心的健康与交互设计](#hci) (2)
-
-<a id="report"></a>
-
-## Medical Report Generation｜医学报告生成
-
-- [Beyond Scalar Scores: Exploring LLM-based Metrics for Clinical Significance Evaluation in Radiology Reports](https://aclanthology.org/2026.findings-emnlp.1788/) `Findings`
-- [CliQ-RRG: Clinical-Knowledge Guided Disease-aware Visual–Textual Alignment for QA-Style Radiology Report Generation](https://aclanthology.org/2026.findings-emnlp.2333/) `Findings`
-- [ConDistill: Asymmetric Context Self-Distillation for Radiology Report Generation](https://aclanthology.org/2026.emnlp-main.937/)
-- [Escaping the Frequent Finding Shortcut: Pathology-Aware Curriculum Learning for Radiology Report Generation](https://aclanthology.org/2026.findings-emnlp.688/) `Findings`
-- [Generating Reports or Repeating Templates? Measuring and Mitigating Template Collapse in 3D CT Report Generation](https://aclanthology.org/2026.emnlp-main.2122/)
-- [GRAIL: Grounded Visual Alignment of Medical Vision-Language Models for Radiology Report Generation](https://aclanthology.org/2026.findings-emnlp.536/) `Findings`
-- [H2-MRG: Hierarchical Heterogeneous Graph Based Medical Report Generation with Fine-Grained Disease-Specific Modeling](https://aclanthology.org/2026.findings-emnlp.2374/) `Findings`
-- [HEMP: Hierarchical Entity-aligned Memory Prompting for CT Report Generation](https://aclanthology.org/2026.emnlp-main.1545/)
-- [I Wrote This Because of That: Interpretable Radiology Report Generation via Visual Prototypes](https://aclanthology.org/2026.findings-emnlp.1708/) `Findings`
-- [MMRad-22K: A Structured Multimodal Evidence Dataset for Chest X-ray Report Generation](https://aclanthology.org/2026.findings-emnlp.1618/) `Findings`
-- [POLAR: Polarity-Aware and Anatomy-Conditioned Radiology Report Evaluation](https://aclanthology.org/2026.emnlp-main.2675/)
-- [Reformulating Radiology Report Error Detection as Sentence-Level Vision-Language Learning](https://aclanthology.org/2026.findings-emnlp.2295/) `Findings`
-- [SemEnrich: Self-Supervised Semantic Enrichment of Radiology Reports for Vision-Language Learning](https://aclanthology.org/2026.findings-emnlp.1846/) `Findings`
-- [SeMLI-RAG: Semantics-Guided Multimodal Late Interaction for Retrieval-Augmented Radiology Report Generation](https://aclanthology.org/2026.emnlp-main.2379/)
-- [UR2-MLLM: Uncertainty-aware Revisit Reasoning in Multimodal Large Language Models for Radiology Report Generation](https://aclanthology.org/2026.findings-emnlp.696/) `Findings`
-
-[↑ 回到目录](#目录)
-
-<a id="mental"></a>
-
-## Mental Health & Psychiatry｜心理健康与精神疾病
-
-- [Adapting from Downturns: Prediction of Long-Term Conversational-Skill Development in Mental-Health Crisis Counselors](https://aclanthology.org/2026.emnlp-main.1768/)
-- [An Honesty-Aware Multi-Agent Framework for Synthetic Psychiatric Intake Data Generation](https://aclanthology.org/2026.findings-emnlp.2334/) `Findings`
-- [Analyzing LLM Reasoning to Uncover Mental Health Stigma](https://aclanthology.org/2026.emnlp-main.1835/)
-- [Anticipating User Interpretations in Emotional Support Conversations via Inference-Time User-Side Simulation](https://aclanthology.org/2026.emnlp-main.207/)
-- [ARIA: Affect-Responsive Interaction Alignment for Emotional Support Policies via Implicit Multimodal Affective Feedback](https://aclanthology.org/2026.findings-emnlp.814/) `Findings`
-- [Auditing Intersectional Bias in Clinical LLMs: Sparse Autoencoders Reveal Race-HIV Stigma Circuits](https://aclanthology.org/2026.emnlp-main.2687/)
-- [AuroraCounsel: A Multi-Agent Large Language Model Collaboration Framework for Psychological Counseling](https://aclanthology.org/2026.emnlp-main.132/)
-- [BALMS: Benchmarking Agentic LLMs for Longitudinal Mental Health Sensing](https://aclanthology.org/2026.emnlp-main.788/)
-- [BDI-batch: Leveraging Standardized Clinical Questionnaires for Contrastive Learning in Psychological Marker Retrieval](https://aclanthology.org/2026.findings-emnlp.1146/) `Findings`
-- [Beyond Reflection: Affirmation as a Promising Behavioral Marker Associated with Quality in Text-Based Counseling](https://aclanthology.org/2026.findings-emnlp.782/) `Findings`
-- [Client Simulation via Conversational Trajectory Modeling for Both Trainee Practice and Model Evaluation in Mental Health Counseling](https://aclanthology.org/2026.emnlp-main.45/)
-- [Cross-Corpus Depression Detection in Semi-Structured Clinical Interviews](https://aclanthology.org/2026.emnlp-main.2663/)
-- [Disentangling the Interpretive and Predictive Roles of LIWC: Controlled Substitution in Depression-Related Classification](https://aclanthology.org/2026.emnlp-main.1535/)
-- [Do No Harm: Exposing Hidden Vulnerabilities of LLMs via Persona-based Client Simulation Attack in Psychological Counseling](https://aclanthology.org/2026.findings-emnlp.1791/) `Findings`
-- [Dual Controller Architecture to Enable Adherence of LLM-based Counselors to Session- and Discourse-level Aspects of Motivational Interviewing Theory](https://aclanthology.org/2026.emnlp-main.2603/)
-- [Empirically Grounded Behavioral Adaptivity for LLM-Based Virtual Patients in Psychotherapy Training](https://aclanthology.org/2026.findings-emnlp.1349/) `Findings`
-- [Enhancing Emotional Support Conversation with Plug-in Modules for Sequential Strategy Modeling and Strategy-Specialized Generation](https://aclanthology.org/2026.findings-emnlp.1746/) `Findings`
-- [ESCRAG-R1: Retrieval-Augmented Reinforcement Learning for Emotional Support Conversation](https://aclanthology.org/2026.findings-emnlp.346/) `Findings`
-- [Evidence-Bounded Mental Health Reasoning from Heterogeneous Speech Protocols](https://aclanthology.org/2026.findings-emnlp.686/) `Findings`
-- [From Chatbots to Confidants: A Cross-Cultural Study of LLM Adoption for Emotional Support](https://aclanthology.org/2026.emnlp-main.160/)
-- [From Expressions to Needs: Hierarchical Interpretive Reasoning for Emotional Support Conversation](https://aclanthology.org/2026.emnlp-main.1729/)
-- [From Latent Empathy to Structured Training Signals for Emotional Support Dialogue](https://aclanthology.org/2026.emnlp-main.1019/)
-- [Graph2Counsel: Clinically Grounded Synthetic Counseling Dialogue Generation from Client Psychological Graphs](https://aclanthology.org/2026.emnlp-main.85/)
-- [LLUMI: Improving LLM Writing Assistance for Mental Health Support with Online Community Feedback](https://aclanthology.org/2026.emnlp-main.2254/)
-- [MAGneT: Coordinated Multi-Agent Generation of Synthetic Multi-Turn Mental Health Counseling Sessions](https://aclanthology.org/2026.findings-emnlp.282/) `Findings`
-- [MATCHA: A Chinese Multi-Disorder Mental Health Dataset with Cross-Lingual Analyses on Social Media](https://aclanthology.org/2026.findings-emnlp.2267/) `Findings`
-- [MIND: An Evidence-State Decision Interface for Criteria-Grounded Psychiatric Inquiry and Diagnosis](https://aclanthology.org/2026.emnlp-main.1417/)
-- [MindUntangler: Resolving Cognitive Entanglements via Multi-Agent Topological Routing in Psychological Counseling](https://aclanthology.org/2026.findings-emnlp.1452/) `Findings`
-- [MIS-Bench: Benchmarking Multimodal LLMs for Psychotherapeutic Interpersonal Skills Assessment](https://aclanthology.org/2026.findings-emnlp.1483/) `Findings`
-- [NDD-R1: Reinforcement Learning for Multimodal LLMs to Understand Communication in Non- and Minimally-Speaking Autistic Individuals](https://aclanthology.org/2026.findings-emnlp.1630/) `Findings`
-- [ParaCalib: Semantically Calibrated Paralinguistic Modeling for Depression Detection](https://aclanthology.org/2026.findings-emnlp.1284/) `Findings`
-- [PatientAct: Theory-Grounded Mental Health Client Simulation](https://aclanthology.org/2026.findings-emnlp.1572/) `Findings`
-- [PsychēChat: An Empathic Framework Focused on Emotion Shift Tracking and Safety Risk Analysis in Psychological Counseling](https://aclanthology.org/2026.emnlp-main.1133/)
-- [Reframe to Retrieve: Cognition-aware RAG with Projections Inspired by Appraisal and CBT for Conversational Mental Health Support](https://aclanthology.org/2026.findings-emnlp.658/) `Findings`
-- [Remembering Facts, Updating Minds: Personal-Factual Adaptive Memory for Multi-Turn Emotional Support](https://aclanthology.org/2026.findings-emnlp.1142/) `Findings`
-- [Same Symptoms, Different Severity?: Investigating Gendered Cue Effects on LLMs in Depression Severity Assessment](https://aclanthology.org/2026.findings-emnlp.1031/) `Findings`
-- [Stage-Aware Controllable Dialogue Generation for CBT-Based Psychological Support](https://aclanthology.org/2026.findings-emnlp.681/) `Findings`
-- [Steering the Compass: Aligning Dynamic Psychological Counseling Conversations with Cognitive Behavioral Therapy Strategies](https://aclanthology.org/2026.emnlp-main.2285/)
-- [The Hidden Toll of Social Media News on Psychosocial Wellbeing](https://aclanthology.org/2026.emnlp-main.5/)
-- [Training Therapeutic Judges and Multi-Agent Systems for Human-Aligned Mental Health Support](https://aclanthology.org/2026.findings-emnlp.27/) `Findings`
-- [When Less Is More: An Empirical Study of Minimal Responses in Counseling Dialogues and the Behavior of LLMs](https://aclanthology.org/2026.emnlp-main.527/)
-- [When Seekers Are Hard to Help: Evaluating Emotional Support Dialogue Systems in Worst-Case Interactions](https://aclanthology.org/2026.emnlp-main.1085/)
-- [Why It Hurts: Identifying the Drivers of Negative Thoughts in Emotional Support Conversations](https://aclanthology.org/2026.emnlp-main.722/)
-
-[↑ 回到目录](#目录)
-
-<a id="surgery"></a>
-
-## Surgery, Endoscopy & Interventional Robotics｜手术、内镜与介入机器人
-
-- [Reflecting What Matters: Same-Surgery References for Postoperative Clinical Note Generation](https://aclanthology.org/2026.findings-emnlp.1291/) `Findings`
-- [Surgical Alignment in Knowledge Graph Training for Clinical Diagnosis with Large Language Models](https://aclanthology.org/2026.findings-emnlp.1263/) `Findings`
-- [SurgMind-R1: Overcoming Reasoning Collapse in Surgical Vision-Language Models via Reinforcement Learning](https://aclanthology.org/2026.emnlp-main.739/)
-- [UniSurgBench: Benchmarking Surgical Video Understanding with Step-wise Reasoning and Workflow Aligned Evaluation](https://aclanthology.org/2026.findings-emnlp.1650/) `Findings`
-
-[↑ 回到目录](#目录)
-
-<a id="neuro"></a>
-
-## Brain Decoding, BCI & Neural Signals｜脑解码、脑机接口与神经信号
-
-- [Latent-Level Uncertainty Resolution for Stable EEG-to-Text Decoding under Cross-Subject Variability](https://aclanthology.org/2026.findings-emnlp.1350/) `Findings`
-- [Vectors from Larger Language Models Predict Human Reading Time and fMRI Data More Poorly when Dimensionality Expansion is Controlled](https://aclanthology.org/2026.findings-emnlp.1903/) `Findings`
-
-[↑ 回到目录](#目录)
-
-<a id="signal"></a>
-
-## Physiological Signals & Wearable Health｜生理信号与可穿戴健康
-
-- [AP-GRPO: Anchor-Gated Phonetic Alignment with Policy Optimization for Pathological Speech Reconstruction](https://aclanthology.org/2026.emnlp-main.1287/)
-- [Atoms and Grammar of the Heart: Geometry-Aligned Discrete Tokenization for ECG Language Modeling](https://aclanthology.org/2026.findings-emnlp.685/) `Findings`
-- [FOCAL: Fine-Grained Optimal-Transport-Driven Contrastive Alignment of Language and ECGs with Waveform Enhancement](https://aclanthology.org/2026.emnlp-main.1244/)
-- [Not All Acoustic Frames Contribute Equally: Frame-Selective Acoustic Conditioning for Dysarthric ASR Correction](https://aclanthology.org/2026.findings-emnlp.409/) `Findings`
-- [PhysDox: Benchmarking LLMs on Physical Feasibility Auditing of Physiological Sensing Protocols](https://aclanthology.org/2026.findings-emnlp.264/) `Findings`
-
-[↑ 回到目录](#目录)
-
-<a id="pathology"></a>
-
-## Computational Pathology｜计算病理
-
-- [Learning Pathology-Localized Medical Vision–Language Representations with Atomic and Grounded Disease Supervision](https://aclanthology.org/2026.findings-emnlp.2309/) `Findings`
-
-[↑ 回到目录](#目录)
-
-<a id="publichealth"></a>
-
-## Public Health & Epidemiology｜公共卫生与流行病学
-
-- [Ask or Answer: A Decision Framework for Multi-Turn Health Misinformation Intervention](https://aclanthology.org/2026.findings-emnlp.2250/) `Findings`
-- [Beyond Binary Detection: A Multi-Dimensional Taxonomy of Cancer Misinformation on Reddit](https://aclanthology.org/2026.findings-emnlp.1896/) `Findings`
-- [CLAAS: Conditional LVLM-enabled Attribute-Aware response Simulation for Public Health Education](https://aclanthology.org/2026.emnlp-main.2007/)
-- [EpiCurveBench: Evaluating VLMs on Epidemic Curve Digitization](https://aclanthology.org/2026.emnlp-main.1409/)
-- [EpiQAL: Benchmarking Large Language Models in Epidemiological Question Answering and Reasoning](https://aclanthology.org/2026.emnlp-main.2103/)
-- [EpiWorld: Grounding LLM Policy Agents in Epidemiological World Models](https://aclanthology.org/2026.findings-emnlp.564/) `Findings`
-
-[↑ 回到目录](#目录)
-
-<a id="drug"></a>
-
-## Drug Discovery, Therapeutics & Treatment Planning｜药物发现、治疗与治疗规划
-
-- [ABDATABENCH: Evaluating AI Agents for Evidence-Grounded Antibody Record Construction](https://aclanthology.org/2026.emnlp-main.1255/)
-- [Accountable AI with Grounded, Faithful, Consistent, Actionable Rationales: A Case Study in Clinical Trial Matching with VERDICT](https://aclanthology.org/2026.emnlp-main.2598/)
-- [ClinicalReTrial: Clinical Trial Redesign with Self-Evolving Agents](https://aclanthology.org/2026.findings-emnlp.772/) `Findings`
-- [DrugClaw and DrugAudit: A Primary-Source-Grounded Agent and Authority-Aware Benchmark for Drug-Information Question Answering](https://aclanthology.org/2026.findings-emnlp.592/) `Findings`
-- [DrugReason: Dynamic Multi-View Reasoning over Knowledge Graph and Language Evidence for Drug Repurposing](https://aclanthology.org/2026.emnlp-main.744/)
-- [FDARxBench: Benchmarking regulatory and clinical reasoning on FDA generic drug assessment](https://aclanthology.org/2026.emnlp-main.191/)
-- [HarmReduction: Benchmarking LLMs in Harm Reduction Information Provision to Support People Who Use Drugs](https://aclanthology.org/2026.emnlp-main.280/)
-- [MIMIC-CTRL-2026: A Realistic Clinical Trial Dataset to Benchmark LLM performance](https://aclanthology.org/2026.findings-emnlp.1297/) `Findings`
-- [PACE-RAG: Patient-Aware Contextual and Evidence-Constrained RAG for Clinical Drug Recommendation](https://aclanthology.org/2026.findings-emnlp.71/) `Findings`
-- [PCoAD: The Pharmaceutical Certificate of Analysis Dataset Based on LLMs Validation and Calibration](https://aclanthology.org/2026.findings-emnlp.615/) `Findings`
-- [PSY-STEP: From Surface Problems to Underlying Beliefs through Structured Therapeutic Targets and Action Sequences](https://aclanthology.org/2026.findings-emnlp.81/) `Findings`
-- [SafeRx-Agent: A Knowledge-Grounded Multi-Agent Framework for Safe and Explainable Medication Recommendation](https://aclanthology.org/2026.emnlp-main.1003/)
-- [Self-Evolving Dual-Role Deliberation for Medication Recommendation from Clinical Records](https://aclanthology.org/2026.findings-emnlp.994/) `Findings`
-- [UniD3: Open Knowledge Graphs and QA Benchmarks for Drug–Disease Discovery and Reasoning](https://aclanthology.org/2026.findings-emnlp.588/) `Findings`
-- [What’s in a Name? Morphological Shortcuts by LLMs in Pharmacology](https://aclanthology.org/2026.emnlp-main.1646/)
-
-[↑ 回到目录](#目录)
-
-<a id="omics"></a>
-
-## Genomics, Omics & Cell Biology｜基因组、组学与细胞生物学
-
-- [Beyond Conditional Computation: Retrieval-Augmented Genomic Foundation Models with Gengram](https://aclanthology.org/2026.emnlp-main.1464/)
-- [GenoMAS: Guided Multi-Agent Programming for Scientific Discovery from Genomic Data](https://aclanthology.org/2026.findings-emnlp.1395/) `Findings`
-- [SoftGene: Protein Language Model-Enhanced Soft Prompting for Interpretable Gene Set Annotation](https://aclanthology.org/2026.emnlp-main.1048/)
-- [Towards Structured Mechanistic Reasoning in Single-cell Prediction](https://aclanthology.org/2026.findings-emnlp.1394/) `Findings`
-- [Utilizing Geometric Structural Features for Functional RNA Design](https://aclanthology.org/2026.findings-emnlp.141/) `Findings`
-
-[↑ 回到目录](#目录)
-
-<a id="ehr"></a>
-
-## EHR, Clinical Prediction & Decision Support｜电子病历、临床预测与决策支持
-
-- [AgentEHR: Advancing Autonomous Clinical Decision-Making via Retrospective Summarization](https://aclanthology.org/2026.emnlp-main.1529/)
-- [Are LLMs Ready to Assist Physicians? PhysAssistBench for Interactive Doctor-Patient-EHR Assistance](https://aclanthology.org/2026.findings-emnlp.954/) `Findings`
-- [AutoHealth: Uncertainty-Aware Multi-Agent Framework for Autonomous Health Prediction](https://aclanthology.org/2026.findings-emnlp.1688/) `Findings`
-- [Beyond Static EHRs: Dynamic Examination Feedback for LLM-based Virtual Patients](https://aclanthology.org/2026.findings-emnlp.2020/) `Findings`
-- [ChronoClinQA: A Longitudinal Multi-Admission Benchmark for Clinical Reasoning over Electronic Health Records](https://aclanthology.org/2026.findings-emnlp.2235/) `Findings`
-- [ClinTraceBench: Source-Verifiable Longitudinal Clinical Reasoning over EHR-Derived Dialogues](https://aclanthology.org/2026.findings-emnlp.1480/) `Findings`
-- [CRU-Reason: Knowledge Graph-Grounded and Interpretable Clinical Prediction with Clinical Rationale Units](https://aclanthology.org/2026.emnlp-main.26/)
-- [Dental-TriageBench: Benchmarking Multimodal Reasoning for Hierarchical Dental Triage](https://aclanthology.org/2026.emnlp-main.174/)
-- [DentalVoice: EMR Grounded Synthetic Dental Speech Dialogues for AI Scribes](https://aclanthology.org/2026.emnlp-main.2248/)
-- [EHR-Complex: Benchmarking Medical Agents for Complex Clinical Reasoning](https://aclanthology.org/2026.emnlp-main.1353/)
-- [EMR-AGENT: An LLM Agent Framework for Cohort and Feature Extraction from Heterogeneous EHR Databases](https://aclanthology.org/2026.findings-emnlp.2210/) `Findings`
-- [Evaluating LLM Watermarking for Clinical EHR: Detectability, Style Shifts, and Helpfulness](https://aclanthology.org/2026.emnlp-main.2579/)
-- [From Triage to Discharge: A Survey of NLP Tasks, Methods, and Open Challenges in the Emergency Department](https://aclanthology.org/2026.emnlp-main.908/)
-- [Import What You Need: Learning When and How to Augment EHR Graphs with External Knowledge](https://aclanthology.org/2026.emnlp-main.1022/)
-- [MedACE: A Time-Aware Asynchronous Clinical Environment for Long-Horizon Medical Treatment Decision-Making](https://aclanthology.org/2026.findings-emnlp.2316/) `Findings`
-- [MedCPEnv: A Reproducible Cost-Aware Simulated Hospital for Benchmarking and Training Medical LLM Agents](https://aclanthology.org/2026.findings-emnlp.1601/) `Findings`
-- [MedFeat: Model-Aware and Explainability-Driven Feature Engineering with LLMs for Tabular Prediction](https://aclanthology.org/2026.findings-emnlp.1785/) `Findings`
-- [ObGynLongBench: Revealing the Evidence-to-EHR Gap in Longitudinal EHR Decision-Making](https://aclanthology.org/2026.emnlp-main.685/)
-- [ProActIS: Boosting LLMs’ Proactive Information Seeking in Dynamic Clinical Workflows with a Lightweight Exam Proposer](https://aclanthology.org/2026.findings-emnlp.462/) `Findings`
-- [R3 -MDT: A Retain-Rerank-Revise Framework Based on Uncertainty and Consistency for Medical Decision Tree Extraction](https://aclanthology.org/2026.findings-emnlp.1757/) `Findings`
-- [RASPER: Reward-Aligned Summarization of Clinical Notes for EHR Outcome Prediction](https://aclanthology.org/2026.emnlp-main.1067/)
-- [SAMAC: Collaborating with Multi-Disciplinary Team for Adaptive Medical Decision-Making](https://aclanthology.org/2026.findings-emnlp.874/) `Findings`
-- [Sense and Sensitivity: Benchmarking LLM Clinical Triage Recommendations with Physician Experts](https://aclanthology.org/2026.findings-emnlp.2153/) `Findings`
-- [Vital Trace: Protocol-Constrained Patient-State Reasoning for Longitudinal Clinical Trajectories](https://aclanthology.org/2026.findings-emnlp.981/) `Findings`
-- [When Clinical Notes Are Incomplete: Fusing Clinical Notes and Time Series Using Diffusion-based Models](https://aclanthology.org/2026.findings-emnlp.2416/) `Findings`
-- [Where Do Apparent LLM Clinical Triage Failures Arise? Localizing the Multiple-Choice Format Effect](https://aclanthology.org/2026.findings-emnlp.1963/) `Findings`
-
-[↑ 回到目录](#目录)
-
-<a id="synthesis"></a>
-
-## Image Synthesis, Generation & Augmentation｜图像合成、生成与数据增强
-
-- [HypoKG: Evidence-Disciplined Biomedical Hypothesis Generation Beyond Endpoint Knowledge](https://aclanthology.org/2026.findings-emnlp.1376/) `Findings`
-- [Med-Banana: Learning Quality-Controlled Medical Image Editing from Success-and-Failure Trajectories](https://aclanthology.org/2026.findings-emnlp.1260/) `Findings`
-- [SAGE: Semantic Anchor-Guided Evolution for Grounded Medical QA Data Synthesis](https://aclanthology.org/2026.emnlp-main.176/)
-
-[↑ 回到目录](#目录)
-
-<a id="vlm"></a>
-
-## Medical Vision-Language & Multimodal LLMs｜医学视觉-语言与多模态大模型
-
-- [Analyzing and Mitigating Cross-Lingual Degradation in Multilingual Medical VQA](https://aclanthology.org/2026.emnlp-main.920/)
-- [Auditing and Mitigating Paraphrase Fragility in Medical Vision-Language Models](https://aclanthology.org/2026.findings-emnlp.549/) `Findings`
-- [Breaking Failure Cascades: Step-Aware Reinforcement Learning for Medical Multimodal Reasoning](https://aclanthology.org/2026.emnlp-main.1950/)
-- [BreastGPT: A Multimodal Large Language Model for the Full Spectrum of Breast Cancer Clinical Routine](https://aclanthology.org/2026.emnlp-main.740/)
-- [Can MLLMs Perceive and Describe Medical Image Quality Beyond Scores?](https://aclanthology.org/2026.emnlp-main.1129/)
-- [ClinHallu: A Benchmark for Diagnosing Stage-Wise Hallucinations in Medical MLLM Reasoning](https://aclanthology.org/2026.emnlp-main.247/)
-- [ECT-CLIP: Resource-Efficient CT Vision-Language Pretraining via Negative Scaling](https://aclanthology.org/2026.emnlp-main.991/)
-- [LLaVA-RadZ: Can Multimodal Large Language Models Effectively Tackle Zero-shot Radiology Recognition?](https://aclanthology.org/2026.findings-emnlp.1204/) `Findings`
-- [LUMINA: LongitUdinal MultImodal reasoNing Agent for Medical Imaging](https://aclanthology.org/2026.emnlp-main.1753/)
-- [MC-CXR: A Multi-Context Chest X-ray Benchmark for Context-Induced Disruption in Vision-Language Models](https://aclanthology.org/2026.findings-emnlp.1681/) `Findings`
-- [Med-R2: An Adversarial Benchmark for Evidence-Grounded Reasoning in Medical VLMs](https://aclanthology.org/2026.emnlp-main.1480/)
-- [MedF2Route: Evidence-Routed Graph Verification for Hallucination Detection in Clinical LVLMs](https://aclanthology.org/2026.emnlp-main.1152/)
-- [MedFrameQA: A Multi-Image Medical VQA Benchmark for Clinical Reasoning](https://aclanthology.org/2026.emnlp-main.2482/)
-- [MedProb: Probing Internal Representations of Vision-Language Models for Medical Question Answering](https://aclanthology.org/2026.findings-emnlp.1320/) `Findings`
-- [MedQA-MM: Shortcuts Behind Medical Visual Reasoning](https://aclanthology.org/2026.emnlp-main.467/)
-- [MedReaMM: Evaluating Large Multimodal Models on Expert-Level Clinical Diagnostic Synthesis](https://aclanthology.org/2026.findings-emnlp.881/) `Findings`
-- [MVC-Bench: Benchmarking Calibration of Medical Vision-Language Models](https://aclanthology.org/2026.findings-emnlp.1691/) `Findings`
-- [OmniV-Med: A Scalable Training Recipe for Unified Medical Vision-Language Understanding](https://aclanthology.org/2026.emnlp-main.275/)
-- [Prompts Without Evidence: How Neuroimaging Mentions Shift Clinical Vision-Language Model Predictions](https://aclanthology.org/2026.emnlp-main.2087/)
-- [ShizhenGPT: Towards Multimodal LLMs for Traditional Chinese Medicine](https://aclanthology.org/2026.findings-emnlp.2037/) `Findings`
-- [Solve the Missing First Step: Can VLMs Standardize Raw Heterogeneous Medical Data?](https://aclanthology.org/2026.emnlp-main.1001/)
-- [TIA-VL: Diagnosing and Correcting Template-Induced Ambiguity in Medical Vision-Language Decisions](https://aclanthology.org/2026.findings-emnlp.538/) `Findings`
-- [Uncertainty Is Not a Safety Net for Clinical VQA, but Can It Anticipate Model Failure?](https://aclanthology.org/2026.findings-emnlp.1040/) `Findings`
-- [UniReason-Med: A Shared Grounded Reasoning Interface for 2D-to-3D Transfer in Medical VQA](https://aclanthology.org/2026.emnlp-main.1567/)
-- [Unmasking Superficial Honesty: Mechanistic Head-Driven Activation Steering for Sycophancy-Free Medical VLMs](https://aclanthology.org/2026.emnlp-main.1732/)
-- [VITAL: Visual-Semantic Dual Supervision for Enhanced and Interpretable Latent Reasoning in Medical MLLMs](https://aclanthology.org/2026.emnlp-main.97/)
-
-[↑ 回到目录](#目录)
+| 方向 | 主题与篇数 |
+| :--- | :--- |
+| 语言与基础模型 | [医学大模型与智能体 90](#llm) · [医学视觉语言模型 26](#vlm) · [医学报告生成 15](#report) · [临床与生物医学 NLP 20](#nlp) · [基础模型与表征学习 2](#foundation) |
+| 影像与诊断 | [诊断与检测 6](#diagnosis) · [计算病理 1](#pathology) · [图像生成 3](#synthesis) |
+| 临床与健康 | [电子病历与决策支持 26](#ehr) · [心理健康 43](#mental) · [公共卫生 6](#publichealth) · [健康交互设计 2](#hci) |
+| 信号与机器人 | [脑机接口与神经信号 2](#neuro) · [生理信号与可穿戴设备 5](#signal) · [手术与介入机器人 4](#surgery) |
+| 生物医学 | [组学与细胞生物学 5](#omics) · [药物发现与治疗 15](#drug) |
+| 通用方法 | [可信与鲁棒 AI 4](#trust) · [数据集与基准 3](#dataset) |
 
 <a id="llm"></a>
 
-## Medical LLMs, Agents & Reasoning｜医学大语言模型、智能体与推理
+## 医学大语言模型、智能体与推理 · 90 篇
+
+Medical LLMs, Agents & Reasoning
 
 - [ACTOR: Agentic CT Reasoning with Radiologist-Aligned Actions](https://aclanthology.org/2026.emnlp-main.2402/)
 - [ADRD-Bench: An LLM Benchmark for Alzheimer’s Disease and Related Dementias](https://aclanthology.org/2026.findings-emnlp.1425/) `Findings`
@@ -357,11 +116,72 @@
 - [When Quantization Preserves Accuracy but Not Evidence: Explanation-Aware Post-Training Quantization for Medical LLMs](https://aclanthology.org/2026.emnlp-main.1828/)
 - [Why LLMs Give In: Conversational Factors and Reasoning Behind Medical Sycophancy](https://aclanthology.org/2026.findings-emnlp.1558/) `Findings`
 
-[↑ 回到目录](#目录)
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#llm)
+
+<a id="vlm"></a>
+
+## 医学视觉-语言与多模态大模型 · 26 篇
+
+Medical Vision-Language & Multimodal LLMs
+
+- [Analyzing and Mitigating Cross-Lingual Degradation in Multilingual Medical VQA](https://aclanthology.org/2026.emnlp-main.920/)
+- [Auditing and Mitigating Paraphrase Fragility in Medical Vision-Language Models](https://aclanthology.org/2026.findings-emnlp.549/) `Findings`
+- [Breaking Failure Cascades: Step-Aware Reinforcement Learning for Medical Multimodal Reasoning](https://aclanthology.org/2026.emnlp-main.1950/)
+- [BreastGPT: A Multimodal Large Language Model for the Full Spectrum of Breast Cancer Clinical Routine](https://aclanthology.org/2026.emnlp-main.740/)
+- [Can MLLMs Perceive and Describe Medical Image Quality Beyond Scores?](https://aclanthology.org/2026.emnlp-main.1129/)
+- [ClinHallu: A Benchmark for Diagnosing Stage-Wise Hallucinations in Medical MLLM Reasoning](https://aclanthology.org/2026.emnlp-main.247/)
+- [ECT-CLIP: Resource-Efficient CT Vision-Language Pretraining via Negative Scaling](https://aclanthology.org/2026.emnlp-main.991/)
+- [LLaVA-RadZ: Can Multimodal Large Language Models Effectively Tackle Zero-shot Radiology Recognition?](https://aclanthology.org/2026.findings-emnlp.1204/) `Findings`
+- [LUMINA: LongitUdinal MultImodal reasoNing Agent for Medical Imaging](https://aclanthology.org/2026.emnlp-main.1753/)
+- [MC-CXR: A Multi-Context Chest X-ray Benchmark for Context-Induced Disruption in Vision-Language Models](https://aclanthology.org/2026.findings-emnlp.1681/) `Findings`
+- [Med-R2: An Adversarial Benchmark for Evidence-Grounded Reasoning in Medical VLMs](https://aclanthology.org/2026.emnlp-main.1480/)
+- [MedF2Route: Evidence-Routed Graph Verification for Hallucination Detection in Clinical LVLMs](https://aclanthology.org/2026.emnlp-main.1152/)
+- [MedFrameQA: A Multi-Image Medical VQA Benchmark for Clinical Reasoning](https://aclanthology.org/2026.emnlp-main.2482/)
+- [MedProb: Probing Internal Representations of Vision-Language Models for Medical Question Answering](https://aclanthology.org/2026.findings-emnlp.1320/) `Findings`
+- [MedQA-MM: Shortcuts Behind Medical Visual Reasoning](https://aclanthology.org/2026.emnlp-main.467/)
+- [MedReaMM: Evaluating Large Multimodal Models on Expert-Level Clinical Diagnostic Synthesis](https://aclanthology.org/2026.findings-emnlp.881/) `Findings`
+- [MVC-Bench: Benchmarking Calibration of Medical Vision-Language Models](https://aclanthology.org/2026.findings-emnlp.1691/) `Findings`
+- [OmniV-Med: A Scalable Training Recipe for Unified Medical Vision-Language Understanding](https://aclanthology.org/2026.emnlp-main.275/)
+- [Prompts Without Evidence: How Neuroimaging Mentions Shift Clinical Vision-Language Model Predictions](https://aclanthology.org/2026.emnlp-main.2087/)
+- [ShizhenGPT: Towards Multimodal LLMs for Traditional Chinese Medicine](https://aclanthology.org/2026.findings-emnlp.2037/) `Findings`
+- [Solve the Missing First Step: Can VLMs Standardize Raw Heterogeneous Medical Data?](https://aclanthology.org/2026.emnlp-main.1001/)
+- [TIA-VL: Diagnosing and Correcting Template-Induced Ambiguity in Medical Vision-Language Decisions](https://aclanthology.org/2026.findings-emnlp.538/) `Findings`
+- [Uncertainty Is Not a Safety Net for Clinical VQA, but Can It Anticipate Model Failure?](https://aclanthology.org/2026.findings-emnlp.1040/) `Findings`
+- [UniReason-Med: A Shared Grounded Reasoning Interface for 2D-to-3D Transfer in Medical VQA](https://aclanthology.org/2026.emnlp-main.1567/)
+- [Unmasking Superficial Honesty: Mechanistic Head-Driven Activation Steering for Sycophancy-Free Medical VLMs](https://aclanthology.org/2026.emnlp-main.1732/)
+- [VITAL: Visual-Semantic Dual Supervision for Enhanced and Interpretable Latent Reasoning in Medical MLLMs](https://aclanthology.org/2026.emnlp-main.97/)
+
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#vlm)
+
+<a id="report"></a>
+
+## 医学报告生成 · 15 篇
+
+Medical Report Generation
+
+- [Beyond Scalar Scores: Exploring LLM-based Metrics for Clinical Significance Evaluation in Radiology Reports](https://aclanthology.org/2026.findings-emnlp.1788/) `Findings`
+- [CliQ-RRG: Clinical-Knowledge Guided Disease-aware Visual–Textual Alignment for QA-Style Radiology Report Generation](https://aclanthology.org/2026.findings-emnlp.2333/) `Findings`
+- [ConDistill: Asymmetric Context Self-Distillation for Radiology Report Generation](https://aclanthology.org/2026.emnlp-main.937/)
+- [Escaping the Frequent Finding Shortcut: Pathology-Aware Curriculum Learning for Radiology Report Generation](https://aclanthology.org/2026.findings-emnlp.688/) `Findings`
+- [Generating Reports or Repeating Templates? Measuring and Mitigating Template Collapse in 3D CT Report Generation](https://aclanthology.org/2026.emnlp-main.2122/)
+- [GRAIL: Grounded Visual Alignment of Medical Vision-Language Models for Radiology Report Generation](https://aclanthology.org/2026.findings-emnlp.536/) `Findings`
+- [H2-MRG: Hierarchical Heterogeneous Graph Based Medical Report Generation with Fine-Grained Disease-Specific Modeling](https://aclanthology.org/2026.findings-emnlp.2374/) `Findings`
+- [HEMP: Hierarchical Entity-aligned Memory Prompting for CT Report Generation](https://aclanthology.org/2026.emnlp-main.1545/)
+- [I Wrote This Because of That: Interpretable Radiology Report Generation via Visual Prototypes](https://aclanthology.org/2026.findings-emnlp.1708/) `Findings`
+- [MMRad-22K: A Structured Multimodal Evidence Dataset for Chest X-ray Report Generation](https://aclanthology.org/2026.findings-emnlp.1618/) `Findings`
+- [POLAR: Polarity-Aware and Anatomy-Conditioned Radiology Report Evaluation](https://aclanthology.org/2026.emnlp-main.2675/)
+- [Reformulating Radiology Report Error Detection as Sentence-Level Vision-Language Learning](https://aclanthology.org/2026.findings-emnlp.2295/) `Findings`
+- [SemEnrich: Self-Supervised Semantic Enrichment of Radiology Reports for Vision-Language Learning](https://aclanthology.org/2026.findings-emnlp.1846/) `Findings`
+- [SeMLI-RAG: Semantics-Guided Multimodal Late Interaction for Retrieval-Augmented Radiology Report Generation](https://aclanthology.org/2026.emnlp-main.2379/)
+- [UR2-MLLM: Uncertainty-aware Revisit Reasoning in Multimodal Large Language Models for Radiology Report Generation](https://aclanthology.org/2026.findings-emnlp.696/) `Findings`
+
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#report)
 
 <a id="nlp"></a>
 
-## Clinical & Biomedical NLP｜临床与生物医学自然语言处理
+## 临床与生物医学自然语言处理 · 20 篇
+
+Clinical & Biomedical NLP
 
 - [AdaPath: Query-Adaptive Path-Finding via Path-Bank for Multi-Hop Implicit Biomedical KGQA](https://aclanthology.org/2026.emnlp-main.2395/)
 - [Asking the Right Questions: Ontology-Grounded Interpretable Embeddings for Biomedical Text](https://aclanthology.org/2026.findings-emnlp.1149/) `Findings`
@@ -384,41 +204,24 @@
 - [The Diagnosis Is Already in the Notes: A Channel-Wise Audit of Diagnostic Shortcuts in Clinical-Text Benchmarks](https://aclanthology.org/2026.findings-emnlp.381/) `Findings`
 - [ToToFilter: Topic- and Topology-Aware Noise Filtering Framework over Medical KGs for Evidence-Based Medical Q&A](https://aclanthology.org/2026.emnlp-main.1349/)
 
-[↑ 回到目录](#目录)
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#nlp)
 
 <a id="foundation"></a>
 
-## Foundation Models & Multimodal Representation Learning｜基础模型与多模态表征学习
+## 基础模型与多模态表征学习 · 2 篇
+
+Foundation Models & Multimodal Representation Learning
 
 - [MediSketch: Test-Time Scaling for Multimodal Patient Education](https://aclanthology.org/2026.findings-emnlp.2280/) `Findings`
 - [Where Does the Signal Live? A Web Data Recipe for Medical Encoder Pretraining](https://aclanthology.org/2026.findings-emnlp.273/) `Findings`
 
-[↑ 回到目录](#目录)
-
-<a id="trust"></a>
-
-## Trustworthy & Robust AI: Fairness, Privacy, Generalization & Explainability｜可信与鲁棒AI：公平、隐私、泛化与可解释
-
-- [AMNESIA: A Large-Scale Medical Unlearning Benchmark Suite with Disease-Informed Analysis](https://aclanthology.org/2026.emnlp-main.2597/)
-- [Beyond Endpoint Gains: A Weight-Delta Audit of Medical Specialization](https://aclanthology.org/2026.findings-emnlp.1200/) `Findings`
-- [Clinically Grounded Privacy Evaluation of Medical LMs](https://aclanthology.org/2026.emnlp-main.2388/)
-- [MIRA: A Bilingual Benchmark for Medical Information Response Audit](https://aclanthology.org/2026.emnlp-main.719/)
-
-[↑ 回到目录](#目录)
-
-<a id="dataset"></a>
-
-## Datasets & Benchmarks｜数据集与基准
-
-- [Contextualized Divergence Detection in Health Advice: A Benchmark and Analysis](https://aclanthology.org/2026.findings-emnlp.1828/) `Findings`
-- [MedSNIP: Building and Benchmarking Snippet-Level Granularity for Medical Fact Verification](https://aclanthology.org/2026.emnlp-main.483/)
-- [MedVision: Benchmarking Quantitative Medical Image Analysis](https://aclanthology.org/2026.emnlp-main.1362/)
-
-[↑ 回到目录](#目录)
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#foundation)
 
 <a id="diagnosis"></a>
 
-## Diagnosis, Detection & Classification｜诊断、检测与分类
+## 诊断、检测与分类 · 6 篇
+
+Diagnosis, Detection & Classification
 
 - [ActiveMedAgent: Cost-Aware Trajectory Learning for Multimodal Medical Diagnosis](https://aclanthology.org/2026.findings-emnlp.1434/) `Findings`
 - [AQS: MoCA-Guided Adaptive Questioning with Learned Stopping for Efficient Cognitive Impairment Screening](https://aclanthology.org/2026.findings-emnlp.925/) `Findings`
@@ -427,13 +230,240 @@
 - [SiMing-Bench: Evaluating Procedural Correctness from Continuous Interactions in Clinical Skill Videos](https://aclanthology.org/2026.emnlp-main.2203/)
 - [VeriDx: Earning the Right to Diagnose with Disease-Centric Verification](https://aclanthology.org/2026.emnlp-main.842/)
 
-[↑ 回到目录](#目录)
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#diagnosis)
+
+<a id="pathology"></a>
+
+## 计算病理 · 1 篇
+
+Computational Pathology
+
+- [Learning Pathology-Localized Medical Vision–Language Representations with Atomic and Grounded Disease Supervision](https://aclanthology.org/2026.findings-emnlp.2309/) `Findings`
+
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#pathology)
+
+<a id="synthesis"></a>
+
+## 图像合成、生成与数据增强 · 3 篇
+
+Image Synthesis, Generation & Augmentation
+
+- [HypoKG: Evidence-Disciplined Biomedical Hypothesis Generation Beyond Endpoint Knowledge](https://aclanthology.org/2026.findings-emnlp.1376/) `Findings`
+- [Med-Banana: Learning Quality-Controlled Medical Image Editing from Success-and-Failure Trajectories](https://aclanthology.org/2026.findings-emnlp.1260/) `Findings`
+- [SAGE: Semantic Anchor-Guided Evolution for Grounded Medical QA Data Synthesis](https://aclanthology.org/2026.emnlp-main.176/)
+
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#synthesis)
+
+<a id="ehr"></a>
+
+## 电子病历、临床预测与决策支持 · 26 篇
+
+EHR, Clinical Prediction & Decision Support
+
+- [AgentEHR: Advancing Autonomous Clinical Decision-Making via Retrospective Summarization](https://aclanthology.org/2026.emnlp-main.1529/)
+- [Are LLMs Ready to Assist Physicians? PhysAssistBench for Interactive Doctor-Patient-EHR Assistance](https://aclanthology.org/2026.findings-emnlp.954/) `Findings`
+- [AutoHealth: Uncertainty-Aware Multi-Agent Framework for Autonomous Health Prediction](https://aclanthology.org/2026.findings-emnlp.1688/) `Findings`
+- [Beyond Static EHRs: Dynamic Examination Feedback for LLM-based Virtual Patients](https://aclanthology.org/2026.findings-emnlp.2020/) `Findings`
+- [ChronoClinQA: A Longitudinal Multi-Admission Benchmark for Clinical Reasoning over Electronic Health Records](https://aclanthology.org/2026.findings-emnlp.2235/) `Findings`
+- [ClinTraceBench: Source-Verifiable Longitudinal Clinical Reasoning over EHR-Derived Dialogues](https://aclanthology.org/2026.findings-emnlp.1480/) `Findings`
+- [CRU-Reason: Knowledge Graph-Grounded and Interpretable Clinical Prediction with Clinical Rationale Units](https://aclanthology.org/2026.emnlp-main.26/)
+- [Dental-TriageBench: Benchmarking Multimodal Reasoning for Hierarchical Dental Triage](https://aclanthology.org/2026.emnlp-main.174/)
+- [DentalVoice: EMR Grounded Synthetic Dental Speech Dialogues for AI Scribes](https://aclanthology.org/2026.emnlp-main.2248/)
+- [EHR-Complex: Benchmarking Medical Agents for Complex Clinical Reasoning](https://aclanthology.org/2026.emnlp-main.1353/)
+- [EMR-AGENT: An LLM Agent Framework for Cohort and Feature Extraction from Heterogeneous EHR Databases](https://aclanthology.org/2026.findings-emnlp.2210/) `Findings`
+- [Evaluating LLM Watermarking for Clinical EHR: Detectability, Style Shifts, and Helpfulness](https://aclanthology.org/2026.emnlp-main.2579/)
+- [From Triage to Discharge: A Survey of NLP Tasks, Methods, and Open Challenges in the Emergency Department](https://aclanthology.org/2026.emnlp-main.908/)
+- [Import What You Need: Learning When and How to Augment EHR Graphs with External Knowledge](https://aclanthology.org/2026.emnlp-main.1022/)
+- [MedACE: A Time-Aware Asynchronous Clinical Environment for Long-Horizon Medical Treatment Decision-Making](https://aclanthology.org/2026.findings-emnlp.2316/) `Findings`
+- [MedCPEnv: A Reproducible Cost-Aware Simulated Hospital for Benchmarking and Training Medical LLM Agents](https://aclanthology.org/2026.findings-emnlp.1601/) `Findings`
+- [MedFeat: Model-Aware and Explainability-Driven Feature Engineering with LLMs for Tabular Prediction](https://aclanthology.org/2026.findings-emnlp.1785/) `Findings`
+- [ObGynLongBench: Revealing the Evidence-to-EHR Gap in Longitudinal EHR Decision-Making](https://aclanthology.org/2026.emnlp-main.685/)
+- [ProActIS: Boosting LLMs’ Proactive Information Seeking in Dynamic Clinical Workflows with a Lightweight Exam Proposer](https://aclanthology.org/2026.findings-emnlp.462/) `Findings`
+- [R3 -MDT: A Retain-Rerank-Revise Framework Based on Uncertainty and Consistency for Medical Decision Tree Extraction](https://aclanthology.org/2026.findings-emnlp.1757/) `Findings`
+- [RASPER: Reward-Aligned Summarization of Clinical Notes for EHR Outcome Prediction](https://aclanthology.org/2026.emnlp-main.1067/)
+- [SAMAC: Collaborating with Multi-Disciplinary Team for Adaptive Medical Decision-Making](https://aclanthology.org/2026.findings-emnlp.874/) `Findings`
+- [Sense and Sensitivity: Benchmarking LLM Clinical Triage Recommendations with Physician Experts](https://aclanthology.org/2026.findings-emnlp.2153/) `Findings`
+- [Vital Trace: Protocol-Constrained Patient-State Reasoning for Longitudinal Clinical Trajectories](https://aclanthology.org/2026.findings-emnlp.981/) `Findings`
+- [When Clinical Notes Are Incomplete: Fusing Clinical Notes and Time Series Using Diffusion-based Models](https://aclanthology.org/2026.findings-emnlp.2416/) `Findings`
+- [Where Do Apparent LLM Clinical Triage Failures Arise? Localizing the Multiple-Choice Format Effect](https://aclanthology.org/2026.findings-emnlp.1963/) `Findings`
+
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#ehr)
+
+<a id="mental"></a>
+
+## 心理健康与精神疾病 · 43 篇
+
+Mental Health & Psychiatry
+
+- [Adapting from Downturns: Prediction of Long-Term Conversational-Skill Development in Mental-Health Crisis Counselors](https://aclanthology.org/2026.emnlp-main.1768/)
+- [An Honesty-Aware Multi-Agent Framework for Synthetic Psychiatric Intake Data Generation](https://aclanthology.org/2026.findings-emnlp.2334/) `Findings`
+- [Analyzing LLM Reasoning to Uncover Mental Health Stigma](https://aclanthology.org/2026.emnlp-main.1835/)
+- [Anticipating User Interpretations in Emotional Support Conversations via Inference-Time User-Side Simulation](https://aclanthology.org/2026.emnlp-main.207/)
+- [ARIA: Affect-Responsive Interaction Alignment for Emotional Support Policies via Implicit Multimodal Affective Feedback](https://aclanthology.org/2026.findings-emnlp.814/) `Findings`
+- [Auditing Intersectional Bias in Clinical LLMs: Sparse Autoencoders Reveal Race-HIV Stigma Circuits](https://aclanthology.org/2026.emnlp-main.2687/)
+- [AuroraCounsel: A Multi-Agent Large Language Model Collaboration Framework for Psychological Counseling](https://aclanthology.org/2026.emnlp-main.132/)
+- [BALMS: Benchmarking Agentic LLMs for Longitudinal Mental Health Sensing](https://aclanthology.org/2026.emnlp-main.788/)
+- [BDI-batch: Leveraging Standardized Clinical Questionnaires for Contrastive Learning in Psychological Marker Retrieval](https://aclanthology.org/2026.findings-emnlp.1146/) `Findings`
+- [Beyond Reflection: Affirmation as a Promising Behavioral Marker Associated with Quality in Text-Based Counseling](https://aclanthology.org/2026.findings-emnlp.782/) `Findings`
+- [Client Simulation via Conversational Trajectory Modeling for Both Trainee Practice and Model Evaluation in Mental Health Counseling](https://aclanthology.org/2026.emnlp-main.45/)
+- [Cross-Corpus Depression Detection in Semi-Structured Clinical Interviews](https://aclanthology.org/2026.emnlp-main.2663/)
+- [Disentangling the Interpretive and Predictive Roles of LIWC: Controlled Substitution in Depression-Related Classification](https://aclanthology.org/2026.emnlp-main.1535/)
+- [Do No Harm: Exposing Hidden Vulnerabilities of LLMs via Persona-based Client Simulation Attack in Psychological Counseling](https://aclanthology.org/2026.findings-emnlp.1791/) `Findings`
+- [Dual Controller Architecture to Enable Adherence of LLM-based Counselors to Session- and Discourse-level Aspects of Motivational Interviewing Theory](https://aclanthology.org/2026.emnlp-main.2603/)
+- [Empirically Grounded Behavioral Adaptivity for LLM-Based Virtual Patients in Psychotherapy Training](https://aclanthology.org/2026.findings-emnlp.1349/) `Findings`
+- [Enhancing Emotional Support Conversation with Plug-in Modules for Sequential Strategy Modeling and Strategy-Specialized Generation](https://aclanthology.org/2026.findings-emnlp.1746/) `Findings`
+- [ESCRAG-R1: Retrieval-Augmented Reinforcement Learning for Emotional Support Conversation](https://aclanthology.org/2026.findings-emnlp.346/) `Findings`
+- [Evidence-Bounded Mental Health Reasoning from Heterogeneous Speech Protocols](https://aclanthology.org/2026.findings-emnlp.686/) `Findings`
+- [From Chatbots to Confidants: A Cross-Cultural Study of LLM Adoption for Emotional Support](https://aclanthology.org/2026.emnlp-main.160/)
+- [From Expressions to Needs: Hierarchical Interpretive Reasoning for Emotional Support Conversation](https://aclanthology.org/2026.emnlp-main.1729/)
+- [From Latent Empathy to Structured Training Signals for Emotional Support Dialogue](https://aclanthology.org/2026.emnlp-main.1019/)
+- [Graph2Counsel: Clinically Grounded Synthetic Counseling Dialogue Generation from Client Psychological Graphs](https://aclanthology.org/2026.emnlp-main.85/)
+- [LLUMI: Improving LLM Writing Assistance for Mental Health Support with Online Community Feedback](https://aclanthology.org/2026.emnlp-main.2254/)
+- [MAGneT: Coordinated Multi-Agent Generation of Synthetic Multi-Turn Mental Health Counseling Sessions](https://aclanthology.org/2026.findings-emnlp.282/) `Findings`
+- [MATCHA: A Chinese Multi-Disorder Mental Health Dataset with Cross-Lingual Analyses on Social Media](https://aclanthology.org/2026.findings-emnlp.2267/) `Findings`
+- [MIND: An Evidence-State Decision Interface for Criteria-Grounded Psychiatric Inquiry and Diagnosis](https://aclanthology.org/2026.emnlp-main.1417/)
+- [MindUntangler: Resolving Cognitive Entanglements via Multi-Agent Topological Routing in Psychological Counseling](https://aclanthology.org/2026.findings-emnlp.1452/) `Findings`
+- [MIS-Bench: Benchmarking Multimodal LLMs for Psychotherapeutic Interpersonal Skills Assessment](https://aclanthology.org/2026.findings-emnlp.1483/) `Findings`
+- [NDD-R1: Reinforcement Learning for Multimodal LLMs to Understand Communication in Non- and Minimally-Speaking Autistic Individuals](https://aclanthology.org/2026.findings-emnlp.1630/) `Findings`
+- [ParaCalib: Semantically Calibrated Paralinguistic Modeling for Depression Detection](https://aclanthology.org/2026.findings-emnlp.1284/) `Findings`
+- [PatientAct: Theory-Grounded Mental Health Client Simulation](https://aclanthology.org/2026.findings-emnlp.1572/) `Findings`
+- [PsychēChat: An Empathic Framework Focused on Emotion Shift Tracking and Safety Risk Analysis in Psychological Counseling](https://aclanthology.org/2026.emnlp-main.1133/)
+- [Reframe to Retrieve: Cognition-aware RAG with Projections Inspired by Appraisal and CBT for Conversational Mental Health Support](https://aclanthology.org/2026.findings-emnlp.658/) `Findings`
+- [Remembering Facts, Updating Minds: Personal-Factual Adaptive Memory for Multi-Turn Emotional Support](https://aclanthology.org/2026.findings-emnlp.1142/) `Findings`
+- [Same Symptoms, Different Severity?: Investigating Gendered Cue Effects on LLMs in Depression Severity Assessment](https://aclanthology.org/2026.findings-emnlp.1031/) `Findings`
+- [Stage-Aware Controllable Dialogue Generation for CBT-Based Psychological Support](https://aclanthology.org/2026.findings-emnlp.681/) `Findings`
+- [Steering the Compass: Aligning Dynamic Psychological Counseling Conversations with Cognitive Behavioral Therapy Strategies](https://aclanthology.org/2026.emnlp-main.2285/)
+- [The Hidden Toll of Social Media News on Psychosocial Wellbeing](https://aclanthology.org/2026.emnlp-main.5/)
+- [Training Therapeutic Judges and Multi-Agent Systems for Human-Aligned Mental Health Support](https://aclanthology.org/2026.findings-emnlp.27/) `Findings`
+- [When Less Is More: An Empirical Study of Minimal Responses in Counseling Dialogues and the Behavior of LLMs](https://aclanthology.org/2026.emnlp-main.527/)
+- [When Seekers Are Hard to Help: Evaluating Emotional Support Dialogue Systems in Worst-Case Interactions](https://aclanthology.org/2026.emnlp-main.1085/)
+- [Why It Hurts: Identifying the Drivers of Negative Thoughts in Emotional Support Conversations](https://aclanthology.org/2026.emnlp-main.722/)
+
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#mental)
+
+<a id="publichealth"></a>
+
+## 公共卫生与流行病学 · 6 篇
+
+Public Health & Epidemiology
+
+- [Ask or Answer: A Decision Framework for Multi-Turn Health Misinformation Intervention](https://aclanthology.org/2026.findings-emnlp.2250/) `Findings`
+- [Beyond Binary Detection: A Multi-Dimensional Taxonomy of Cancer Misinformation on Reddit](https://aclanthology.org/2026.findings-emnlp.1896/) `Findings`
+- [CLAAS: Conditional LVLM-enabled Attribute-Aware response Simulation for Public Health Education](https://aclanthology.org/2026.emnlp-main.2007/)
+- [EpiCurveBench: Evaluating VLMs on Epidemic Curve Digitization](https://aclanthology.org/2026.emnlp-main.1409/)
+- [EpiQAL: Benchmarking Large Language Models in Epidemiological Question Answering and Reasoning](https://aclanthology.org/2026.emnlp-main.2103/)
+- [EpiWorld: Grounding LLM Policy Agents in Epidemiological World Models](https://aclanthology.org/2026.findings-emnlp.564/) `Findings`
+
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#publichealth)
 
 <a id="hci"></a>
 
-## Human-Centered Health & Interaction Design｜以人为中心的健康与交互设计
+## 以人为中心的健康与交互设计 · 2 篇
+
+Human-Centered Health & Interaction Design
 
 - [Generating Clinical Vignettes that Preserve Cognitive Formulations](https://aclanthology.org/2026.findings-emnlp.1384/) `Findings`
 - [VeriSim: A Configurable Framework for Stress-Testing Medical AI Under Patient Communication Noise](https://aclanthology.org/2026.findings-emnlp.2109/) `Findings`
 
-[↑ 回到目录](#目录)
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#hci)
+
+<a id="neuro"></a>
+
+## 脑解码、脑机接口与神经信号 · 2 篇
+
+Brain Decoding, BCI & Neural Signals
+
+- [Latent-Level Uncertainty Resolution for Stable EEG-to-Text Decoding under Cross-Subject Variability](https://aclanthology.org/2026.findings-emnlp.1350/) `Findings`
+- [Vectors from Larger Language Models Predict Human Reading Time and fMRI Data More Poorly when Dimensionality Expansion is Controlled](https://aclanthology.org/2026.findings-emnlp.1903/) `Findings`
+
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#neuro)
+
+<a id="signal"></a>
+
+## 生理信号与可穿戴健康 · 5 篇
+
+Physiological Signals & Wearable Health
+
+- [AP-GRPO: Anchor-Gated Phonetic Alignment with Policy Optimization for Pathological Speech Reconstruction](https://aclanthology.org/2026.emnlp-main.1287/)
+- [Atoms and Grammar of the Heart: Geometry-Aligned Discrete Tokenization for ECG Language Modeling](https://aclanthology.org/2026.findings-emnlp.685/) `Findings`
+- [FOCAL: Fine-Grained Optimal-Transport-Driven Contrastive Alignment of Language and ECGs with Waveform Enhancement](https://aclanthology.org/2026.emnlp-main.1244/)
+- [Not All Acoustic Frames Contribute Equally: Frame-Selective Acoustic Conditioning for Dysarthric ASR Correction](https://aclanthology.org/2026.findings-emnlp.409/) `Findings`
+- [PhysDox: Benchmarking LLMs on Physical Feasibility Auditing of Physiological Sensing Protocols](https://aclanthology.org/2026.findings-emnlp.264/) `Findings`
+
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#signal)
+
+<a id="surgery"></a>
+
+## 手术、内镜与介入机器人 · 4 篇
+
+Surgery, Endoscopy & Interventional Robotics
+
+- [Reflecting What Matters: Same-Surgery References for Postoperative Clinical Note Generation](https://aclanthology.org/2026.findings-emnlp.1291/) `Findings`
+- [Surgical Alignment in Knowledge Graph Training for Clinical Diagnosis with Large Language Models](https://aclanthology.org/2026.findings-emnlp.1263/) `Findings`
+- [SurgMind-R1: Overcoming Reasoning Collapse in Surgical Vision-Language Models via Reinforcement Learning](https://aclanthology.org/2026.emnlp-main.739/)
+- [UniSurgBench: Benchmarking Surgical Video Understanding with Step-wise Reasoning and Workflow Aligned Evaluation](https://aclanthology.org/2026.findings-emnlp.1650/) `Findings`
+
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#surgery)
+
+<a id="omics"></a>
+
+## 基因组、组学与细胞生物学 · 5 篇
+
+Genomics, Omics & Cell Biology
+
+- [Beyond Conditional Computation: Retrieval-Augmented Genomic Foundation Models with Gengram](https://aclanthology.org/2026.emnlp-main.1464/)
+- [GenoMAS: Guided Multi-Agent Programming for Scientific Discovery from Genomic Data](https://aclanthology.org/2026.findings-emnlp.1395/) `Findings`
+- [SoftGene: Protein Language Model-Enhanced Soft Prompting for Interpretable Gene Set Annotation](https://aclanthology.org/2026.emnlp-main.1048/)
+- [Towards Structured Mechanistic Reasoning in Single-cell Prediction](https://aclanthology.org/2026.findings-emnlp.1394/) `Findings`
+- [Utilizing Geometric Structural Features for Functional RNA Design](https://aclanthology.org/2026.findings-emnlp.141/) `Findings`
+
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#omics)
+
+<a id="drug"></a>
+
+## 药物发现、治疗与治疗规划 · 15 篇
+
+Drug Discovery, Therapeutics & Treatment Planning
+
+- [ABDATABENCH: Evaluating AI Agents for Evidence-Grounded Antibody Record Construction](https://aclanthology.org/2026.emnlp-main.1255/)
+- [Accountable AI with Grounded, Faithful, Consistent, Actionable Rationales: A Case Study in Clinical Trial Matching with VERDICT](https://aclanthology.org/2026.emnlp-main.2598/)
+- [ClinicalReTrial: Clinical Trial Redesign with Self-Evolving Agents](https://aclanthology.org/2026.findings-emnlp.772/) `Findings`
+- [DrugClaw and DrugAudit: A Primary-Source-Grounded Agent and Authority-Aware Benchmark for Drug-Information Question Answering](https://aclanthology.org/2026.findings-emnlp.592/) `Findings`
+- [DrugReason: Dynamic Multi-View Reasoning over Knowledge Graph and Language Evidence for Drug Repurposing](https://aclanthology.org/2026.emnlp-main.744/)
+- [FDARxBench: Benchmarking regulatory and clinical reasoning on FDA generic drug assessment](https://aclanthology.org/2026.emnlp-main.191/)
+- [HarmReduction: Benchmarking LLMs in Harm Reduction Information Provision to Support People Who Use Drugs](https://aclanthology.org/2026.emnlp-main.280/)
+- [MIMIC-CTRL-2026: A Realistic Clinical Trial Dataset to Benchmark LLM performance](https://aclanthology.org/2026.findings-emnlp.1297/) `Findings`
+- [PACE-RAG: Patient-Aware Contextual and Evidence-Constrained RAG for Clinical Drug Recommendation](https://aclanthology.org/2026.findings-emnlp.71/) `Findings`
+- [PCoAD: The Pharmaceutical Certificate of Analysis Dataset Based on LLMs Validation and Calibration](https://aclanthology.org/2026.findings-emnlp.615/) `Findings`
+- [PSY-STEP: From Surface Problems to Underlying Beliefs through Structured Therapeutic Targets and Action Sequences](https://aclanthology.org/2026.findings-emnlp.81/) `Findings`
+- [SafeRx-Agent: A Knowledge-Grounded Multi-Agent Framework for Safe and Explainable Medication Recommendation](https://aclanthology.org/2026.emnlp-main.1003/)
+- [Self-Evolving Dual-Role Deliberation for Medication Recommendation from Clinical Records](https://aclanthology.org/2026.findings-emnlp.994/) `Findings`
+- [UniD3: Open Knowledge Graphs and QA Benchmarks for Drug–Disease Discovery and Reasoning](https://aclanthology.org/2026.findings-emnlp.588/) `Findings`
+- [What’s in a Name? Morphological Shortcuts by LLMs in Pharmacology](https://aclanthology.org/2026.emnlp-main.1646/)
+
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#drug)
+
+<a id="trust"></a>
+
+## 可信与鲁棒AI：公平、隐私、泛化与可解释 · 4 篇
+
+Trustworthy & Robust AI: Fairness, Privacy, Generalization & Explainability
+
+- [AMNESIA: A Large-Scale Medical Unlearning Benchmark Suite with Disease-Informed Analysis](https://aclanthology.org/2026.emnlp-main.2597/)
+- [Beyond Endpoint Gains: A Weight-Delta Audit of Medical Specialization](https://aclanthology.org/2026.findings-emnlp.1200/) `Findings`
+- [Clinically Grounded Privacy Evaluation of Medical LMs](https://aclanthology.org/2026.emnlp-main.2388/)
+- [MIRA: A Bilingual Benchmark for Medical Information Response Audit](https://aclanthology.org/2026.emnlp-main.719/)
+
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#trust)
+
+<a id="dataset"></a>
+
+## 数据集与基准 · 3 篇
+
+Datasets & Benchmarks
+
+- [Contextualized Divergence Detection in Health Advice: A Benchmark and Analysis](https://aclanthology.org/2026.findings-emnlp.1828/) `Findings`
+- [MedSNIP: Building and Benchmarking Snippet-Level Granularity for Medical Fact Verification](https://aclanthology.org/2026.emnlp-main.483/)
+- [MedVision: Benchmarking Quantitative Medical Image Analysis](https://aclanthology.org/2026.emnlp-main.1362/)
+
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#dataset)

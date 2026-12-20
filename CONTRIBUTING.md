@@ -1,0 +1,45 @@
+[首页](README.md) / 参与维护
+
+# 维护医学 AI 论文索引
+
+发现漏收、误收或链接错误，可直接[提交 Issue](https://github.com/jiangjin1999/awesome-medical-ai-conferences/issues/new)。请附上会议、年份、完整标题和官方论文页或 DOI。修改投稿日历时，请附当届官方征稿通知和时区。
+
+## 修改数据
+
+默认分支为 `main`。从仓库根目录运行以下命令，只需要 Python 3.9 或更高版本的标准库。
+
+| 想修改的内容 | 修改位置 |
+| :--- | :--- |
+| 论文分类 | [papers.csv](data/papers.csv) 的 `category` 列，取值见 [categorize.py](scripts/categorize.py) 的 `NAMES` |
+| 筛选时漏收的论文 | 在 [include_titles.txt](data/include_titles.txt) 添加原始标题，并在 CSV 中添加对应记录 |
+| 误收的论文 | 在 [exclude_titles.txt](data/exclude_titles.txt) 添加原始标题，并删除对应 CSV 行 |
+| 会议日期、投稿方向 | [投稿日历](docs/DEADLINES.md) |
+| 会议来源、主题短名 | [catalog.py](scripts/catalog.py) |
+| 首页、检索页与其他页面 | [首页模板](scripts/README.template.md)、[检索页模板](scripts/search.template.html)、[渲染逻辑](scripts/render.py) |
+
+CSV 使用 UTF-8，列顺序为 `year,conference,category,track,title,url`。无专轨时留空 `track`，包含逗号的字段请用双引号包裹。标题名单每行一个完整标题，大小写需与来源一致。
+
+```bash
+python3 scripts/build.py --render
+python3 scripts/build.py --check
+python3 -m unittest discover -s tests
+```
+
+`--render` 仅读取 CSV，不抓取网络数据，也不应用标题名单。将数据与重新生成的页面一起提交。直接修改生成页面会在下次构建时被覆盖。双击 [docs/index.html](docs/index.html) 即可在本地测试检索。
+
+## 从论文集全量更新
+
+仅在更新来源时运行。下载过程需要网络、Bash 和 curl，原始文件缓存在 `.cache/`。
+
+```bash
+bash scripts/fetch_open.sh
+python3 scripts/fetch_crossref.py
+python3 scripts/parse.py
+python3 scripts/build.py
+git diff --stat
+```
+
+- Crossref 默认复用非空缓存，强制刷新可用 `python3 scripts/fetch_crossref.py --force`。
+- 完整构建只处理缓存里出现的论文。若原始论文集缺少条目，请同时修正下载或解析规则。手动分类按会议、年份、标题保留，链接来自解析结果。
+- 除明确排除的标题外，发现旧记录消失时构建会中止。先排查下载和解析结果，确认需要移除后可用 `python3 scripts/build.py --allow-removals`。缺失整届数据仍会报错。
+- 扩展年份或会议时，更新 [会议配置](scripts/catalog.py)、下载脚本和 [解析器](scripts/parse.py)，同步检查未举办的届次和待补数据。

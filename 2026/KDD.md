@@ -1,32 +1,127 @@
-# KDD 2026 · 医学 AI 论文
+[首页](../README.md) / [2026](README.md) / KDD　·　[KDD 2025](../2025/KDD.md)　·　[跨会议查找](../TOPICS.md)
 
-> **ACM SIGKDD Conference on Knowledge Discovery and Data Mining** · 级别 A · 相关 Track：AI for Sciences Track: Biomedical Sciences  
-> 收录 **110** 篇 · 范围：Research + ADS papers of both cycles (V.1 + V.2); items of 4 pages or fewer are skipped · 来源：[Crossref metadata (DOI links)](https://api.crossref.org/)
+# KDD 2026
 
-[← 2026 年目录](README.md) · [← 首页](../README.md)
+ACM SIGKDD Conference on Knowledge Discovery and Data Mining
+
+**110 篇** · 16 个主题 · [Crossref metadata (DOI links)](https://api.crossref.org/) · [投稿方向](../docs/DEADLINES.md#kdd)
+
+> Research + ADS papers of both cycles (V.1 + V.2); items of 4 pages or fewer are skipped
 
 ## 目录
 
-- [Mental Health & Psychiatry｜心理健康与精神疾病](#mental) (5)
-- [Brain Decoding, BCI & Neural Signals｜脑解码、脑机接口与神经信号](#neuro) (8)
-- [Physiological Signals & Wearable Health｜生理信号与可穿戴健康](#signal) (8)
-- [Computational Pathology｜计算病理](#pathology) (3)
-- [Public Health & Epidemiology｜公共卫生与流行病学](#publichealth) (5)
-- [Drug Discovery, Therapeutics & Treatment Planning｜药物发现、治疗与治疗规划](#drug) (18)
-- [Genomics, Omics & Cell Biology｜基因组、组学与细胞生物学](#omics) (27)
-- [EHR, Clinical Prediction & Decision Support｜电子病历、临床预测与决策支持](#ehr) (14)
-- [Medical Vision-Language & Multimodal LLMs｜医学视觉-语言与多模态大模型](#vlm) (5)
-- [Medical LLMs, Agents & Reasoning｜医学大语言模型、智能体与推理](#llm) (8)
-- [Clinical & Biomedical NLP｜临床与生物医学自然语言处理](#nlp) (2)
-- [Foundation Models & Multimodal Representation Learning｜基础模型与多模态表征学习](#foundation) (2)
-- [Trustworthy & Robust AI: Fairness, Privacy, Generalization & Explainability｜可信与鲁棒AI：公平、隐私、泛化与可解释](#trust) (2)
-- [Datasets & Benchmarks｜数据集与基准](#dataset) (1)
-- [Shape Modeling, Atlases & Digital Twins｜形状建模、图谱与数字孪生](#shape) (1)
-- [Human-Centered Health & Interaction Design｜以人为中心的健康与交互设计](#hci) (1)
+| 方向 | 主题与篇数 |
+| :--- | :--- |
+| 语言与基础模型 | [医学大模型与智能体 8](#llm) · [医学视觉语言模型 5](#vlm) · [临床与生物医学 NLP 2](#nlp) · [基础模型与表征学习 2](#foundation) |
+| 影像与诊断 | [计算病理 3](#pathology) · [形状建模与数字孪生 1](#shape) |
+| 临床与健康 | [电子病历与决策支持 14](#ehr) · [心理健康 5](#mental) · [公共卫生 5](#publichealth) · [健康交互设计 1](#hci) |
+| 信号与机器人 | [脑机接口与神经信号 8](#neuro) · [生理信号与可穿戴设备 8](#signal) |
+| 生物医学 | [组学与细胞生物学 27](#omics) · [药物发现与治疗 18](#drug) |
+| 通用方法 | [可信与鲁棒 AI 2](#trust) · [数据集与基准 1](#dataset) |
+
+<a id="llm"></a>
+
+## 医学大语言模型、智能体与推理 · 8 篇
+
+Medical LLMs, Agents & Reasoning
+
+- [Closing Reasoning Gaps in Clinical Agents with Differential Reasoning Learning](https://doi.org/10.1145/3770855.3818958)
+- [Completing Multimodal Biomedical Knowledge Graphs with Schema-Aware Modality Imputation and Alignment](https://doi.org/10.1145/3770855.3818829)
+- [Condition-Gated Reasoning for Context-Dependent Biomedical Question Answering](https://doi.org/10.1145/3770855.3818963)
+- [LiveMedBench: A Contamination-Limited Medical Benchmark for LLMs with Automated Rubric Evaluation](https://doi.org/10.1145/3770855.3817579)
+- [MammoExpert: Benchmarking Chain-of-Thought Reasoning in Mammography Diagnosis](https://doi.org/10.1145/3770855.3818933)
+- [MAPPE: Rethinking and Improving Fairness in LLMs for Medicine via Minimax Preference-based Prompt Evolution](https://doi.org/10.1145/3770855.3818853)
+- [Medusa: Cross-Modal Transferable Adversarial Attacks on Multimodal Medical Retrieval-Augmented Generation](https://doi.org/10.1145/3770854.3780277)
+- [MLB: A Scenario-Driven Benchmark for Evaluating Large Language Models in Clinical Applications](https://doi.org/10.1145/3770855.3817448)
+
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#llm)
+
+<a id="vlm"></a>
+
+## 医学视觉-语言与多模态大模型 · 5 篇
+
+Medical Vision-Language & Multimodal LLMs
+
+- [Epistemic-Aware Vision-Language Foundation Model for Fetal Ultrasound Interpretation](https://doi.org/10.1145/3770855.3818860)
+- [MedJudge: Medical Multimodal Reward Modeling](https://doi.org/10.1145/3770855.3819019)
+- [Multimodal LLM with Hierarchical Mixture-of-Experts for VQA on 3D Brain MRI](https://doi.org/10.1145/3770855.3818865)
+- [Salient-Q: A Saliency-Guided Vision-Language Framework for Medical Image De-Identification](https://doi.org/10.1145/3770855.3819037)
+- [Why Only 3D for 3D? 2D-Guided Supervision for 3D Medical Vision-Language Models](https://doi.org/10.1145/3770855.3818970)
+
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#vlm)
+
+<a id="nlp"></a>
+
+## 临床与生物医学自然语言处理 · 2 篇
+
+Clinical & Biomedical NLP
+
+- [DCHA-UNGD: A Dataset and Benchmarks for Directed Climate--Health Attribution in UN General Debate Speeches, 1989--2024](https://doi.org/10.1145/3770855.3817597)
+- [RELIANCE: Curating and Evaluating Reproductive Health Information on Social Media](https://doi.org/10.1145/3770855.3817447)
+
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#nlp)
+
+<a id="foundation"></a>
+
+## 基础模型与多模态表征学习 · 2 篇
+
+Foundation Models & Multimodal Representation Learning
+
+- [Advancing Multimodal Fusion on Heterogeneous Medical Data with Hybrid Geometry Attention](https://doi.org/10.1145/3770855.3817885)
+- [Learning Emergent Modular Representations in Multi-modality Medical Vision Foundation Models](https://doi.org/10.1145/3770855.3817805)
+
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#foundation)
+
+<a id="pathology"></a>
+
+## 计算病理 · 3 篇
+
+Computational Pathology
+
+- [AI for Precision Medicine: Histopathology-centered Computational Analysis of Spatial Omics: Integration, Mapping, and Foundation Models](https://doi.org/10.1145/3770855.3816454)
+- [BethAgent: A Contract-Governed Multi-Agent Framework for Verified Cytology Super-Resolution with Safe Rollback](https://doi.org/10.1145/3770855.3817878)
+- [Mixture-of-Residuals Meets LLM-Semantic Gene Conditioning: Interpretable Spatial Transcriptomic Prediction from H&E Images](https://doi.org/10.1145/3770855.3819011)
+
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#pathology)
+
+<a id="shape"></a>
+
+## 形状建模、图谱与数字孪生 · 1 篇
+
+Shape Modeling, Atlases & Digital Twins
+
+- [The Decision Twin: Metaverse Patient Digital Twins as Executable Clinical Reality](https://doi.org/10.1145/3770855.3818659)
+
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#shape)
+
+<a id="ehr"></a>
+
+## 电子病历、临床预测与决策支持 · 14 篇
+
+EHR, Clinical Prediction & Decision Support
+
+- [AlzheimerODE: A Knowledge-Guided Generative Model for Alzheimer's Disease Progression](https://doi.org/10.1145/3770855.3818833)
+- [An Adaptive Tabular-guided Layerwise Alignment and Synthesis Network for Multimodal Neuroimaging and Clinical Phenotype Fusion](https://doi.org/10.1145/3770855.3818859)
+- [Can-SAVE: Deploying Low-Cost and Population-Scale Cancer Screening via Survival Analysis Variables and EHR](https://doi.org/10.1145/3770854.3783930)
+- [ClinicalAgents: Multi-Agent Orchestration for Clinical Decision Making with Dual-Memory](https://doi.org/10.1145/3770855.3818931)
+- [ClinicalBench: Can LLMs Beat Traditional ML Models in Clinical Prediction?](https://doi.org/10.1145/3770855.3818831)
+- [EHRBench: An Automated and Reliable EHR-based Benchmark for Clinical Decision Making with LLMs](https://doi.org/10.1145/3770855.3817571)
+- [Generative AI in Healthcare: Temporal Data Analysis and Sequential Decision-Making](https://doi.org/10.1145/3770855.3816465)
+- [HDMoE: A Hierarchical Decoupling-Fusion Mixture-of-Experts Framework for Multimodal Cancer Survival Prediction](https://doi.org/10.1145/3770855.3818968)
+- [medDreamer: Model-Based Reinforcement Learning with Latent Imagination on Complex EHRs for Clinical Decision Support](https://doi.org/10.1145/3770854.3780292)
+- [MedTVL: Harnessing Vision and Language for Medical Time Series Classification](https://doi.org/10.1145/3770855.3818883)
+- [SafeImpute: Reliable Clinical Data Imputation via Conformal Selection](https://doi.org/10.1145/3770855.3817967)
+- [TIDAL: A Temporal Causal Diffusion Framework for Visualizing Knee Osteoarthritis Treatment Outcomes](https://doi.org/10.1145/3770855.3819025)
+- [Trajectory-Aware Clinical Risk Prediction via Severity-Grounded Knowledge Graphs and Retrieval-Augmented Generation](https://doi.org/10.1145/3770855.3818040)
+- [U-EHR: A Self-Evolving EHR Agent with Step-Level Credit Assignment and UCB-Guided Memory Retrieval](https://doi.org/10.1145/3770855.3819038)
+
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#ehr)
 
 <a id="mental"></a>
 
-## Mental Health & Psychiatry｜心理健康与精神疾病
+## 心理健康与精神疾病 · 5 篇
+
+Mental Health & Psychiatry
 
 - [LingxiDiagBench: A Multi-Agent Framework for Benchmarking LLMs in Chinese Psychiatric Consultation and Diagnosis](https://doi.org/10.1145/3770855.3817539)
 - [Machine Learning for Depression Screening and Intervention: an Original Circadian Rhythm Score-based Methodology](https://doi.org/10.1145/3770855.3818913)
@@ -34,11 +129,37 @@
 - [OPBench: A Graph Benchmark to Combat the Opioid Crisis](https://doi.org/10.1145/3770855.3817541)
 - [SynSym: A Synthetic Data Generation Framework for Psychiatric Symptom Identification](https://doi.org/10.1145/3770854.3785698)
 
-[↑ 回到目录](#目录)
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#mental)
+
+<a id="publichealth"></a>
+
+## 公共卫生与流行病学 · 5 篇
+
+Public Health & Epidemiology
+
+- [An Infectious Disease Spread Simulation Based on Large Language Model Decision Making](https://doi.org/10.1145/3770855.3818983)
+- [Benchmarking Counterfactual Prediction in Epidemic Time Series with Time-Varying Interventions](https://doi.org/10.1145/3770855.3817522)
+- [Beyond Time Series: Spatial Reasoning for Epidemic Forecasting via Multimodal Learning](https://doi.org/10.1145/3770855.3819015)
+- [Pre-training Epidemic Time Series Forecasters with Compartmental Prototypes](https://doi.org/10.1145/3770855.3818928)
+- [SL-BiLEM: Structured Learnable Behavior-in-the-Loop Epidemic Modeling for Forecasting and Policy Evaluation](https://doi.org/10.1145/3770855.3818079)
+
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#publichealth)
+
+<a id="hci"></a>
+
+## 以人为中心的健康与交互设计 · 1 篇
+
+Human-Centered Health & Interaction Design
+
+- [HazardFlow: Enhancing Health Status Representations via Score-based Energy Modeling](https://doi.org/10.1145/3770855.3817616)
+
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#hci)
 
 <a id="neuro"></a>
 
-## Brain Decoding, BCI & Neural Signals｜脑解码、脑机接口与神经信号
+## 脑解码、脑机接口与神经信号 · 8 篇
+
+Brain Decoding, BCI & Neural Signals
 
 - [A Sliced-Wasserstein Framework on Correlation Manifolds for EEG Decoding](https://doi.org/10.1145/3770855.3818864)
 - [Beyond Accuracy: Counterfactual Auditing of fMRI Representations](https://doi.org/10.1145/3770855.3819051)
@@ -49,11 +170,13 @@
 - [Neuro-SPO: Physically-Grounded and Affect-Aligned EEG-to-Keyword Decoding](https://doi.org/10.1145/3770855.3818192)
 - [Towards Robust EEG Decoding Based on Riemannian Self-Attention](https://doi.org/10.1145/3770855.3818867)
 
-[↑ 回到目录](#目录)
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#neuro)
 
 <a id="signal"></a>
 
-## Physiological Signals & Wearable Health｜生理信号与可穿戴健康
+## 生理信号与可穿戴健康 · 8 篇
+
+Physiological Signals & Wearable Health
 
 - [AnyPPG: An ECG-Guided PPG Foundation Model Trained on Over 100,000 Hours of Recordings for Holistic Health Profiling](https://doi.org/10.1145/3770855.3818911)
 - [Bridging ECG and PPG: Latent-Space Prediction for Robust Physiological Analysis](https://doi.org/10.1145/3770855.3819000)
@@ -64,58 +187,13 @@
 - [REM-Flow: Robust and Extensible Multi-Center Sleep Staging via Generative Knowledge Replay](https://doi.org/10.1145/3770855.3817622)
 - [StageGuard: Physiologically Constrained Sleep Staging](https://doi.org/10.1145/3770855.3818916)
 
-[↑ 回到目录](#目录)
-
-<a id="pathology"></a>
-
-## Computational Pathology｜计算病理
-
-- [AI for Precision Medicine: Histopathology-centered Computational Analysis of Spatial Omics: Integration, Mapping, and Foundation Models](https://doi.org/10.1145/3770855.3816454)
-- [BethAgent: A Contract-Governed Multi-Agent Framework for Verified Cytology Super-Resolution with Safe Rollback](https://doi.org/10.1145/3770855.3817878)
-- [Mixture-of-Residuals Meets LLM-Semantic Gene Conditioning: Interpretable Spatial Transcriptomic Prediction from H&E Images](https://doi.org/10.1145/3770855.3819011)
-
-[↑ 回到目录](#目录)
-
-<a id="publichealth"></a>
-
-## Public Health & Epidemiology｜公共卫生与流行病学
-
-- [An Infectious Disease Spread Simulation Based on Large Language Model Decision Making](https://doi.org/10.1145/3770855.3818983)
-- [Benchmarking Counterfactual Prediction in Epidemic Time Series with Time-Varying Interventions](https://doi.org/10.1145/3770855.3817522)
-- [Beyond Time Series: Spatial Reasoning for Epidemic Forecasting via Multimodal Learning](https://doi.org/10.1145/3770855.3819015)
-- [Pre-training Epidemic Time Series Forecasters with Compartmental Prototypes](https://doi.org/10.1145/3770855.3818928)
-- [SL-BiLEM: Structured Learnable Behavior-in-the-Loop Epidemic Modeling for Forecasting and Policy Evaluation](https://doi.org/10.1145/3770855.3818079)
-
-[↑ 回到目录](#目录)
-
-<a id="drug"></a>
-
-## Drug Discovery, Therapeutics & Treatment Planning｜药物发现、治疗与治疗规划
-
-- [AbFlow: End-to-end Paratope-Centric Antibody Design by Interaction Enhanced Flow Matching](https://doi.org/10.1145/3770854.3780296)
-- [Awaken the Giant: Activating LLMs via Deep Model Guidance for Boundary-aware Medication Recommendation](https://doi.org/10.1145/3770854.3780297)
-- [CellAwareGNN: Single-Cell Enhanced Knowledge Graph Foundation Model for Drug Indication Prediction](https://doi.org/10.1145/3770855.3819012)
-- [CMF-ELN: A Cross-Modal-Fused End-to-end Learning Network for Cold-Start Drug-Drug Interaction Prediction](https://doi.org/10.1145/3770855.3817946)
-- [DDIAgents: Mechanism-Conditioned Context Flow for Drug-Drug Interaction Prediction](https://doi.org/10.1145/3770855.3818959)
-- [DiffPro: Decoupled Generative Prior with Diffusion Models for Efficient Few-Shot Drug Synergy Prediction](https://doi.org/10.1145/3770855.3818930)
-- [Expanding Knowledge Boundaries via LLM-Grounded Alignment for Drug Combination Recommendation](https://doi.org/10.1145/3770855.3818967)
-- [Explainable AI for Cancer Drug Response Prediction: Beyond Univariate Feature Attributions](https://doi.org/10.1145/3770855.3819010)
-- [FedMed: Federated Learning-Based Personalized and Safe Medication Recommendation](https://doi.org/10.1145/3770855.3818934)
-- [FuseDiff: Symmetry-Preserving Joint Diffusion for Dual-Target Structure-Based Drug Design](https://doi.org/10.1145/3770855.3819050)
-- [MuSeL: A Multi-Scale Adaptive Graph Representation Learning Framework for Microbe-Drug Association Prediction](https://doi.org/10.1145/3770855.3817913)
-- [M²DDI: A Unified Framework for Dynamic Multimodal Fusion in Drug-Drug Interaction Prediction](https://doi.org/10.1145/3770855.3818861)
-- [OOD-GraphLLM: Graph Large Language Model for Out-of-Distribution Generalized Drug Synergy Prediction](https://doi.org/10.1145/3770855.3818871)
-- [RaceMED: A Race-Aware Approach to Accurate and Fair Medication Recommendation](https://doi.org/10.1145/3770855.3818065)
-- [RxGuard: Knowledge-Guided Safety Guardrails for Medication Recommendation](https://doi.org/10.1145/3770855.3818849)
-- [SAASBench: A Synthetic Antibody–antigen Specificity Benchmark](https://doi.org/10.1145/3770855.3817459)
-- [SCALE: Sharpness-Aware Correction for Addressing Long-Tail Effects in Combinatorial Medication Recommendation](https://doi.org/10.1145/3770855.3818852)
-- [Trustworthy Protein-Ligand Binding Affinity Prediction via Reliability-Aware Multi-Engine Fusion](https://doi.org/10.1145/3770855.3818966)
-
-[↑ 回到目录](#目录)
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#signal)
 
 <a id="omics"></a>
 
-## Genomics, Omics & Cell Biology｜基因组、组学与细胞生物学
+## 基因组、组学与细胞生物学 · 27 篇
+
+Genomics, Omics & Cell Biology
 
 - [ATLAS: Population-Level Disease Locus Discovery via Differential Attention in Genomic Language Models](https://doi.org/10.1145/3770855.3819004)
 - [Biological Reasoning-Informed Regression for Interpretable Regulatory DNA Activity Prediction](https://doi.org/10.1145/3770855.3818836)
@@ -145,103 +223,52 @@
 - [Towards Universal Spatial Transcriptomics Super-Resolution: A Generalist Physically Consistent Flow Matching Framework](https://doi.org/10.1145/3770855.3818973)
 - [ViroBench: Benchmarking Nucleotide Foundation Models on Viral Genomics Tasks](https://doi.org/10.1145/3770855.3819057)
 
-[↑ 回到目录](#目录)
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#omics)
 
-<a id="ehr"></a>
+<a id="drug"></a>
 
-## EHR, Clinical Prediction & Decision Support｜电子病历、临床预测与决策支持
+## 药物发现、治疗与治疗规划 · 18 篇
 
-- [AlzheimerODE: A Knowledge-Guided Generative Model for Alzheimer's Disease Progression](https://doi.org/10.1145/3770855.3818833)
-- [An Adaptive Tabular-guided Layerwise Alignment and Synthesis Network for Multimodal Neuroimaging and Clinical Phenotype Fusion](https://doi.org/10.1145/3770855.3818859)
-- [Can-SAVE: Deploying Low-Cost and Population-Scale Cancer Screening via Survival Analysis Variables and EHR](https://doi.org/10.1145/3770854.3783930)
-- [ClinicalAgents: Multi-Agent Orchestration for Clinical Decision Making with Dual-Memory](https://doi.org/10.1145/3770855.3818931)
-- [ClinicalBench: Can LLMs Beat Traditional ML Models in Clinical Prediction?](https://doi.org/10.1145/3770855.3818831)
-- [EHRBench: An Automated and Reliable EHR-based Benchmark for Clinical Decision Making with LLMs](https://doi.org/10.1145/3770855.3817571)
-- [Generative AI in Healthcare: Temporal Data Analysis and Sequential Decision-Making](https://doi.org/10.1145/3770855.3816465)
-- [HDMoE: A Hierarchical Decoupling-Fusion Mixture-of-Experts Framework for Multimodal Cancer Survival Prediction](https://doi.org/10.1145/3770855.3818968)
-- [medDreamer: Model-Based Reinforcement Learning with Latent Imagination on Complex EHRs for Clinical Decision Support](https://doi.org/10.1145/3770854.3780292)
-- [MedTVL: Harnessing Vision and Language for Medical Time Series Classification](https://doi.org/10.1145/3770855.3818883)
-- [SafeImpute: Reliable Clinical Data Imputation via Conformal Selection](https://doi.org/10.1145/3770855.3817967)
-- [TIDAL: A Temporal Causal Diffusion Framework for Visualizing Knee Osteoarthritis Treatment Outcomes](https://doi.org/10.1145/3770855.3819025)
-- [Trajectory-Aware Clinical Risk Prediction via Severity-Grounded Knowledge Graphs and Retrieval-Augmented Generation](https://doi.org/10.1145/3770855.3818040)
-- [U-EHR: A Self-Evolving EHR Agent with Step-Level Credit Assignment and UCB-Guided Memory Retrieval](https://doi.org/10.1145/3770855.3819038)
+Drug Discovery, Therapeutics & Treatment Planning
 
-[↑ 回到目录](#目录)
+- [AbFlow: End-to-end Paratope-Centric Antibody Design by Interaction Enhanced Flow Matching](https://doi.org/10.1145/3770854.3780296)
+- [Awaken the Giant: Activating LLMs via Deep Model Guidance for Boundary-aware Medication Recommendation](https://doi.org/10.1145/3770854.3780297)
+- [CellAwareGNN: Single-Cell Enhanced Knowledge Graph Foundation Model for Drug Indication Prediction](https://doi.org/10.1145/3770855.3819012)
+- [CMF-ELN: A Cross-Modal-Fused End-to-end Learning Network for Cold-Start Drug-Drug Interaction Prediction](https://doi.org/10.1145/3770855.3817946)
+- [DDIAgents: Mechanism-Conditioned Context Flow for Drug-Drug Interaction Prediction](https://doi.org/10.1145/3770855.3818959)
+- [DiffPro: Decoupled Generative Prior with Diffusion Models for Efficient Few-Shot Drug Synergy Prediction](https://doi.org/10.1145/3770855.3818930)
+- [Expanding Knowledge Boundaries via LLM-Grounded Alignment for Drug Combination Recommendation](https://doi.org/10.1145/3770855.3818967)
+- [Explainable AI for Cancer Drug Response Prediction: Beyond Univariate Feature Attributions](https://doi.org/10.1145/3770855.3819010)
+- [FedMed: Federated Learning-Based Personalized and Safe Medication Recommendation](https://doi.org/10.1145/3770855.3818934)
+- [FuseDiff: Symmetry-Preserving Joint Diffusion for Dual-Target Structure-Based Drug Design](https://doi.org/10.1145/3770855.3819050)
+- [MuSeL: A Multi-Scale Adaptive Graph Representation Learning Framework for Microbe-Drug Association Prediction](https://doi.org/10.1145/3770855.3817913)
+- [M²DDI: A Unified Framework for Dynamic Multimodal Fusion in Drug-Drug Interaction Prediction](https://doi.org/10.1145/3770855.3818861)
+- [OOD-GraphLLM: Graph Large Language Model for Out-of-Distribution Generalized Drug Synergy Prediction](https://doi.org/10.1145/3770855.3818871)
+- [RaceMED: A Race-Aware Approach to Accurate and Fair Medication Recommendation](https://doi.org/10.1145/3770855.3818065)
+- [RxGuard: Knowledge-Guided Safety Guardrails for Medication Recommendation](https://doi.org/10.1145/3770855.3818849)
+- [SAASBench: A Synthetic Antibody–antigen Specificity Benchmark](https://doi.org/10.1145/3770855.3817459)
+- [SCALE: Sharpness-Aware Correction for Addressing Long-Tail Effects in Combinatorial Medication Recommendation](https://doi.org/10.1145/3770855.3818852)
+- [Trustworthy Protein-Ligand Binding Affinity Prediction via Reliability-Aware Multi-Engine Fusion](https://doi.org/10.1145/3770855.3818966)
 
-<a id="vlm"></a>
-
-## Medical Vision-Language & Multimodal LLMs｜医学视觉-语言与多模态大模型
-
-- [Epistemic-Aware Vision-Language Foundation Model for Fetal Ultrasound Interpretation](https://doi.org/10.1145/3770855.3818860)
-- [MedJudge: Medical Multimodal Reward Modeling](https://doi.org/10.1145/3770855.3819019)
-- [Multimodal LLM with Hierarchical Mixture-of-Experts for VQA on 3D Brain MRI](https://doi.org/10.1145/3770855.3818865)
-- [Salient-Q: A Saliency-Guided Vision-Language Framework for Medical Image De-Identification](https://doi.org/10.1145/3770855.3819037)
-- [Why Only 3D for 3D? 2D-Guided Supervision for 3D Medical Vision-Language Models](https://doi.org/10.1145/3770855.3818970)
-
-[↑ 回到目录](#目录)
-
-<a id="llm"></a>
-
-## Medical LLMs, Agents & Reasoning｜医学大语言模型、智能体与推理
-
-- [Closing Reasoning Gaps in Clinical Agents with Differential Reasoning Learning](https://doi.org/10.1145/3770855.3818958)
-- [Completing Multimodal Biomedical Knowledge Graphs with Schema-Aware Modality Imputation and Alignment](https://doi.org/10.1145/3770855.3818829)
-- [Condition-Gated Reasoning for Context-Dependent Biomedical Question Answering](https://doi.org/10.1145/3770855.3818963)
-- [LiveMedBench: A Contamination-Limited Medical Benchmark for LLMs with Automated Rubric Evaluation](https://doi.org/10.1145/3770855.3817579)
-- [MammoExpert: Benchmarking Chain-of-Thought Reasoning in Mammography Diagnosis](https://doi.org/10.1145/3770855.3818933)
-- [MAPPE: Rethinking and Improving Fairness in LLMs for Medicine via Minimax Preference-based Prompt Evolution](https://doi.org/10.1145/3770855.3818853)
-- [Medusa: Cross-Modal Transferable Adversarial Attacks on Multimodal Medical Retrieval-Augmented Generation](https://doi.org/10.1145/3770854.3780277)
-- [MLB: A Scenario-Driven Benchmark for Evaluating Large Language Models in Clinical Applications](https://doi.org/10.1145/3770855.3817448)
-
-[↑ 回到目录](#目录)
-
-<a id="nlp"></a>
-
-## Clinical & Biomedical NLP｜临床与生物医学自然语言处理
-
-- [DCHA-UNGD: A Dataset and Benchmarks for Directed Climate--Health Attribution in UN General Debate Speeches, 1989--2024](https://doi.org/10.1145/3770855.3817597)
-- [RELIANCE: Curating and Evaluating Reproductive Health Information on Social Media](https://doi.org/10.1145/3770855.3817447)
-
-[↑ 回到目录](#目录)
-
-<a id="foundation"></a>
-
-## Foundation Models & Multimodal Representation Learning｜基础模型与多模态表征学习
-
-- [Advancing Multimodal Fusion on Heterogeneous Medical Data with Hybrid Geometry Attention](https://doi.org/10.1145/3770855.3817885)
-- [Learning Emergent Modular Representations in Multi-modality Medical Vision Foundation Models](https://doi.org/10.1145/3770855.3817805)
-
-[↑ 回到目录](#目录)
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#drug)
 
 <a id="trust"></a>
 
-## Trustworthy & Robust AI: Fairness, Privacy, Generalization & Explainability｜可信与鲁棒AI：公平、隐私、泛化与可解释
+## 可信与鲁棒AI：公平、隐私、泛化与可解释 · 2 篇
+
+Trustworthy & Robust AI: Fairness, Privacy, Generalization & Explainability
 
 - [A Practical Upper Bound on Selection Bias Effects in Medical Prediction Models](https://doi.org/10.1145/3770855.3818112)
 - [Effective and Robust Multimodal Medical Image Analysis](https://doi.org/10.1145/3770854.3780331)
 
-[↑ 回到目录](#目录)
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#trust)
 
 <a id="dataset"></a>
 
-## Datasets & Benchmarks｜数据集与基准
+## 数据集与基准 · 1 篇
+
+Datasets & Benchmarks
 
 - [FUSEP: A Multi-Center Benchmark for Diverse Tasks in Fetal Ultrasound Screening Early Pregnancy](https://doi.org/10.1145/3770855.3817453)
 
-[↑ 回到目录](#目录)
-
-<a id="shape"></a>
-
-## Shape Modeling, Atlases & Digital Twins｜形状建模、图谱与数字孪生
-
-- [The Decision Twin: Metaverse Patient Digital Twins as Executable Clinical Reality](https://doi.org/10.1145/3770855.3818659)
-
-[↑ 回到目录](#目录)
-
-<a id="hci"></a>
-
-## Human-Centered Health & Interaction Design｜以人为中心的健康与交互设计
-
-- [HazardFlow: Enhancing Health Status Representations via Score-based Energy Modeling](https://doi.org/10.1145/3770855.3817616)
-
-[↑ 回到目录](#目录)
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#dataset)

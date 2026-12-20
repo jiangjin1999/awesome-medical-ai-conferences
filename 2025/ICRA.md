@@ -1,36 +1,102 @@
-# ICRA 2025 · 医学 AI 论文
+[首页](../README.md) / [2025](README.md) / ICRA　·　[ICRA 2026](../2026/ICRA.md)　·　[跨会议查找](../TOPICS.md)
 
-> **IEEE International Conference on Robotics and Automation** · 级别 B · 相关 Track：Medical Robots and Systems; Surgical Robotics  
-> 收录 **79** 篇 · 范围：IEEE proceedings · 来源：[Crossref metadata (DOI links)](https://api.crossref.org/)
+# ICRA 2025
 
-[← 2025 年目录](README.md) · [← 首页](../README.md)
+IEEE International Conference on Robotics and Automation
+
+**79 篇** · 12 个主题 · [Crossref metadata (DOI links)](https://api.crossref.org/) · [投稿方向](../docs/DEADLINES.md#icra)
+
+> IEEE proceedings
 
 ## 目录
 
-- [Mental Health & Psychiatry｜心理健康与精神疾病](#mental) (1)
-- [Surgery, Endoscopy & Interventional Robotics｜手术、内镜与介入机器人](#surgery) (42)
-- [Rehabilitation, Prosthetics & Assistive Technology｜康复、假肢与辅助技术](#rehab) (23)
-- [Brain Decoding, BCI & Neural Signals｜脑解码、脑机接口与神经信号](#neuro) (2)
-- [Physiological Signals & Wearable Health｜生理信号与可穿戴健康](#signal) (3)
-- [Genomics, Omics & Cell Biology｜基因组、组学与细胞生物学](#omics) (1)
-- [Segmentation｜分割](#segmentation) (1)
-- [Registration｜配准](#registration) (1)
-- [Trustworthy & Robust AI: Fairness, Privacy, Generalization & Explainability｜可信与鲁棒AI：公平、隐私、泛化与可解释](#trust) (1)
-- [Shape Modeling, Atlases & Digital Twins｜形状建模、图谱与数字孪生](#shape) (1)
-- [Diagnosis, Detection & Classification｜诊断、检测与分类](#diagnosis) (2)
-- [Others｜其他](#other) (1)
+| 方向 | 主题与篇数 |
+| :--- | :--- |
+| 影像与诊断 | [分割 1](#segmentation) · [诊断与检测 2](#diagnosis) · [配准 1](#registration) · [形状建模与数字孪生 1](#shape) |
+| 临床与健康 | [心理健康 1](#mental) |
+| 信号与机器人 | [脑机接口与神经信号 2](#neuro) · [生理信号与可穿戴设备 3](#signal) · [手术与介入机器人 42](#surgery) · [康复与辅助技术 23](#rehab) |
+| 生物医学 | [组学与细胞生物学 1](#omics) |
+| 通用方法 | [可信与鲁棒 AI 1](#trust) · [其他 1](#other) |
+
+<a id="segmentation"></a>
+
+## 分割 · 1 篇
+
+Segmentation
+
+- [CTS: A Consistency-Based Medical Image Segmentation Model](https://doi.org/10.1109/icra55743.2025.11128236)
+
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#segmentation)
+
+<a id="diagnosis"></a>
+
+## 诊断、检测与分类 · 2 篇
+
+Diagnosis, Detection & Classification
+
+- [Force Myography Based Torque Estimation in Human Knee and Ankle Joints](https://doi.org/10.1109/icra55743.2025.11128774)
+- [Improving Probe Localization for Freehand 3D Ultrasound Using Lightweight Cameras](https://doi.org/10.1109/icra55743.2025.11128230)
+
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#diagnosis)
+
+<a id="registration"></a>
+
+## 配准 · 1 篇
+
+Registration
+
+- [Robust and Accurate Multi-View 2D/3D Image Registration with Differentiable X-Ray Rendering and Dual Cross-View Constraints](https://doi.org/10.1109/icra55743.2025.11128375)
+
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#registration)
+
+<a id="shape"></a>
+
+## 形状建模、图谱与数字孪生 · 1 篇
+
+Shape Modeling, Atlases & Digital Twins
+
+- [Ultrasound-Guided Robotic Blood Drawing and In Vivo Studies on Submillimetre Vessels of Rats](https://doi.org/10.1109/icra55743.2025.11128596)
+
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#shape)
 
 <a id="mental"></a>
 
-## Mental Health & Psychiatry｜心理健康与精神疾病
+## 心理健康与精神疾病 · 1 篇
+
+Mental Health & Psychiatry
 
 - [A Reinforcement Learning-Based Social Robot for Personalized Learning in Children with Autism](https://doi.org/10.1109/icra55743.2025.11127369)
 
-[↑ 回到目录](#目录)
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#mental)
+
+<a id="neuro"></a>
+
+## 脑解码、脑机接口与神经信号 · 2 篇
+
+Brain Decoding, BCI & Neural Signals
+
+- [An EEG Conformer Model for Error Feedback During Human-Robot Interaction](https://doi.org/10.1109/icra55743.2025.11127307)
+- [Plug-and-Play Multi-Domain Fusion Adaptation for Cross-Subject EEG-Based Motor Imagery Classification](https://doi.org/10.1109/icra55743.2025.11128281)
+
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#neuro)
+
+<a id="signal"></a>
+
+## 生理信号与可穿戴健康 · 3 篇
+
+Physiological Signals & Wearable Health
+
+- [AeroSafe: Mobile Indoor Air Purification Using Aerosol Residence Time Analysis and Robotic Cough Emulator Testbed](https://doi.org/10.1109/icra55743.2025.11128600)
+- [Anti-Sensing: Defense Against Unauthorized Radar-Based Human Vital Sign Sensing with Physically Realizable Wearable Oscillators](https://doi.org/10.1109/icra55743.2025.11127941)
+- [Using Physiological Measures, Gaze, and Facial Expressions to Model Human Trust in a Robot Partner](https://doi.org/10.1109/icra55743.2025.11127472)
+
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#signal)
 
 <a id="surgery"></a>
 
-## Surgery, Endoscopy & Interventional Robotics｜手术、内镜与介入机器人
+## 手术、内镜与介入机器人 · 42 篇
+
+Surgery, Endoscopy & Interventional Robotics
 
 - [A System for Endoscopic Submucosal Dissection Featuring Concentric Push-Pull Manipulators](https://doi.org/10.1109/icra55743.2025.11127293)
 - [Advancing Dense Endoscopic Reconstruction with Gaussian Splatting-Driven Surface Normal-Aware Tracking and Mapping](https://doi.org/10.1109/icra55743.2025.11128637)
@@ -75,11 +141,13 @@
 - [Tracking Everything in Robotic-Assisted Surgery](https://doi.org/10.1109/icra55743.2025.11128141)
 - [Weakly-Supervised Learning via Multi-Lateral Decoder Branching for Tool Segmentation in Robot-Assisted Cardiovascular Catheterization](https://doi.org/10.1109/icra55743.2025.11128773)
 
-[↑ 回到目录](#目录)
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#surgery)
 
 <a id="rehab"></a>
 
-## Rehabilitation, Prosthetics & Assistive Technology｜康复、假肢与辅助技术
+## 康复、假肢与辅助技术 · 23 篇
+
+Rehabilitation, Prosthetics & Assistive Technology
 
 - [A Human-in-the-Loop Simulation Framework for Evaluating Control Strategies in Gait Assistive Robots](https://doi.org/10.1109/icra55743.2025.11127863)
 - [Accurately Modeling the Output Torque and Stiffness of Ankle-Foot Orthoses with a Compliant Linkage Model](https://doi.org/10.1109/icra55743.2025.11128177)
@@ -105,80 +173,34 @@
 - [Unlocking Potential: Gaze-Based Interfaces in Assistive Robotics for Users with Severe Speech and Motor Impairment](https://doi.org/10.1109/icra55743.2025.11128213)
 - [Vision-Based Fuzzy Control System with Intention Detection for Smart Walkers: Enhancing Usability for Stroke Survivors with Unilateral Upper Limb Impairments](https://doi.org/10.1109/icra55743.2025.11127891)
 
-[↑ 回到目录](#目录)
-
-<a id="neuro"></a>
-
-## Brain Decoding, BCI & Neural Signals｜脑解码、脑机接口与神经信号
-
-- [An EEG Conformer Model for Error Feedback During Human-Robot Interaction](https://doi.org/10.1109/icra55743.2025.11127307)
-- [Plug-and-Play Multi-Domain Fusion Adaptation for Cross-Subject EEG-Based Motor Imagery Classification](https://doi.org/10.1109/icra55743.2025.11128281)
-
-[↑ 回到目录](#目录)
-
-<a id="signal"></a>
-
-## Physiological Signals & Wearable Health｜生理信号与可穿戴健康
-
-- [AeroSafe: Mobile Indoor Air Purification Using Aerosol Residence Time Analysis and Robotic Cough Emulator Testbed](https://doi.org/10.1109/icra55743.2025.11128600)
-- [Anti-Sensing: Defense Against Unauthorized Radar-Based Human Vital Sign Sensing with Physically Realizable Wearable Oscillators](https://doi.org/10.1109/icra55743.2025.11127941)
-- [Using Physiological Measures, Gaze, and Facial Expressions to Model Human Trust in a Robot Partner](https://doi.org/10.1109/icra55743.2025.11127472)
-
-[↑ 回到目录](#目录)
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#rehab)
 
 <a id="omics"></a>
 
-## Genomics, Omics & Cell Biology｜基因组、组学与细胞生物学
+## 基因组、组学与细胞生物学 · 1 篇
+
+Genomics, Omics & Cell Biology
 
 - [Automated Video Object Detection of Motile Cells Under Microscopy](https://doi.org/10.1109/icra55743.2025.11128014)
 
-[↑ 回到目录](#目录)
-
-<a id="segmentation"></a>
-
-## Segmentation｜分割
-
-- [CTS: A Consistency-Based Medical Image Segmentation Model](https://doi.org/10.1109/icra55743.2025.11128236)
-
-[↑ 回到目录](#目录)
-
-<a id="registration"></a>
-
-## Registration｜配准
-
-- [Robust and Accurate Multi-View 2D/3D Image Registration with Differentiable X-Ray Rendering and Dual Cross-View Constraints](https://doi.org/10.1109/icra55743.2025.11128375)
-
-[↑ 回到目录](#目录)
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#omics)
 
 <a id="trust"></a>
 
-## Trustworthy & Robust AI: Fairness, Privacy, Generalization & Explainability｜可信与鲁棒AI：公平、隐私、泛化与可解释
+## 可信与鲁棒AI：公平、隐私、泛化与可解释 · 1 篇
+
+Trustworthy & Robust AI: Fairness, Privacy, Generalization & Explainability
 
 - [Bat-VUFN: Bat-Inspired Visual-and-Ultrasound Fusion Network for Robust Perception in Adverse Conditions](https://doi.org/10.1109/icra55743.2025.11128308)
 
-[↑ 回到目录](#目录)
-
-<a id="shape"></a>
-
-## Shape Modeling, Atlases & Digital Twins｜形状建模、图谱与数字孪生
-
-- [Ultrasound-Guided Robotic Blood Drawing and In Vivo Studies on Submillimetre Vessels of Rats](https://doi.org/10.1109/icra55743.2025.11128596)
-
-[↑ 回到目录](#目录)
-
-<a id="diagnosis"></a>
-
-## Diagnosis, Detection & Classification｜诊断、检测与分类
-
-- [Force Myography Based Torque Estimation in Human Knee and Ankle Joints](https://doi.org/10.1109/icra55743.2025.11128774)
-- [Improving Probe Localization for Freehand 3D Ultrasound Using Lightweight Cameras](https://doi.org/10.1109/icra55743.2025.11128230)
-
-[↑ 回到目录](#目录)
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#trust)
 
 <a id="other"></a>
 
-## Others｜其他
+## 其他 · 1 篇
+
+Others
 
 - [Introducing Collaborative Robots as a First Step Towards Autonomous Reprocessing of Medical Equipment](https://doi.org/10.1109/icra55743.2025.11127893)
 
-[↑ 回到目录](#目录)
+[↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#other)
