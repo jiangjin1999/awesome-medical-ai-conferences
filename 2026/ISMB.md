@@ -10,18 +10,22 @@ Intelligent Systems for Molecular Biology (proceedings in *Bioinformatics*)
 
 ## 目录
 
-| 方向 | 主题与篇数 |
-| :--- | :--- |
-| 语言与基础模型 | [医学大模型与智能体 2](#llm) · [临床与生物医学 NLP 1](#nlp) |
-| 影像与诊断 | [诊断与检测 2](#diagnosis) |
-| 生物医学 | [组学与细胞生物学 28](#omics) · [药物发现与治疗 4](#drug) |
-| 通用方法 | [可信与鲁棒 AI 1](#trust) |
+| 方向 | 分类 | 篇数 |
+| :--- | :--- | ---: |
+| 语言与基础模型 | [医学大模型与智能体](#llm) | 2 |
+|  | [临床与生物医学 NLP](#nlp) | 1 |
+| 影像与诊断 | [诊断与检测](#diagnosis) | 2 |
+| 生物医学 | [组学与细胞生物学](#omics) | 28 |
+|  | [药物发现与治疗](#drug) | 4 |
+| 通用方法 | [可信与鲁棒 AI](#trust) | 1 |
 
 <a id="llm"></a>
 
 ## 医学大语言模型、智能体与推理 · 2 篇
 
 Medical LLMs, Agents & Reasoning
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=ISMB&topic=llm)
 
 - [AutoPCR: automated phenotype concept recognition by prompting](https://doi.org/10.1093/bioinformatics/btag304)
 - [KLaR: fusing knowledge graphs and language models for biomedical target discovery](https://doi.org/10.1093/bioinformatics/btag320)
@@ -34,6 +38,8 @@ Medical LLMs, Agents & Reasoning
 
 Clinical & Biomedical NLP
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=ISMB&topic=nlp)
+
 - [eGoT: enhanced graph-of-thoughts for multi-hop knowledge retrieval and hypothesis generation in biomedicine](https://doi.org/10.1093/bioinformatics/btag216)
 
 [↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#nlp)
@@ -43,6 +49,8 @@ Clinical & Biomedical NLP
 ## 诊断、检测与分类 · 2 篇
 
 Diagnosis, Detection & Classification
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=ISMB&topic=diagnosis)
 
 - [Inferring and evaluating network medicine-based disease modules with nextflow](https://doi.org/10.1093/bioinformatics/btag223)
 - [MOCDT: multi-cancer detection and tissue-of-origin classification via cfDNA multi-modal integration](https://doi.org/10.1093/bioinformatics/btag274)
@@ -54,6 +62,8 @@ Diagnosis, Detection & Classification
 ## 基因组、组学与细胞生物学 · 28 篇
 
 Genomics, Omics & Cell Biology
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=ISMB&topic=omics)
 
 - [A dependency-aware deep generative model for inferring RNA velocity from spatial transcriptomics](https://doi.org/10.1093/bioinformatics/btag270)
 - [Advancing proteomic discovery through optimized multi-stage scoring and deep learning-enhanced open search](https://doi.org/10.1093/bioinformatics/btag224)
@@ -92,6 +102,8 @@ Genomics, Omics & Cell Biology
 
 Drug Discovery, Therapeutics & Treatment Planning
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=ISMB&topic=drug)
+
 - [A disentangled transformer-based transfer learning framework to predict patient drug response from tumor single-cell transcriptomics](https://doi.org/10.1093/bioinformatics/btag269)
 - [Bridging the phenotype-target gap for molecular generation via multi-objective reinforcement learning](https://doi.org/10.1093/bioinformatics/btag242)
 - [DiSPA: differential substructure-pathway attention for drug response prediction](https://doi.org/10.1093/bioinformatics/btag272)
@@ -104,6 +116,8 @@ Drug Discovery, Therapeutics & Treatment Planning
 ## 可信与鲁棒AI：公平、隐私、泛化与可解释 · 1 篇
 
 Trustworthy & Robust AI: Fairness, Privacy, Generalization & Explainability
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=ISMB&topic=trust)
 
 - [NoisyFlow: differentially private optimal transport using neural networks for secure biomedical data sharing across multiple institutions](https://doi.org/10.1093/bioinformatics/btag239)
 

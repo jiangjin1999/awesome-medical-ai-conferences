@@ -10,20 +10,32 @@ ACM CHI Conference on Human Factors in Computing Systems
 
 ## 目录
 
-| 方向 | 主题与篇数 |
-| :--- | :--- |
-| 语言与基础模型 | [医学大模型与智能体 15](#llm) · [临床与生物医学 NLP 5](#nlp) |
-| 影像与诊断 | [诊断与检测 13](#diagnosis) |
-| 临床与健康 | [电子病历与决策支持 11](#ehr) · [心理健康 54](#mental) · [公共卫生 2](#publichealth) · [健康交互设计 27](#hci) |
-| 信号与机器人 | [脑机接口与神经信号 2](#neuro) · [生理信号与可穿戴设备 12](#signal) · [手术与介入机器人 7](#surgery) · [康复与辅助技术 11](#rehab) |
-| 生物医学 | [组学与细胞生物学 1](#omics) · [药物发现与治疗 1](#drug) |
-| 通用方法 | [可信与鲁棒 AI 6](#trust) · [数据集与基准 4](#dataset) · [其他 1](#other) |
+| 方向 | 分类 | 篇数 |
+| :--- | :--- | ---: |
+| 语言与基础模型 | [医学大模型与智能体](#llm) | 15 |
+|  | [临床与生物医学 NLP](#nlp) | 5 |
+| 影像与诊断 | [诊断与检测](#diagnosis) | 13 |
+| 临床与健康 | [电子病历与决策支持](#ehr) | 11 |
+|  | [心理健康](#mental) | 54 |
+|  | [公共卫生](#publichealth) | 2 |
+|  | [健康交互设计](#hci) | 27 |
+| 信号与机器人 | [脑机接口与神经信号](#neuro) | 2 |
+|  | [生理信号与可穿戴设备](#signal) | 12 |
+|  | [手术与介入机器人](#surgery) | 7 |
+|  | [康复与辅助技术](#rehab) | 11 |
+| 生物医学 | [组学与细胞生物学](#omics) | 1 |
+|  | [药物发现与治疗](#drug) | 1 |
+| 通用方法 | [可信与鲁棒 AI](#trust) | 6 |
+|  | [数据集与基准](#dataset) | 4 |
+|  | [其他](#other) | 1 |
 
 <a id="llm"></a>
 
 ## 医学大语言模型、智能体与推理 · 15 篇
 
 Medical LLMs, Agents & Reasoning
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=CHI&topic=llm)
 
 - ["I Wouldn't Really Use It as a Practice Tool": Understanding Medical Students’ Perspectives and Needs on LLM-Enhanced Clinical Skills Training](https://doi.org/10.1145/3772318.3790322)
 - [AI as We Describe It: How Large Language Models and Their Applications in Health are Represented Across Channels of Public Discourse](https://doi.org/10.1145/3772318.3790316)
@@ -49,6 +61,8 @@ Medical LLMs, Agents & Reasoning
 
 Clinical & Biomedical NLP
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=CHI&topic=nlp)
+
 - [Challenges in Automatic Speech Recognition for Adults with Cognitive Impairment](https://doi.org/10.1145/3772318.3791581)
 - [Designing Beyond Language: Sociotechnical Barriers in AI Health Technologies for Limited English Proficiency](https://doi.org/10.1145/3772318.3791091)
 - [Evidotes: Integrating Scientific Evidence and Anecdotes to Support Uncertainties Triggered by Peer Health Posts](https://doi.org/10.1145/3772318.3791089)
@@ -62,6 +76,8 @@ Clinical & Biomedical NLP
 ## 诊断、检测与分类 · 13 篇
 
 Diagnosis, Detection & Classification
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=CHI&topic=diagnosis)
 
 - [Breaking it Down: Micro Goals in Physical Activity Tracking](https://doi.org/10.1145/3772318.3791066)
 - [Co-Designing Environment-Based Strategies with Neurodivergent Individuals for Sensory-Inclusive Dental Visit Experiences](https://doi.org/10.1145/3772318.3791830)
@@ -85,6 +101,8 @@ Diagnosis, Detection & Classification
 
 EHR, Clinical Prediction & Decision Support
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=CHI&topic=ehr)
+
 - [Augmenting Clinical Decision-Making with an Interactive and Interpretable AI Copilot: A Real-World User Study with Clinicians in Nephrology and Obstetrics](https://doi.org/10.1145/3772318.3791458)
 - [Balancing Efficiency and Empathy: Healthcare Providers' Perspectives on AI-Supported Workflows for Serious Illness Conversations in the Emergency Department](https://doi.org/10.1145/3772318.3791301)
 - [Beyond Clinical Risk: An Experimental Study of Cybersecurity Informed Consent and Patient Choice for Connected Medical Devices](https://doi.org/10.1145/3772318.3791788)
@@ -104,6 +122,8 @@ EHR, Clinical Prediction & Decision Support
 ## 心理健康与精神疾病 · 54 篇
 
 Mental Health & Psychiatry
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=CHI&topic=mental)
 
 - ["Are we writing an advice column for Spock here?" Understanding Stereotypes in AI Advice for Autistic Users](https://doi.org/10.1145/3772318.3791319)
 - ["Tech" a Deep Breath: Technology-guided Breathing Practise With or Without a Social Robot for Psychological and Emotional Well-Being](https://doi.org/10.1145/3772318.3790706)
@@ -168,6 +188,8 @@ Mental Health & Psychiatry
 
 Public Health & Epidemiology
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=CHI&topic=publichealth)
+
 - [Expert-led Debunking of Health Misinformation on TikTok](https://doi.org/10.1145/3772318.3790857)
 - [High Accuracy and Hidden Disparities: Investigating Foundation Model Performance in Clinical Cognitive Assessment](https://doi.org/10.1145/3772318.3791866)
 
@@ -178,6 +200,8 @@ Public Health & Epidemiology
 ## 以人为中心的健康与交互设计 · 27 篇
 
 Human-Centered Health & Interaction Design
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=CHI&topic=hci)
 
 - ["All I was told is that I'm not clean, I'm impure": Understanding Muslim Women's Experience of Menstrual Education](https://doi.org/10.1145/3772318.3791304)
 - [Balancing Goals, Health, and Cost: A Food Information System for Managing Complex Choices and Fostering Sustained Food Agency](https://doi.org/10.1145/3772318.3793193)
@@ -215,6 +239,8 @@ Human-Centered Health & Interaction Design
 
 Brain Decoding, BCI & Neural Signals
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=CHI&topic=neuro)
+
 - [A Personalized and Adaptable User Interface for a Speech and Cursor Brain-Computer Interface](https://doi.org/10.1145/3772318.3790750)
 - [Anticipation Before Action: EEG-Based Implicit Intent Detection for Adaptive Gaze Interaction in Mixed Reality](https://doi.org/10.1145/3772318.3790523)
 
@@ -225,6 +251,8 @@ Brain Decoding, BCI & Neural Signals
 ## 生理信号与可穿戴健康 · 12 篇
 
 Physiological Signals & Wearable Health
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=CHI&topic=signal)
 
 - [A Sound Understanding --- An In-Situ Deployment of an Accessible Audio-Media Player with People Living with Aphasia](https://doi.org/10.1145/3772318.3791419)
 - [BioHaptics: Emotion Modulation via Biosignal-Inspired Ultrasonic Mid-air Haptics in Video-Watching Experiences](https://doi.org/10.1145/3772318.3790827)
@@ -247,6 +275,8 @@ Physiological Signals & Wearable Health
 
 Surgery, Endoscopy & Interventional Robotics
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=CHI&topic=surgery)
+
 - [Exploring Collaboration Breakdowns Between Provider Teams and Patients in Post-Surgery Care](https://doi.org/10.1145/3772318.3791960)
 - [Interaction Through Instruments: Extending Surgical Instruments as Interaction Devices](https://doi.org/10.1145/3772318.3790904)
 - [Same Patient, Same Space, Divergent Needs: Revealing Gaps and Design Opportunities in Surgeon–Anesthesiologist Collaboration](https://doi.org/10.1145/3772318.3790327)
@@ -262,6 +292,8 @@ Surgery, Endoscopy & Interventional Robotics
 ## 康复、假肢与辅助技术 · 11 篇
 
 Rehabilitation, Prosthetics & Assistive Technology
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=CHI&topic=rehab)
 
 - [A-MIrror: Augmented Reality Mirror System for Enhanced Visual Illusion in Post-Stroke Upper-Limb Rehabilitation](https://doi.org/10.1145/3772318.3790414)
 - [Beyond Accuracy: Auditing Allocative Harms in Facial-Gesture Recognition for People with Motor Impairments](https://doi.org/10.1145/3772318.3791927)
@@ -283,6 +315,8 @@ Rehabilitation, Prosthetics & Assistive Technology
 
 Genomics, Omics & Cell Biology
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=CHI&topic=omics)
+
 - [Compliant But Unsatisfactory: The Gap Between Auditing Standards and Practices for Probabilistic Genotyping Software](https://doi.org/10.1145/3772318.3791552)
 
 [↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#omics)
@@ -293,6 +327,8 @@ Genomics, Omics & Cell Biology
 
 Drug Discovery, Therapeutics & Treatment Planning
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=CHI&topic=drug)
+
 - [When EmotionTech Causes Harm: The Case of Therapeutic XR](https://doi.org/10.1145/3772318.3791361)
 
 [↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#drug)
@@ -302,6 +338,8 @@ Drug Discovery, Therapeutics & Treatment Planning
 ## 可信与鲁棒AI：公平、隐私、泛化与可解释 · 6 篇
 
 Trustworthy & Robust AI: Fairness, Privacy, Generalization & Explainability
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=CHI&topic=trust)
 
 - ["Alone and Adrift in Analytics" - Insights from Long-term Involvements with stroke Clinicians when Using Care Quality Monitoring Systems](https://doi.org/10.1145/3772318.3790759)
 - [Between Control and Uncertainty: Understanding Self-Tracking Practices in Enigmatic Disease Management](https://doi.org/10.1145/3772318.3791251)
@@ -318,6 +356,8 @@ Trustworthy & Robust AI: Fairness, Privacy, Generalization & Explainability
 
 Datasets & Benchmarks
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=CHI&topic=dataset)
+
 - ["I Should Know, But I Dare Not Ask": From Understanding Challenges in Healthcare Journeys to Deriving Design Implications for North Korean Defectors' Adaptation](https://doi.org/10.1145/3772318.3790752)
 - [A Blessing and a Challenge: Unpacking Boundary Ambiguities Experienced by Caregivers of Older Adults](https://doi.org/10.1145/3772318.3790392)
 - [Sharing Women’s Health Experiences Influenced by Genetic Factors: Practices, Challenges, and Opportunities](https://doi.org/10.1145/3772318.3790514)
@@ -330,6 +370,8 @@ Datasets & Benchmarks
 ## 其他 · 1 篇
 
 Others
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=CHI&topic=other)
 
 - [When Things Don’t Go As Planned with Digital Contraception.](https://doi.org/10.1145/3772318.3791430)
 

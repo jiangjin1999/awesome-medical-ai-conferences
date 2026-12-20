@@ -10,20 +10,32 @@ ACM SIGKDD Conference on Knowledge Discovery and Data Mining
 
 ## 目录
 
-| 方向 | 主题与篇数 |
-| :--- | :--- |
-| 语言与基础模型 | [医学大模型与智能体 8](#llm) · [医学视觉语言模型 5](#vlm) · [临床与生物医学 NLP 2](#nlp) · [基础模型与表征学习 2](#foundation) |
-| 影像与诊断 | [计算病理 3](#pathology) · [形状建模与数字孪生 1](#shape) |
-| 临床与健康 | [电子病历与决策支持 14](#ehr) · [心理健康 5](#mental) · [公共卫生 5](#publichealth) · [健康交互设计 1](#hci) |
-| 信号与机器人 | [脑机接口与神经信号 8](#neuro) · [生理信号与可穿戴设备 8](#signal) |
-| 生物医学 | [组学与细胞生物学 27](#omics) · [药物发现与治疗 18](#drug) |
-| 通用方法 | [可信与鲁棒 AI 2](#trust) · [数据集与基准 1](#dataset) |
+| 方向 | 分类 | 篇数 |
+| :--- | :--- | ---: |
+| 语言与基础模型 | [医学大模型与智能体](#llm) | 8 |
+|  | [医学视觉语言模型](#vlm) | 5 |
+|  | [临床与生物医学 NLP](#nlp) | 2 |
+|  | [基础模型与表征学习](#foundation) | 2 |
+| 影像与诊断 | [计算病理](#pathology) | 3 |
+|  | [形状建模与数字孪生](#shape) | 1 |
+| 临床与健康 | [电子病历与决策支持](#ehr) | 14 |
+|  | [心理健康](#mental) | 5 |
+|  | [公共卫生](#publichealth) | 5 |
+|  | [健康交互设计](#hci) | 1 |
+| 信号与机器人 | [脑机接口与神经信号](#neuro) | 8 |
+|  | [生理信号与可穿戴设备](#signal) | 8 |
+| 生物医学 | [组学与细胞生物学](#omics) | 27 |
+|  | [药物发现与治疗](#drug) | 18 |
+| 通用方法 | [可信与鲁棒 AI](#trust) | 2 |
+|  | [数据集与基准](#dataset) | 1 |
 
 <a id="llm"></a>
 
 ## 医学大语言模型、智能体与推理 · 8 篇
 
 Medical LLMs, Agents & Reasoning
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=KDD&topic=llm)
 
 - [Closing Reasoning Gaps in Clinical Agents with Differential Reasoning Learning](https://doi.org/10.1145/3770855.3818958)
 - [Completing Multimodal Biomedical Knowledge Graphs with Schema-Aware Modality Imputation and Alignment](https://doi.org/10.1145/3770855.3818829)
@@ -42,6 +54,8 @@ Medical LLMs, Agents & Reasoning
 
 Medical Vision-Language & Multimodal LLMs
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=KDD&topic=vlm)
+
 - [Epistemic-Aware Vision-Language Foundation Model for Fetal Ultrasound Interpretation](https://doi.org/10.1145/3770855.3818860)
 - [MedJudge: Medical Multimodal Reward Modeling](https://doi.org/10.1145/3770855.3819019)
 - [Multimodal LLM with Hierarchical Mixture-of-Experts for VQA on 3D Brain MRI](https://doi.org/10.1145/3770855.3818865)
@@ -56,6 +70,8 @@ Medical Vision-Language & Multimodal LLMs
 
 Clinical & Biomedical NLP
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=KDD&topic=nlp)
+
 - [DCHA-UNGD: A Dataset and Benchmarks for Directed Climate--Health Attribution in UN General Debate Speeches, 1989--2024](https://doi.org/10.1145/3770855.3817597)
 - [RELIANCE: Curating and Evaluating Reproductive Health Information on Social Media](https://doi.org/10.1145/3770855.3817447)
 
@@ -67,6 +83,8 @@ Clinical & Biomedical NLP
 
 Foundation Models & Multimodal Representation Learning
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=KDD&topic=foundation)
+
 - [Advancing Multimodal Fusion on Heterogeneous Medical Data with Hybrid Geometry Attention](https://doi.org/10.1145/3770855.3817885)
 - [Learning Emergent Modular Representations in Multi-modality Medical Vision Foundation Models](https://doi.org/10.1145/3770855.3817805)
 
@@ -77,6 +95,8 @@ Foundation Models & Multimodal Representation Learning
 ## 计算病理 · 3 篇
 
 Computational Pathology
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=KDD&topic=pathology)
 
 - [AI for Precision Medicine: Histopathology-centered Computational Analysis of Spatial Omics: Integration, Mapping, and Foundation Models](https://doi.org/10.1145/3770855.3816454)
 - [BethAgent: A Contract-Governed Multi-Agent Framework for Verified Cytology Super-Resolution with Safe Rollback](https://doi.org/10.1145/3770855.3817878)
@@ -90,6 +110,8 @@ Computational Pathology
 
 Shape Modeling, Atlases & Digital Twins
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=KDD&topic=shape)
+
 - [The Decision Twin: Metaverse Patient Digital Twins as Executable Clinical Reality](https://doi.org/10.1145/3770855.3818659)
 
 [↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#shape)
@@ -99,6 +121,8 @@ Shape Modeling, Atlases & Digital Twins
 ## 电子病历、临床预测与决策支持 · 14 篇
 
 EHR, Clinical Prediction & Decision Support
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=KDD&topic=ehr)
 
 - [AlzheimerODE: A Knowledge-Guided Generative Model for Alzheimer's Disease Progression](https://doi.org/10.1145/3770855.3818833)
 - [An Adaptive Tabular-guided Layerwise Alignment and Synthesis Network for Multimodal Neuroimaging and Clinical Phenotype Fusion](https://doi.org/10.1145/3770855.3818859)
@@ -123,6 +147,8 @@ EHR, Clinical Prediction & Decision Support
 
 Mental Health & Psychiatry
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=KDD&topic=mental)
+
 - [LingxiDiagBench: A Multi-Agent Framework for Benchmarking LLMs in Chinese Psychiatric Consultation and Diagnosis](https://doi.org/10.1145/3770855.3817539)
 - [Machine Learning for Depression Screening and Intervention: an Original Circadian Rhythm Score-based Methodology](https://doi.org/10.1145/3770855.3818913)
 - [Mitigating Spurious Correlations in Mental Health Analysis: A Contrastive Learning Approach for Cross-Domain Robustness](https://doi.org/10.1145/3770855.3818907)
@@ -136,6 +162,8 @@ Mental Health & Psychiatry
 ## 公共卫生与流行病学 · 5 篇
 
 Public Health & Epidemiology
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=KDD&topic=publichealth)
 
 - [An Infectious Disease Spread Simulation Based on Large Language Model Decision Making](https://doi.org/10.1145/3770855.3818983)
 - [Benchmarking Counterfactual Prediction in Epidemic Time Series with Time-Varying Interventions](https://doi.org/10.1145/3770855.3817522)
@@ -151,6 +179,8 @@ Public Health & Epidemiology
 
 Human-Centered Health & Interaction Design
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=KDD&topic=hci)
+
 - [HazardFlow: Enhancing Health Status Representations via Score-based Energy Modeling](https://doi.org/10.1145/3770855.3817616)
 
 [↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#hci)
@@ -160,6 +190,8 @@ Human-Centered Health & Interaction Design
 ## 脑解码、脑机接口与神经信号 · 8 篇
 
 Brain Decoding, BCI & Neural Signals
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=KDD&topic=neuro)
 
 - [A Sliced-Wasserstein Framework on Correlation Manifolds for EEG Decoding](https://doi.org/10.1145/3770855.3818864)
 - [Beyond Accuracy: Counterfactual Auditing of fMRI Representations](https://doi.org/10.1145/3770855.3819051)
@@ -178,6 +210,8 @@ Brain Decoding, BCI & Neural Signals
 
 Physiological Signals & Wearable Health
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=KDD&topic=signal)
+
 - [AnyPPG: An ECG-Guided PPG Foundation Model Trained on Over 100,000 Hours of Recordings for Holistic Health Profiling](https://doi.org/10.1145/3770855.3818911)
 - [Bridging ECG and PPG: Latent-Space Prediction for Robust Physiological Analysis](https://doi.org/10.1145/3770855.3819000)
 - [CAP: Towards PPG Universal Representation Learning with Patient-level Supervision](https://doi.org/10.1145/3770855.3818881)
@@ -194,6 +228,8 @@ Physiological Signals & Wearable Health
 ## 基因组、组学与细胞生物学 · 27 篇
 
 Genomics, Omics & Cell Biology
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=KDD&topic=omics)
 
 - [ATLAS: Population-Level Disease Locus Discovery via Differential Attention in Genomic Language Models](https://doi.org/10.1145/3770855.3819004)
 - [Biological Reasoning-Informed Regression for Interpretable Regulatory DNA Activity Prediction](https://doi.org/10.1145/3770855.3818836)
@@ -231,6 +267,8 @@ Genomics, Omics & Cell Biology
 
 Drug Discovery, Therapeutics & Treatment Planning
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=KDD&topic=drug)
+
 - [AbFlow: End-to-end Paratope-Centric Antibody Design by Interaction Enhanced Flow Matching](https://doi.org/10.1145/3770854.3780296)
 - [Awaken the Giant: Activating LLMs via Deep Model Guidance for Boundary-aware Medication Recommendation](https://doi.org/10.1145/3770854.3780297)
 - [CellAwareGNN: Single-Cell Enhanced Knowledge Graph Foundation Model for Drug Indication Prediction](https://doi.org/10.1145/3770855.3819012)
@@ -258,6 +296,8 @@ Drug Discovery, Therapeutics & Treatment Planning
 
 Trustworthy & Robust AI: Fairness, Privacy, Generalization & Explainability
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=KDD&topic=trust)
+
 - [A Practical Upper Bound on Selection Bias Effects in Medical Prediction Models](https://doi.org/10.1145/3770855.3818112)
 - [Effective and Robust Multimodal Medical Image Analysis](https://doi.org/10.1145/3770854.3780331)
 
@@ -268,6 +308,8 @@ Trustworthy & Robust AI: Fairness, Privacy, Generalization & Explainability
 ## 数据集与基准 · 1 篇
 
 Datasets & Benchmarks
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=KDD&topic=dataset)
 
 - [FUSEP: A Multi-Center Benchmark for Diverse Tasks in Fetal Ultrasound Screening Early Pregnancy](https://doi.org/10.1145/3770855.3817453)
 

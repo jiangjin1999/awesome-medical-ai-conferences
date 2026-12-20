@@ -10,16 +10,18 @@ Conference on Uncertainty in Artificial Intelligence
 
 ## 目录
 
-| 方向 | 主题与篇数 |
-| :--- | :--- |
-| 影像与诊断 | [图像生成 1](#synthesis) |
-| 通用方法 | [可信与鲁棒 AI 1](#trust) |
+| 方向 | 分类 | 篇数 |
+| :--- | :--- | ---: |
+| 影像与诊断 | [图像生成](#synthesis) | 1 |
+| 通用方法 | [可信与鲁棒 AI](#trust) | 1 |
 
 <a id="synthesis"></a>
 
 ## 图像合成、生成与数据增强 · 1 篇
 
 Image Synthesis, Generation & Augmentation
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=UAI&topic=synthesis)
 
 - [Informative Synthetic Data Generation for Thorax Disease Classification](https://proceedings.mlr.press/v286/wang25g.html)
 
@@ -30,6 +32,8 @@ Image Synthesis, Generation & Augmentation
 ## 可信与鲁棒AI：公平、隐私、泛化与可解释 · 1 篇
 
 Trustworthy & Robust AI: Fairness, Privacy, Generalization & Explainability
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=UAI&topic=trust)
 
 - [Explaining Negative Classifications of AI Models in Tumor Diagnosis](https://proceedings.mlr.press/v286/kelly25a.html)
 

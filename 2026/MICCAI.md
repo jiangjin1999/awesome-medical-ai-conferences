@@ -10,20 +10,41 @@ Medical Image Computing and Computer Assisted Intervention
 
 ## 目录
 
-| 方向 | 主题与篇数 |
-| :--- | :--- |
-| 语言与基础模型 | [医学大模型与智能体 51](#llm) · [医学视觉语言模型 46](#vlm) · [医学报告生成 42](#report) · [临床与生物医学 NLP 14](#nlp) · [基础模型与表征学习 63](#foundation) |
-| 影像与诊断 | [分割 210](#segmentation) · [诊断与检测 104](#diagnosis) · [计算病理 90](#pathology) · [重建与增强 87](#reconstruction) · [图像生成 79](#synthesis) · [配准 16](#registration) · [形状建模与数字孪生 25](#shape) |
-| 临床与健康 | [电子病历与决策支持 42](#ehr) · [心理健康 9](#mental) · [公共卫生 2](#publichealth) · [健康交互设计 4](#hci) |
-| 信号与机器人 | [脑机接口与神经信号 56](#neuro) · [生理信号与可穿戴设备 18](#signal) · [手术与介入机器人 99](#surgery) · [康复与辅助技术 1](#rehab) |
-| 生物医学 | [组学与细胞生物学 20](#omics) · [药物发现与治疗 8](#drug) |
-| 通用方法 | [可信与鲁棒 AI 53](#trust) · [数据集与基准 12](#dataset) · [其他 14](#other) |
+| 方向 | 分类 | 篇数 |
+| :--- | :--- | ---: |
+| 语言与基础模型 | [医学大模型与智能体](#llm) | 51 |
+|  | [医学视觉语言模型](#vlm) | 46 |
+|  | [医学报告生成](#report) | 42 |
+|  | [临床与生物医学 NLP](#nlp) | 14 |
+|  | [基础模型与表征学习](#foundation) | 63 |
+| 影像与诊断 | [分割](#segmentation) | 210 |
+|  | [诊断与检测](#diagnosis) | 104 |
+|  | [计算病理](#pathology) | 90 |
+|  | [重建与增强](#reconstruction) | 87 |
+|  | [图像生成](#synthesis) | 79 |
+|  | [配准](#registration) | 16 |
+|  | [形状建模与数字孪生](#shape) | 25 |
+| 临床与健康 | [电子病历与决策支持](#ehr) | 42 |
+|  | [心理健康](#mental) | 9 |
+|  | [公共卫生](#publichealth) | 2 |
+|  | [健康交互设计](#hci) | 4 |
+| 信号与机器人 | [脑机接口与神经信号](#neuro) | 56 |
+|  | [生理信号与可穿戴设备](#signal) | 18 |
+|  | [手术与介入机器人](#surgery) | 99 |
+|  | [康复与辅助技术](#rehab) | 1 |
+| 生物医学 | [组学与细胞生物学](#omics) | 20 |
+|  | [药物发现与治疗](#drug) | 8 |
+| 通用方法 | [可信与鲁棒 AI](#trust) | 53 |
+|  | [数据集与基准](#dataset) | 12 |
+|  | [其他](#other) | 14 |
 
 <a id="llm"></a>
 
 ## 医学大语言模型、智能体与推理 · 51 篇
 
 Medical LLMs, Agents & Reasoning
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=MICCAI&topic=llm)
 
 - [Adapting Ordinal-Risk Alignment for Clinically Safe Diabetic Retinopathy Grading](https://papers.miccai.org/miccai-2026/0030-Paper0916.html)
 - [AutoLand: A Data-Efficient Automated Agentic Workflow for Universal Medical Landmark Detection](https://papers.miccai.org/miccai-2026/0082-Paper0716.html)
@@ -85,6 +106,8 @@ Medical LLMs, Agents & Reasoning
 
 Medical Vision-Language & Multimodal LLMs
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=MICCAI&topic=vlm)
+
 - [AS-TIME: Time-Conditioned Multimodal Modeling of Aortic Stenosis Progression](https://papers.miccai.org/miccai-2026/0074-Paper6082.html)
 - [Beyond Clean Test Sets: Spurious Correlations in Medical Vision-language Models and the Role of Concept Supervision](https://papers.miccai.org/miccai-2026/0098-Paper5420.html)
 - [BioGait-VLM: A Tri-Modal Vision–Language–Biomechanics Framework for Interpretable Clinical Gait Assessment](https://papers.miccai.org/miccai-2026/0110-Paper1613.html)
@@ -140,6 +163,8 @@ Medical Vision-Language & Multimodal LLMs
 
 Medical Report Generation
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=MICCAI&topic=report)
+
 - [A Multi-center Benchmark for Abdominal Disease Diagnosis and Report Generation from Non-Contrast CT](https://papers.miccai.org/miccai-2026/0013-Paper5454.html)
 - [ASTAR: Automated Induction of STAndardized Radiology Reporting Templates from Large-Scale Clinical Free-Text Corpora](https://papers.miccai.org/miccai-2026/0073-Paper0020.html)
 - [AtomiMed: Hierarchical Atomic Fact-Checking for Universal Clinical-Aware Medical Report Evaluation](https://papers.miccai.org/miccai-2026/0077-Paper2351.html)
@@ -191,6 +216,8 @@ Medical Report Generation
 
 Clinical & Biomedical NLP
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=MICCAI&topic=nlp)
+
 - [AGGRNet: Selective Feature Extraction and Aggregation for Enhanced Medical Image Classification](https://papers.miccai.org/miccai-2026/0041-Paper3725.html)
 - [Better Said Than Seen: Exposing and Mitigating Modality Collapse with ICD-11-Grounded Evaluation](https://papers.miccai.org/miccai-2026/0097-Paper5540.html)
 - [BioFact-MoE: Biologically Factorized Mixture of Experts for Vision–Language Prognostic Modeling in Hepatocellular Carcinoma](https://papers.miccai.org/miccai-2026/0108-Paper3788.html)
@@ -213,6 +240,8 @@ Clinical & Biomedical NLP
 ## 基础模型与多模态表征学习 · 63 篇
 
 Foundation Models & Multimodal Representation Learning
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=MICCAI&topic=foundation)
 
 - [A Confounder-aware Representation Learning Framework for Alzheimer’s Disease Classification](https://papers.miccai.org/miccai-2026/0005-Paper1600.html)
 - [A Modality-Aware Mixture-of-Experts Framework for Clinical Multimodal Breast Ultrasound Diagnosis](https://papers.miccai.org/miccai-2026/0012-Paper1806.html)
@@ -285,6 +314,8 @@ Foundation Models & Multimodal Representation Learning
 ## 分割 · 210 篇
 
 Segmentation
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=MICCAI&topic=segmentation)
 
 - [A Guideline-Aware AI Agent for Zero-Shot Target Volume Auto-Delineation](https://papers.miccai.org/miccai-2026/0009-Paper5049.html)
 - [A Real-World Evaluation of Failure Detection for Liver CT Segmentation](https://papers.miccai.org/miccai-2026/0017-Paper6055.html)
@@ -505,6 +536,8 @@ Segmentation
 
 Diagnosis, Detection & Classification
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=MICCAI&topic=diagnosis)
+
 - [3D Classification of Paramagnetic Rim Lesions in Multiple Sclerosis via Asymmetric QSM–FLAIR Modeling](https://papers.miccai.org/miccai-2026/0002-Paper5533.html)
 - [A Multi-view, Hybrid, Hypergraph Learning Framework with Causal Perturbation for Early Alzheimer’s Disease Diagnosis](https://papers.miccai.org/miccai-2026/0015-Paper0825.html)
 - [Active Evaluation-Induced Graph Network Based Medical Hyperspectral Image Classification for Tumor Diagnosis](https://papers.miccai.org/miccai-2026/0026-Paper2305.html)
@@ -618,6 +651,8 @@ Diagnosis, Detection & Classification
 
 Computational Pathology
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=MICCAI&topic=pathology)
+
 - [A Hierarchical Multi-Task Framework for Dementia Diagnosis via Pathological Feature Learning from Multi-Organ Data](https://papers.miccai.org/miccai-2026/0011-Paper0766.html)
 - [AC-MIL: Weakly-Supervised Atrial LGE-MRI Quality Assessment via Adversarial Concept Disentanglement](https://papers.miccai.org/miccai-2026/0025-Paper5702.html)
 - [Addressing Tissue and Appearance Heterogeneity in Text-Guided Few-Shot WSI Classification](https://papers.miccai.org/miccai-2026/0035-Paper3002.html)
@@ -717,6 +752,8 @@ Computational Pathology
 
 Reconstruction & Image Enhancement
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=MICCAI&topic=reconstruction)
+
 - [A 3D Unrolling Framework for Joint Sodium MRI Reconstruction and Concentration Quantification](https://papers.miccai.org/miccai-2026/0003-Paper4553.html)
 - [ALFA: Biplanar X-Ray Reconstruction via Anatomy-Latent Field Adaptation](https://papers.miccai.org/miccai-2026/0044-Paper0037.html)
 - [An Artifact-Based Agent Framework for Adaptive and Reproducible Medical Image Processing](https://papers.miccai.org/miccai-2026/0049-Paper2038.html)
@@ -813,6 +850,8 @@ Reconstruction & Image Enhancement
 
 Image Synthesis, Generation & Augmentation
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=MICCAI&topic=synthesis)
+
 - [AbdomenGen: Sequential Volume-Conditioned Diffusion Framework for Abdominal Anatomy Generation](https://papers.miccai.org/miccai-2026/0021-Paper5543.html)
 - [Age Conditional Longitudinal Forecasting of Adolescent Functional Connectivity via Brownian Bridge Diffusion Models](https://papers.miccai.org/miccai-2026/0038-Paper0598.html)
 - [AMFG: Anatomy-Grounded Multi-finding Guidance for Training-Free Chest X-Ray Generation](https://papers.miccai.org/miccai-2026/0048-Paper4880.html)
@@ -901,6 +940,8 @@ Image Synthesis, Generation & Augmentation
 
 Registration
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=MICCAI&topic=registration)
+
 - [DreamReg: Belief-Driven World Model for 2D–3D Ultrasound Registration](https://papers.miccai.org/miccai-2026/0303-Paper0947.html)
 - [Dual-Registration Reciprocal Super-Resolution for Prior-Guided Real-Time 4D-MRI](https://papers.miccai.org/miccai-2026/0314-Paper0486.html)
 - [FlowReg: Reconstruction-Guided Flow Matching for Universal Spinal CT/X-Ray Registration](https://papers.miccai.org/miccai-2026/0388-Paper0758.html)
@@ -925,6 +966,8 @@ Registration
 ## 形状建模、图谱与数字孪生 · 25 篇
 
 Shape Modeling, Atlases & Digital Twins
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=MICCAI&topic=shape)
 
 - [3D Cerebrovascular Shape Completion from Biplane Angiography and CTA Prior](https://papers.miccai.org/miccai-2026/0001-Paper2705.html)
 - [A Flexible Structure-Guided Feature Aggregation Paradigm for Efficient Vascular Representation](https://papers.miccai.org/miccai-2026/0008-Paper4457.html)
@@ -959,6 +1002,8 @@ Shape Modeling, Atlases & Digital Twins
 ## 电子病历、临床预测与决策支持 · 42 篇
 
 EHR, Clinical Prediction & Decision Support
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=MICCAI&topic=ehr)
 
 - [AdaSurvMamba: Dynamic Fusion and Semantic Scanning for Multimodal Survival Analysis](https://papers.miccai.org/miccai-2026/0033-Paper4611.html)
 - [Angular-Constrained Hyperbolic Learning for Hierarchical Multimodal Survival Prediction](https://papers.miccai.org/miccai-2026/0064-Paper4614.html)
@@ -1011,6 +1056,8 @@ EHR, Clinical Prediction & Decision Support
 
 Mental Health & Psychiatry
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=MICCAI&topic=mental)
+
 - [Boundary-Aware Multi-Granularity Learning for Depression Severity Estimation](https://papers.miccai.org/miccai-2026/0115-Paper3817.html)
 - [BrainKODE: Controlled Koopman Dynamics over Longitudinal Structure–Function Coupling for Early Prediction of Adolescent Substance Use](https://papers.miccai.org/miccai-2026/0122-Paper5796.html)
 - [CARformer: Class-Aware Representation Learning for Small-Cohort, Imbalanced Psychiatric Disorder Classification in Brain MRI](https://papers.miccai.org/miccai-2026/0155-Paper3161.html)
@@ -1029,6 +1076,8 @@ Mental Health & Psychiatry
 
 Public Health & Epidemiology
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=MICCAI&topic=publichealth)
+
 - [Det-Y: A Multi-center Dataset and Benchmark for Efficient Detection of Mycobacterium Tuberculosis in Sputum Smears](https://papers.miccai.org/miccai-2026/0268-Paper4175.html)
 - [Interpretable Longitudinal Disease Forecasting with Graph-Based Multimodal Encoding and Population-Aware Language Generation](https://papers.miccai.org/miccai-2026/0504-Paper1800.html)
 
@@ -1039,6 +1088,8 @@ Public Health & Epidemiology
 ## 以人为中心的健康与交互设计 · 4 篇
 
 Human-Centered Health & Interaction Design
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=MICCAI&topic=hci)
 
 - [Cervical Vertebral Maturation Staging from a Continuous Perspective](https://papers.miccai.org/miccai-2026/0160-Paper4854.html)
 - [Research Design Considerations for Empirical User Studies in MICCAI](https://papers.miccai.org/miccai-2026/0883-Paper6182.html)
@@ -1052,6 +1103,8 @@ Human-Centered Health & Interaction Design
 ## 脑解码、脑机接口与神经信号 · 56 篇
 
 Brain Decoding, BCI & Neural Signals
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=MICCAI&topic=neuro)
 
 - [A Clinical Guideline-Grounded Hybrid Agentic Framework for Holistic Epilepsy Management](https://papers.miccai.org/miccai-2026/0004-Paper2852.html)
 - [A Heterogeneous Prognosis Prediction Framework with Global Brain Connectivity and Local Image Features](https://papers.miccai.org/miccai-2026/0010-Paper1042.html)
@@ -1118,6 +1171,8 @@ Brain Decoding, BCI & Neural Signals
 
 Physiological Signals & Wearable Health
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=MICCAI&topic=signal)
+
 - [Accurate Reconstruction of the Standard 12-Lead ECG from a Single Lead Based on Inherent Principles of ECG](https://papers.miccai.org/miccai-2026/0023-Paper4622.html)
 - [Arrhythmia-Robust Cine-MRI via Latent Motion Artifact Characterization](https://papers.miccai.org/miccai-2026/0070-Paper3222.html)
 - [CalibSleep: Cross-Modal Calibration and Rule-Aware Learning for Automatic Sleep Stage Classification](https://papers.miccai.org/miccai-2026/0143-Paper1908.html)
@@ -1144,6 +1199,8 @@ Physiological Signals & Wearable Health
 ## 手术、内镜与介入机器人 · 99 篇
 
 Surgery, Endoscopy & Interventional Robotics
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=MICCAI&topic=surgery)
 
 - [A Deep Learning Surrogate Model for Microwave Thermal Ablation: From Preoperative Planning to Intraoperative Re-planning](https://papers.miccai.org/miccai-2026/0007-Paper4859.html)
 - [AdaBIMBA: Adaptive Token Compression for Long Endoscopy Video Understanding](https://papers.miccai.org/miccai-2026/0028-Paper2765.html)
@@ -1253,6 +1310,8 @@ Surgery, Endoscopy & Interventional Robotics
 
 Rehabilitation, Prosthetics & Assistive Technology
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=MICCAI&topic=rehab)
+
 - [Multi-probe Trait–State Latent Modeling for Cross-Context Clinical Motor Assessment](https://papers.miccai.org/miccai-2026/0693-Paper3286.html)
 
 [↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#rehab)
@@ -1262,6 +1321,8 @@ Rehabilitation, Prosthetics & Assistive Technology
 ## 基因组、组学与细胞生物学 · 20 篇
 
 Genomics, Omics & Cell Biology
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=MICCAI&topic=omics)
 
 - [A Counterfactual Framework for Directional Cell–Cell Interaction Analysis in Spatial Transcriptomics](https://papers.miccai.org/miccai-2026/0006-Paper6105.html)
 - [A Multimodal 3D Foundation Model for Light Sheet Fluorescence Microscopy Enables Few-Shot Segmentation, Classification, and Deblurring](https://papers.miccai.org/miccai-2026/0014-Paper4243.html)
@@ -1292,6 +1353,8 @@ Genomics, Omics & Cell Biology
 
 Drug Discovery, Therapeutics & Treatment Planning
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=MICCAI&topic=drug)
+
 - [DPMix-GAN: Dual-Domain Perception and Dynamic Patch-Wise Mixing GAN for 3D CT Synthesis in MR-only Radiotherapy](https://papers.miccai.org/miccai-2026/0302-Paper0524.html)
 - [Dual-Modality Neural Network Integrating Sequence and Structural Information for Drug-Target Interaction Prediction](https://papers.miccai.org/miccai-2026/0313-Paper4913.html)
 - [Learning to Optimize Radiotherapy Plans via Fluence Maps Diffusion Model Generation and LSTM-Based Optimization](https://papers.miccai.org/miccai-2026/0571-Paper3613.html)
@@ -1308,6 +1371,8 @@ Drug Discovery, Therapeutics & Treatment Planning
 ## 可信与鲁棒AI：公平、隐私、泛化与可解释 · 53 篇
 
 Trustworthy & Robust AI: Fairness, Privacy, Generalization & Explainability
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=MICCAI&topic=trust)
 
 - [Anomaly Detection in Fetal Echocardiography via Cross-Modal Translation and Region-Discriminated Error Calibration](https://papers.miccai.org/miccai-2026/0065-Paper3455.html)
 - [Are Foundational Models Less Biased Than Specialized Models? An Ultrasound Study](https://papers.miccai.org/miccai-2026/0069-Paper4565.html)
@@ -1371,6 +1436,8 @@ Trustworthy & Robust AI: Fairness, Privacy, Generalization & Explainability
 
 Datasets & Benchmarks
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=MICCAI&topic=dataset)
+
 - [BC-MultiSet: A Multi-target Dataset and Benchmark for Clinical Tasks in Breast Cancer](https://papers.miccai.org/miccai-2026/0091-Paper4838.html)
 - [Beyond the Batch: Momentum-Updated Virtual Cohorts for 3D PET-CT Prognosis](https://papers.miccai.org/miccai-2026/0101-Paper3495.html)
 - [Bridging Heterogeneous Medical Datasets via Mixture-of-Specialists Adapters for Unified Medical Image Classification](https://papers.miccai.org/miccai-2026/0131-Paper0457.html)
@@ -1391,6 +1458,8 @@ Datasets & Benchmarks
 ## 其他 · 14 篇
 
 Others
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=MICCAI&topic=other)
 
 - [ACMap: Across-scales Connectivity Mapping of Primate Brain](https://papers.miccai.org/miccai-2026/0024-Paper4031.html)
 - [Be Indiscrete: The Benefits of Learning Continuous Spine Degeneration Severity Scores](https://papers.miccai.org/miccai-2026/0093-Paper5388.html)

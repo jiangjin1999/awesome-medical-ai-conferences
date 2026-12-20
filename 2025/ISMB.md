@@ -10,18 +10,23 @@ Intelligent Systems for Molecular Biology (proceedings in *Bioinformatics*)
 
 ## 目录
 
-| 方向 | 主题与篇数 |
-| :--- | :--- |
-| 语言与基础模型 | [医学大模型与智能体 1](#llm) · [临床与生物医学 NLP 1](#nlp) · [基础模型与表征学习 1](#foundation) |
-| 影像与诊断 | [计算病理 2](#pathology) |
-| 临床与健康 | [公共卫生 1](#publichealth) |
-| 生物医学 | [组学与细胞生物学 25](#omics) · [药物发现与治疗 6](#drug) |
+| 方向 | 分类 | 篇数 |
+| :--- | :--- | ---: |
+| 语言与基础模型 | [医学大模型与智能体](#llm) | 1 |
+|  | [临床与生物医学 NLP](#nlp) | 1 |
+|  | [基础模型与表征学习](#foundation) | 1 |
+| 影像与诊断 | [计算病理](#pathology) | 2 |
+| 临床与健康 | [公共卫生](#publichealth) | 1 |
+| 生物医学 | [组学与细胞生物学](#omics) | 25 |
+|  | [药物发现与治疗](#drug) | 6 |
 
 <a id="llm"></a>
 
 ## 医学大语言模型、智能体与推理 · 1 篇
 
 Medical LLMs, Agents & Reasoning
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ISMB&topic=llm)
 
 - [LoRA-DR-suite: adapted embeddings predict intrinsic and soft disorder from protein sequences](https://doi.org/10.1093/bioinformatics/btaf185)
 
@@ -33,6 +38,8 @@ Medical LLMs, Agents & Reasoning
 
 Clinical & Biomedical NLP
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ISMB&topic=nlp)
+
 - [Enhancing biomedical relation extraction with directionality](https://doi.org/10.1093/bioinformatics/btaf226)
 
 [↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#nlp)
@@ -43,6 +50,8 @@ Clinical & Biomedical NLP
 
 Foundation Models & Multimodal Representation Learning
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ISMB&topic=foundation)
+
 - [GRACKLE: an interpretable matrix factorization approach for biomedical representation learning](https://doi.org/10.1093/bioinformatics/btaf213)
 
 [↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#foundation)
@@ -52,6 +61,8 @@ Foundation Models & Multimodal Representation Learning
 ## 计算病理 · 2 篇
 
 Computational Pathology
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ISMB&topic=pathology)
 
 - [Incorporating hierarchical information into multiple instance learning for patient phenotype prediction with single-cell RNA-sequencing data](https://doi.org/10.1093/bioinformatics/btaf241)
 - [Predicting fine-grained cell types from histology images through cross-modal learning in spatial transcriptomics](https://doi.org/10.1093/bioinformatics/btaf201)
@@ -64,6 +75,8 @@ Computational Pathology
 
 Public Health & Epidemiology
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ISMB&topic=publichealth)
+
 - [Leveraging large language models to predict antibiotic resistance in Mycobacterium tuberculosis](https://doi.org/10.1093/bioinformatics/btaf232)
 
 [↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#publichealth)
@@ -73,6 +86,8 @@ Public Health & Epidemiology
 ## 基因组、组学与细胞生物学 · 25 篇
 
 Genomics, Omics & Cell Biology
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ISMB&topic=omics)
 
 - [Alevin-fry-atac enables rapid and memory frugal mapping of single-cell ATAC-seq data using virtual colors for accurate genomic pseudoalignment](https://doi.org/10.1093/bioinformatics/btaf234)
 - [Anomaly detection in spatial transcriptomics via spatially localized density comparison](https://doi.org/10.1093/bioinformatics/btaf242)
@@ -107,6 +122,8 @@ Genomics, Omics & Cell Biology
 ## 药物发现、治疗与治疗规划 · 6 篇
 
 Drug Discovery, Therapeutics & Treatment Planning
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ISMB&topic=drug)
 
 - [ADME-drug-likeness: enriching molecular foundation models via pharmacokinetics-guided multi-task learning for drug-likeness prediction](https://doi.org/10.1093/bioinformatics/btaf259)
 - [FACT: Feature Aggregation and Convolution with Transformers for predicting drug classification code](https://doi.org/10.1093/bioinformatics/btaf184)

@@ -10,18 +10,21 @@ International Conference on Database Systems for Advanced Applications
 
 ## 目录
 
-| 方向 | 主题与篇数 |
-| :--- | :--- |
-| 语言与基础模型 | [医学大模型与智能体 1](#llm) · [临床与生物医学 NLP 2](#nlp) |
-| 临床与健康 | [电子病历与决策支持 1](#ehr) |
-| 生物医学 | [药物发现与治疗 5](#drug) |
-| 通用方法 | [可信与鲁棒 AI 1](#trust) |
+| 方向 | 分类 | 篇数 |
+| :--- | :--- | ---: |
+| 语言与基础模型 | [医学大模型与智能体](#llm) | 1 |
+|  | [临床与生物医学 NLP](#nlp) | 2 |
+| 临床与健康 | [电子病历与决策支持](#ehr) | 1 |
+| 生物医学 | [药物发现与治疗](#drug) | 5 |
+| 通用方法 | [可信与鲁棒 AI](#trust) | 1 |
 
 <a id="llm"></a>
 
 ## 医学大语言模型、智能体与推理 · 1 篇
 
 Medical LLMs, Agents & Reasoning
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=DASFAA&topic=llm)
 
 - [Knowledge Hierarchy Guided Biological-Medical Dataset Distillation for Domain LLM Training](https://doi.org/10.1007/978-981-95-3827-0_17)
 
@@ -32,6 +35,8 @@ Medical LLMs, Agents & Reasoning
 ## 临床与生物医学自然语言处理 · 2 篇
 
 Clinical & Biomedical NLP
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=DASFAA&topic=nlp)
 
 - [A Structure-Aware Generative Model for Biomedical Event Extraction](https://doi.org/10.1007/978-981-95-3830-0_17)
 - [QiboGraph: A Knowledge Graph for Traditional Chinese Medicine](https://doi.org/10.1007/978-981-95-4158-4_42)
@@ -44,6 +49,8 @@ Clinical & Biomedical NLP
 
 EHR, Clinical Prediction & Decision Support
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=DASFAA&topic=ehr)
+
 - [From Static to Dynamic: GNNs-Driven Clinical Decision-Making Assistance](https://doi.org/10.1007/978-981-95-3830-0_4)
 
 [↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#ehr)
@@ -53,6 +60,8 @@ EHR, Clinical Prediction & Decision Support
 ## 药物发现、治疗与治疗规划 · 5 篇
 
 Drug Discovery, Therapeutics & Treatment Planning
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=DASFAA&topic=drug)
 
 - [Enhancing Protein-Ligand Binding Affinity Prediction via Parameter-Efficient Fine-Tuning of Protein and Chemical Language Models](https://doi.org/10.1007/978-981-95-3830-0_10)
 - [HHGCN-DrugRec: Hierarchical HyperGraph Convolution Network for Drug Combination Recommendation](https://doi.org/10.1007/978-981-95-4155-3_14)
@@ -67,6 +76,8 @@ Drug Discovery, Therapeutics & Treatment Planning
 ## 可信与鲁棒AI：公平、隐私、泛化与可解释 · 1 篇
 
 Trustworthy & Robust AI: Fairness, Privacy, Generalization & Explainability
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=DASFAA&topic=trust)
 
 - [Personalized Federated Multi-Center Medical Data Analysis with Local and Global Uncertainty](https://doi.org/10.1007/978-981-95-3827-0_19)
 

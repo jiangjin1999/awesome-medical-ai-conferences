@@ -10,20 +10,33 @@ IEEE/CVF International Conference on Computer Vision
 
 ## 目录
 
-| 方向 | 主题与篇数 |
-| :--- | :--- |
-| 语言与基础模型 | [医学大模型与智能体 2](#llm) · [医学视觉语言模型 8](#vlm) · [医学报告生成 2](#report) · [临床与生物医学 NLP 1](#nlp) · [基础模型与表征学习 10](#foundation) |
-| 影像与诊断 | [分割 23](#segmentation) · [诊断与检测 2](#diagnosis) · [计算病理 19](#pathology) · [重建与增强 4](#reconstruction) · [图像生成 4](#synthesis) |
-| 临床与健康 | [心理健康 1](#mental) |
-| 信号与机器人 | [脑机接口与神经信号 3](#neuro) · [生理信号与可穿戴设备 4](#signal) · [手术与介入机器人 4](#surgery) · [康复与辅助技术 1](#rehab) |
-| 生物医学 | [组学与细胞生物学 4](#omics) |
-| 通用方法 | [数据集与基准 1](#dataset) |
+| 方向 | 分类 | 篇数 |
+| :--- | :--- | ---: |
+| 语言与基础模型 | [医学大模型与智能体](#llm) | 2 |
+|  | [医学视觉语言模型](#vlm) | 8 |
+|  | [医学报告生成](#report) | 2 |
+|  | [临床与生物医学 NLP](#nlp) | 1 |
+|  | [基础模型与表征学习](#foundation) | 10 |
+| 影像与诊断 | [分割](#segmentation) | 23 |
+|  | [诊断与检测](#diagnosis) | 2 |
+|  | [计算病理](#pathology) | 19 |
+|  | [重建与增强](#reconstruction) | 4 |
+|  | [图像生成](#synthesis) | 4 |
+| 临床与健康 | [心理健康](#mental) | 1 |
+| 信号与机器人 | [脑机接口与神经信号](#neuro) | 3 |
+|  | [生理信号与可穿戴设备](#signal) | 4 |
+|  | [手术与介入机器人](#surgery) | 4 |
+|  | [康复与辅助技术](#rehab) | 1 |
+| 生物医学 | [组学与细胞生物学](#omics) | 4 |
+| 通用方法 | [数据集与基准](#dataset) | 1 |
 
 <a id="llm"></a>
 
 ## 医学大语言模型、智能体与推理 · 2 篇
 
 Medical LLMs, Agents & Reasoning
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ICCV&topic=llm)
 
 - [Transformer-based Tooth Alignment Prediction with Occlusion and Collision Constraints](https://openaccess.thecvf.com/content/ICCV2025/html/Dong_Transformer-based_Tooth_Alignment_Prediction_with_Occlusion_and_Collision_Constraints_ICCV_2025_paper.html)
 - [UniFuse: A Unified All-in-One Framework for Multi-Modal Medical Image Fusion Under Diverse Degradations and Misalignments](https://openaccess.thecvf.com/content/ICCV2025/html/Su_UniFuse_A_Unified_All-in-One_Framework_for_Multi-Modal_Medical_Image_Fusion_ICCV_2025_paper.html)
@@ -35,6 +48,8 @@ Medical LLMs, Agents & Reasoning
 ## 医学视觉-语言与多模态大模型 · 8 篇
 
 Medical Vision-Language & Multimodal LLMs
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ICCV&topic=vlm)
 
 - [Boosting Vision Semantic Density with Anatomy Normality Modeling for Medical Vision-language Pre-training](https://openaccess.thecvf.com/content/ICCV2025/html/Cao_Boosting_Vision_Semantic_Density_with_Anatomy_Normality_Modeling_for_Medical_ICCV_2025_paper.html)
 - [Constructing Ophthalmic MLLM for Positioning-diagnosis Collaboration Through Clinical Cognitive Chain Reasoning](https://openaccess.thecvf.com/content/ICCV2025/html/Liu_Constructing_Ophthalmic_MLLM_for_Positioning-diagnosis_Collaboration_Through_Clinical_Cognitive_Chain_ICCV_2025_paper.html)
@@ -53,6 +68,8 @@ Medical Vision-Language & Multimodal LLMs
 
 Medical Report Generation
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ICCV&topic=report)
+
 - [Learnable Retrieval Enhanced Visual-Text Alignment and Fusion for Radiology Report Generation](https://openaccess.thecvf.com/content/ICCV2025/html/Zhou_Learnable_Retrieval_Enhanced_Visual-Text_Alignment_and_Fusion_for_Radiology_Report_ICCV_2025_paper.html)
 - [PS3: A Multimodal Transformer Integrating Pathology Reports with Histology Images and Biological Pathways for Cancer Survival Prediction](https://openaccess.thecvf.com/content/ICCV2025/html/Raza_PS3_A_Multimodal_Transformer_Integrating_Pathology_Reports_with_Histology_Images_ICCV_2025_paper.html)
 
@@ -64,6 +81,8 @@ Medical Report Generation
 
 Clinical & Biomedical NLP
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ICCV&topic=nlp)
+
 - [Semantic versus Identity: A Divide-and-Conquer Approach towards Adjustable Medical Image De-Identification](https://openaccess.thecvf.com/content/ICCV2025/html/Tian_Semantic_versus_Identity_A_Divide-and-Conquer_Approach_towards_Adjustable_Medical_Image_ICCV_2025_paper.html)
 
 [↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#nlp)
@@ -73,6 +92,8 @@ Clinical & Biomedical NLP
 ## 基础模型与多模态表征学习 · 10 篇
 
 Foundation Models & Multimodal Representation Learning
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ICCV&topic=foundation)
 
 - [An OpenMind for 3D Medical Vision Self-supervised Learning](https://openaccess.thecvf.com/content/ICCV2025/html/Wald_An_OpenMind_for_3D_Medical_Vision_Self-supervised_Learning_ICCV_2025_paper.html)
 - [COME: Dual Structure-Semantic Learning with Collaborative MoE for Universal Lesion Detection Across Heterogeneous Ultrasound Datasets](https://openaccess.thecvf.com/content/ICCV2025/html/Chen_COME_Dual_Structure-Semantic_Learning_with_Collaborative_MoE_for_Universal_Lesion_ICCV_2025_paper.html)
@@ -92,6 +113,8 @@ Foundation Models & Multimodal Representation Learning
 ## 分割 · 23 篇
 
 Segmentation
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ICCV&topic=segmentation)
 
 - [Adaptive Learning of High-Value Regions for Semi-Supervised Medical Image Segmentation](https://openaccess.thecvf.com/content/ICCV2025/html/Lei_Adaptive_Learning_of_High-Value_Regions_for_Semi-Supervised_Medical_Image_Segmentation_ICCV_2025_paper.html)
 - [Alleviating Textual Reliance in Medical Language-guided Segmentation via Prototype-driven Semantic Approximation](https://openaccess.thecvf.com/content/ICCV2025/html/Ye_Alleviating_Textual_Reliance_in_Medical_Language-guided_Segmentation_via_Prototype-driven_Semantic_ICCV_2025_paper.html)
@@ -125,6 +148,8 @@ Segmentation
 
 Diagnosis, Detection & Classification
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ICCV&topic=diagnosis)
+
 - [How To Make Your Cell Tracker Say "I dunno!"](https://openaccess.thecvf.com/content/ICCV2025/html/Paul_How_To_Make_Your_Cell_Tracker_Say_I_dunno_ICCV_2025_paper.html)
 - [Pose-Star: Anatomy-Aware Editing for Open-World Fashion Images](https://openaccess.thecvf.com/content/ICCV2025/html/Dong_Pose-Star_Anatomy-Aware_Editing_for_Open-World_Fashion_Images_ICCV_2025_paper.html)
 
@@ -135,6 +160,8 @@ Diagnosis, Detection & Classification
 ## 计算病理 · 19 篇
 
 Computational Pathology
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ICCV&topic=pathology)
 
 - [AcZeroTS: Active Learning for Zero-shot Tissue Segmentation in Pathology Images](https://openaccess.thecvf.com/content/ICCV2025/html/Tang_AcZeroTS_Active_Learning_for_Zero-shot_Tissue_Segmentation_in_Pathology_Images_ICCV_2025_paper.html)
 - [Bridging Local Inductive Bias and Long-Range Dependencies with Pixel-Mamba for End-to-end Whole Slide Image Analysis](https://openaccess.thecvf.com/content/ICCV2025/html/Qiu_Bridging_Local_Inductive_Bias_and_Long-Range_Dependencies_with_Pixel-Mamba_for_ICCV_2025_paper.html)
@@ -164,6 +191,8 @@ Computational Pathology
 
 Reconstruction & Image Enhancement
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ICCV&topic=reconstruction)
+
 - [Coordinate-based Speed of Sound Recovery for Aberration-Corrected Photoacoustic Computed Tomography](https://openaccess.thecvf.com/content/ICCV2025/html/Li_Coordinate-based_Speed_of_Sound_Recovery_for_Aberration-Corrected_Photoacoustic_Computed_Tomography_ICCV_2025_paper.html)
 - [MedVSR: Medical Video Super-Resolution with Cross State-Space Propagation](https://openaccess.thecvf.com/content/ICCV2025/html/Liu_MedVSR_Medical_Video_Super-Resolution_with_Cross_State-Space_Propagation_ICCV_2025_paper.html)
 - [Teeth Reconstruction and Performance Capture Using a Phone Camera](https://openaccess.thecvf.com/content/ICCV2025/html/Zheng_Teeth_Reconstruction_and_Performance_Capture_Using_a_Phone_Camera_ICCV_2025_paper.html)
@@ -176,6 +205,8 @@ Reconstruction & Image Enhancement
 ## 图像合成、生成与数据增强 · 4 篇
 
 Image Synthesis, Generation & Augmentation
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ICCV&topic=synthesis)
 
 - [FB-Diff: Fourier Basis-guided Diffusion for Temporal Interpolation of 4D Medical Imaging](https://openaccess.thecvf.com/content/ICCV2025/html/You_FB-Diff_Fourier_Basis-guided_Diffusion_for_Temporal_Interpolation_of_4D_Medical_ICCV_2025_paper.html)
 - [Medical World Model](https://openaccess.thecvf.com/content/ICCV2025/html/Yang_Medical_World_Model_ICCV_2025_paper.html)
@@ -190,6 +221,8 @@ Image Synthesis, Generation & Augmentation
 
 Mental Health & Psychiatry
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ICCV&topic=mental)
+
 - [Beyond Brain Decoding: Visual-Semantic Reconstructions to Mental Creation Extension Based on fMRI](https://openaccess.thecvf.com/content/ICCV2025/html/Jing_Beyond_Brain_Decoding_Visual-Semantic_Reconstructions_to_Mental_Creation_Extension_Based_ICCV_2025_paper.html)
 
 [↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#mental)
@@ -199,6 +232,8 @@ Mental Health & Psychiatry
 ## 脑解码、脑机接口与神经信号 · 3 篇
 
 Brain Decoding, BCI & Neural Signals
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ICCV&topic=neuro)
 
 - [EEGMirror: Leveraging EEG Data in the Wild via Montage-Agnostic Self-Supervision for EEG to Video Decoding](https://openaccess.thecvf.com/content/ICCV2025/html/Liu_EEGMirror_Leveraging_EEG_Data_in_the_Wild_via_Montage-Agnostic_Self-Supervision_ICCV_2025_paper.html)
 - [Exploring The Visual Feature Space for Multimodal Neural Decoding](https://openaccess.thecvf.com/content/ICCV2025/html/Xia_Exploring_The_Visual_Feature_Space_for_Multimodal_Neural_Decoding_ICCV_2025_paper.html)
@@ -211,6 +246,8 @@ Brain Decoding, BCI & Neural Signals
 ## 生理信号与可穿戴健康 · 4 篇
 
 Physiological Signals & Wearable Health
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ICCV&topic=signal)
 
 - [egoPPG: Heart Rate Estimation from Eye-Tracking Cameras in Egocentric Systems to Benefit Downstream Vision Tasks](https://openaccess.thecvf.com/content/ICCV2025/html/Braun_egoPPG_Heart_Rate_Estimation_from_Eye-Tracking_Cameras_in_Egocentric_Systems_ICCV_2025_paper.html)
 - [FusionPhys: A Flexible Framework for Fusing Complementary Sensing Modalities in Remote Physiological Measurement](https://openaccess.thecvf.com/content/ICCV2025/html/Ying_FusionPhys_A_Flexible_Framework_for_Fusing_Complementary_Sensing_Modalities_in_ICCV_2025_paper.html)
@@ -225,6 +262,8 @@ Physiological Signals & Wearable Health
 
 Surgery, Endoscopy & Interventional Robotics
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ICCV&topic=surgery)
+
 - [CoStoDet-DDPM: Collaborative Training of Stochastic and Deterministic Models Improves Surgical Workflow Anticipation and Recognition](https://openaccess.thecvf.com/content/ICCV2025/html/Yang_CoStoDet-DDPM_Collaborative_Training_of_Stochastic_and_Deterministic_Models_Improves_Surgical_ICCV_2025_paper.html)
 - [GaussianReg: Rapid 2D/3D Registration for Emergency Surgery via Explicit 3D Modeling with Gaussian Primitives](https://openaccess.thecvf.com/content/ICCV2025/html/Yu_GaussianReg_Rapid_2D3D_Registration_for_Emergency_Surgery_via_Explicit_3D_ICCV_2025_paper.html)
 - [MetaScope: Optics-Driven Neural Network for Ultra-Micro Metalens Endoscopy](https://openaccess.thecvf.com/content/ICCV2025/html/Li_MetaScope_Optics-Driven_Neural_Network_for_Ultra-Micro_Metalens_Endoscopy_ICCV_2025_paper.html)
@@ -238,6 +277,8 @@ Surgery, Endoscopy & Interventional Robotics
 
 Rehabilitation, Prosthetics & Assistive Technology
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ICCV&topic=rehab)
+
 - [ProGait: A Multi-Purpose Video Dataset and Benchmark for Transfemoral Prosthesis Users](https://openaccess.thecvf.com/content/ICCV2025/html/Yin_ProGait_A_Multi-Purpose_Video_Dataset_and_Benchmark_for_Transfemoral_Prosthesis_ICCV_2025_paper.html)
 
 [↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#rehab)
@@ -247,6 +288,8 @@ Rehabilitation, Prosthetics & Assistive Technology
 ## 基因组、组学与细胞生物学 · 4 篇
 
 Genomics, Omics & Cell Biology
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ICCV&topic=omics)
 
 - [ASCENT: Annotation-free Self-supervised Contrastive Embeddings for 3D Neuron Tracking in Fluorescence Microscopy](https://openaccess.thecvf.com/content/ICCV2025/html/Han_ASCENT_Annotation-free_Self-supervised_Contrastive_Embeddings_for_3D_Neuron_Tracking_in_ICCV_2025_paper.html)
 - [G2PDiffusion: Cross-Species Genotype-to-Phenotype Prediction via Evolutionary Diffusion](https://openaccess.thecvf.com/content/ICCV2025/html/Liu_G2PDiffusion_Cross-Species_Genotype-to-Phenotype_Prediction_via_Evolutionary_Diffusion_ICCV_2025_paper.html)
@@ -260,6 +303,8 @@ Genomics, Omics & Cell Biology
 ## 数据集与基准 · 1 篇
 
 Datasets & Benchmarks
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ICCV&topic=dataset)
 
 - [CT-ScanGaze: A Dataset and Baselines for 3D Volumetric Scanpath Modeling](https://openaccess.thecvf.com/content/ICCV2025/html/Pham_CT-ScanGaze_A_Dataset_and_Baselines_for_3D_Volumetric_Scanpath_Modeling_ICCV_2025_paper.html)
 

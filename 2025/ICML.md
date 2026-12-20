@@ -10,19 +10,32 @@ International Conference on Machine Learning
 
 ## 目录
 
-| 方向 | 主题与篇数 |
-| :--- | :--- |
-| 语言与基础模型 | [医学大模型与智能体 7](#llm) · [医学视觉语言模型 2](#vlm) · [临床与生物医学 NLP 2](#nlp) · [基础模型与表征学习 6](#foundation) |
-| 影像与诊断 | [分割 3](#segmentation) · [诊断与检测 3](#diagnosis) · [计算病理 3](#pathology) · [重建与增强 1](#reconstruction) · [图像生成 2](#synthesis) |
-| 临床与健康 | [电子病历与决策支持 3](#ehr) · [心理健康 2](#mental) · [公共卫生 2](#publichealth) |
-| 信号与机器人 | [脑机接口与神经信号 6](#neuro) · [生理信号与可穿戴设备 5](#signal) |
-| 生物医学 | [组学与细胞生物学 18](#omics) · [药物发现与治疗 11](#drug) |
+| 方向 | 分类 | 篇数 |
+| :--- | :--- | ---: |
+| 语言与基础模型 | [医学大模型与智能体](#llm) | 7 |
+|  | [医学视觉语言模型](#vlm) | 2 |
+|  | [临床与生物医学 NLP](#nlp) | 2 |
+|  | [基础模型与表征学习](#foundation) | 6 |
+| 影像与诊断 | [分割](#segmentation) | 3 |
+|  | [诊断与检测](#diagnosis) | 3 |
+|  | [计算病理](#pathology) | 3 |
+|  | [重建与增强](#reconstruction) | 1 |
+|  | [图像生成](#synthesis) | 2 |
+| 临床与健康 | [电子病历与决策支持](#ehr) | 3 |
+|  | [心理健康](#mental) | 2 |
+|  | [公共卫生](#publichealth) | 2 |
+| 信号与机器人 | [脑机接口与神经信号](#neuro) | 6 |
+|  | [生理信号与可穿戴设备](#signal) | 5 |
+| 生物医学 | [组学与细胞生物学](#omics) | 18 |
+|  | [药物发现与治疗](#drug) | 11 |
 
 <a id="llm"></a>
 
 ## 医学大语言模型、智能体与推理 · 7 篇
 
 Medical LLMs, Agents & Reasoning
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ICML&topic=llm)
 
 - [Evaluating LLMs Across Multi-Cognitive Levels: From Medical Knowledge Mastery to Scenario-Based Problem Solving](https://proceedings.mlr.press/v267/zhou25n.html)
 - [iDPA: Instance Decoupled Prompt Attention for Incremental Medical Object Detection](https://proceedings.mlr.press/v267/yi25b.html)
@@ -40,6 +53,8 @@ Medical LLMs, Agents & Reasoning
 
 Medical Vision-Language & Multimodal LLMs
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ICML&topic=vlm)
+
 - [HealthGPT: A Medical Large Vision-Language Model for Unifying Comprehension and Generation via Heterogeneous Knowledge Adaptation](https://proceedings.mlr.press/v267/lin25n.html)
 - [MMedPO: Aligning Medical Vision-Language Models with Clinical-Aware Multimodal Preference Optimization](https://proceedings.mlr.press/v267/zhu25v.html)
 
@@ -51,6 +66,8 @@ Medical Vision-Language & Multimodal LLMs
 
 Clinical & Biomedical NLP
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ICML&topic=nlp)
+
 - [Multimodal Medical Code Tokenizer](https://proceedings.mlr.press/v267/su25b.html)
 - [Towards the Efficient Inference by Incorporating Automated Computational Phenotypes under Covariate Shift](https://proceedings.mlr.press/v267/ying25a.html)
 
@@ -61,6 +78,8 @@ Clinical & Biomedical NLP
 ## 基础模型与多模态表征学习 · 6 篇
 
 Foundation Models & Multimodal Representation Learning
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ICML&topic=foundation)
 
 - [CLIMB: Data Foundations for Large Scale Multimodal Clinical Foundation Models](https://proceedings.mlr.press/v267/dai25b.html)
 - [Modalities Contribute Unequally: Enhancing Medical Multi-modal Learning through Adaptive Modality Token Re-balancing](https://proceedings.mlr.press/v267/peng25a.html)
@@ -77,6 +96,8 @@ Foundation Models & Multimodal Representation Learning
 
 Segmentation
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ICML&topic=segmentation)
+
 - [Distribution-aware Fairness Learning in Medical Image Segmentation From A Control-Theoretic Perspective](https://proceedings.mlr.press/v267/oh25c.html)
 - [GraphCL: Graph-based Clustering for Semi-Supervised Medical Image Segmentation](https://proceedings.mlr.press/v267/wang25cq.html)
 - [LangDAug: Langevin Data Augmentation for Multi-Source Domain Generalization in Medical Image Segmentation](https://proceedings.mlr.press/v267/tiwary25a.html)
@@ -88,6 +109,8 @@ Segmentation
 ## 诊断、检测与分类 · 3 篇
 
 Diagnosis, Detection & Classification
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ICML&topic=diagnosis)
 
 - ["Why Is There a Tumor?": Tell Me the Reason, Show Me the Evidence](https://proceedings.mlr.press/v267/ma25k.html)
 - [BoxLM: Unifying Structures and Semantics of Medical Concepts for Diagnosis Prediction in Healthcare](https://proceedings.mlr.press/v267/tan25e.html)
@@ -101,6 +124,8 @@ Diagnosis, Detection & Classification
 
 Computational Pathology
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ICML&topic=pathology)
+
 - [Distributed Parallel Gradient Stacking(DPGS): Solving Whole Slide Image Stacking Challenge in Multi-Instance Learning](https://proceedings.mlr.press/v267/wu25ae.html)
 - [L-Diffusion: Laplace Diffusion for Efficient Pathology Image Segmentation](https://proceedings.mlr.press/v267/li25ea.html)
 - [Scalable Generation of Spatial Transcriptomics from Histology Images via Whole-Slide Flow Matching](https://proceedings.mlr.press/v267/huang25t.html)
@@ -113,6 +138,8 @@ Computational Pathology
 
 Reconstruction & Image Enhancement
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ICML&topic=reconstruction)
+
 - [Efficient Noise Calculation in Deep Learning-based MRI Reconstructions](https://proceedings.mlr.press/v267/dalmaz25a.html)
 
 [↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#reconstruction)
@@ -122,6 +149,8 @@ Reconstruction & Image Enhancement
 ## 图像合成、生成与数据增强 · 2 篇
 
 Image Synthesis, Generation & Augmentation
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ICML&topic=synthesis)
 
 - [Breaking the Barrier of Hard Samples: A Data-Centric Approach to Synthetic Data for Medical Tasks](https://proceedings.mlr.press/v267/de-souza25a.html)
 - [Staged and Physics-Grounded Learning Framework with Hyperintensity Prior for Pre-Contrast MRI Synthesis](https://proceedings.mlr.press/v267/wang25cc.html)
@@ -133,6 +162,8 @@ Image Synthesis, Generation & Augmentation
 ## 电子病历、临床预测与决策支持 · 3 篇
 
 EHR, Clinical Prediction & Decision Support
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ICML&topic=ehr)
 
 - [Doubly Robust Conformalized Survival Analysis with Right-Censored Data](https://proceedings.mlr.press/v267/sesia25a.html)
 - [Gradient-based Explanations for Deep Learning Survival Models](https://proceedings.mlr.press/v267/langbein25a.html)
@@ -146,6 +177,8 @@ EHR, Clinical Prediction & Decision Support
 
 Mental Health & Psychiatry
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ICML&topic=mental)
+
 - [NeuroTree: Hierarchical Functional Brain Pathway Decoding for Mental Health Disorders](https://proceedings.mlr.press/v267/ding25c.html)
 - [Position: Beyond Assistance – Reimagining LLMs as Ethical and Adaptive Co-Creators in Mental Health Care](https://proceedings.mlr.press/v267/badawi25a.html)
 
@@ -157,6 +190,8 @@ Mental Health & Psychiatry
 
 Public Health & Epidemiology
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ICML&topic=publichealth)
+
 - [EARTH: Epidemiology-Aware Neural ODE with Continuous Disease Transmission Graph](https://proceedings.mlr.press/v267/wan25b.html)
 - [Learn to Vaccinate: Combining Structure Learning and Effective Vaccination for Epidemic and Outbreak Control](https://proceedings.mlr.press/v267/elahi25a.html)
 
@@ -167,6 +202,8 @@ Public Health & Epidemiology
 ## 脑解码、脑机接口与神经信号 · 6 篇
 
 Brain Decoding, BCI & Neural Signals
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ICML&topic=neuro)
 
 - [Do We Really Need Message Passing in Brain Network Modeling?](https://proceedings.mlr.press/v267/yang25r.html)
 - [EEG-Language Pretraining for Highly Label-Efficient Clinical Phenotyping](https://proceedings.mlr.press/v267/gijsen25a.html)
@@ -183,6 +220,8 @@ Brain Decoding, BCI & Neural Signals
 
 Physiological Signals & Wearable Health
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ICML&topic=signal)
+
 - [Beyond Sensor Data: Foundation Models of Behavioral Data from Wearables Improve Health Predictions](https://proceedings.mlr.press/v267/erturk25a.html)
 - [Boosting Masked ECG-Text Auto-Encoders as Discriminative Learners](https://proceedings.mlr.press/v267/pham-hung25a.html)
 - [Efficient Personalized Adaptation for Physiological Signal Foundation Model](https://proceedings.mlr.press/v267/wu25ah.html)
@@ -196,6 +235,8 @@ Physiological Signals & Wearable Health
 ## 基因组、组学与细胞生物学 · 18 篇
 
 Genomics, Omics & Cell Biology
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ICML&topic=omics)
 
 - [A Cross Modal Knowledge Distillation & Data Augmentation Recipe for Improving Transcriptomics Representations through Morphological Features](https://proceedings.mlr.press/v267/bendidi25a.html)
 - [BAnG: Bidirectional Anchored Generation for Conditional RNA Design](https://proceedings.mlr.press/v267/klypa25a.html)
@@ -223,6 +264,8 @@ Genomics, Omics & Cell Biology
 ## 药物发现、治疗与治疗规划 · 11 篇
 
 Drug Discovery, Therapeutics & Treatment Planning
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ICML&topic=drug)
 
 - [ADIOS: Antibody Development via Opponent Shaping](https://proceedings.mlr.press/v267/towers25a.html)
 - [AffinityFlow: Guided Flows for Antibody Affinity Maturation](https://proceedings.mlr.press/v267/chen25y.html)

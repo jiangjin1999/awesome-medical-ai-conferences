@@ -10,19 +10,28 @@ IEEE International Conference on Robotics and Automation
 
 ## 目录
 
-| 方向 | 主题与篇数 |
-| :--- | :--- |
-| 影像与诊断 | [分割 1](#segmentation) · [诊断与检测 2](#diagnosis) · [配准 1](#registration) · [形状建模与数字孪生 1](#shape) |
-| 临床与健康 | [心理健康 1](#mental) |
-| 信号与机器人 | [脑机接口与神经信号 2](#neuro) · [生理信号与可穿戴设备 3](#signal) · [手术与介入机器人 42](#surgery) · [康复与辅助技术 23](#rehab) |
-| 生物医学 | [组学与细胞生物学 1](#omics) |
-| 通用方法 | [可信与鲁棒 AI 1](#trust) · [其他 1](#other) |
+| 方向 | 分类 | 篇数 |
+| :--- | :--- | ---: |
+| 影像与诊断 | [分割](#segmentation) | 1 |
+|  | [诊断与检测](#diagnosis) | 2 |
+|  | [配准](#registration) | 1 |
+|  | [形状建模与数字孪生](#shape) | 1 |
+| 临床与健康 | [心理健康](#mental) | 1 |
+| 信号与机器人 | [脑机接口与神经信号](#neuro) | 2 |
+|  | [生理信号与可穿戴设备](#signal) | 3 |
+|  | [手术与介入机器人](#surgery) | 42 |
+|  | [康复与辅助技术](#rehab) | 23 |
+| 生物医学 | [组学与细胞生物学](#omics) | 1 |
+| 通用方法 | [可信与鲁棒 AI](#trust) | 1 |
+|  | [其他](#other) | 1 |
 
 <a id="segmentation"></a>
 
 ## 分割 · 1 篇
 
 Segmentation
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ICRA&topic=segmentation)
 
 - [CTS: A Consistency-Based Medical Image Segmentation Model](https://doi.org/10.1109/icra55743.2025.11128236)
 
@@ -33,6 +42,8 @@ Segmentation
 ## 诊断、检测与分类 · 2 篇
 
 Diagnosis, Detection & Classification
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ICRA&topic=diagnosis)
 
 - [Force Myography Based Torque Estimation in Human Knee and Ankle Joints](https://doi.org/10.1109/icra55743.2025.11128774)
 - [Improving Probe Localization for Freehand 3D Ultrasound Using Lightweight Cameras](https://doi.org/10.1109/icra55743.2025.11128230)
@@ -45,6 +56,8 @@ Diagnosis, Detection & Classification
 
 Registration
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ICRA&topic=registration)
+
 - [Robust and Accurate Multi-View 2D/3D Image Registration with Differentiable X-Ray Rendering and Dual Cross-View Constraints](https://doi.org/10.1109/icra55743.2025.11128375)
 
 [↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#registration)
@@ -54,6 +67,8 @@ Registration
 ## 形状建模、图谱与数字孪生 · 1 篇
 
 Shape Modeling, Atlases & Digital Twins
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ICRA&topic=shape)
 
 - [Ultrasound-Guided Robotic Blood Drawing and In Vivo Studies on Submillimetre Vessels of Rats](https://doi.org/10.1109/icra55743.2025.11128596)
 
@@ -65,6 +80,8 @@ Shape Modeling, Atlases & Digital Twins
 
 Mental Health & Psychiatry
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ICRA&topic=mental)
+
 - [A Reinforcement Learning-Based Social Robot for Personalized Learning in Children with Autism](https://doi.org/10.1109/icra55743.2025.11127369)
 
 [↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#mental)
@@ -74,6 +91,8 @@ Mental Health & Psychiatry
 ## 脑解码、脑机接口与神经信号 · 2 篇
 
 Brain Decoding, BCI & Neural Signals
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ICRA&topic=neuro)
 
 - [An EEG Conformer Model for Error Feedback During Human-Robot Interaction](https://doi.org/10.1109/icra55743.2025.11127307)
 - [Plug-and-Play Multi-Domain Fusion Adaptation for Cross-Subject EEG-Based Motor Imagery Classification](https://doi.org/10.1109/icra55743.2025.11128281)
@@ -86,6 +105,8 @@ Brain Decoding, BCI & Neural Signals
 
 Physiological Signals & Wearable Health
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ICRA&topic=signal)
+
 - [AeroSafe: Mobile Indoor Air Purification Using Aerosol Residence Time Analysis and Robotic Cough Emulator Testbed](https://doi.org/10.1109/icra55743.2025.11128600)
 - [Anti-Sensing: Defense Against Unauthorized Radar-Based Human Vital Sign Sensing with Physically Realizable Wearable Oscillators](https://doi.org/10.1109/icra55743.2025.11127941)
 - [Using Physiological Measures, Gaze, and Facial Expressions to Model Human Trust in a Robot Partner](https://doi.org/10.1109/icra55743.2025.11127472)
@@ -97,6 +118,8 @@ Physiological Signals & Wearable Health
 ## 手术、内镜与介入机器人 · 42 篇
 
 Surgery, Endoscopy & Interventional Robotics
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ICRA&topic=surgery)
 
 - [A System for Endoscopic Submucosal Dissection Featuring Concentric Push-Pull Manipulators](https://doi.org/10.1109/icra55743.2025.11127293)
 - [Advancing Dense Endoscopic Reconstruction with Gaussian Splatting-Driven Surface Normal-Aware Tracking and Mapping](https://doi.org/10.1109/icra55743.2025.11128637)
@@ -149,6 +172,8 @@ Surgery, Endoscopy & Interventional Robotics
 
 Rehabilitation, Prosthetics & Assistive Technology
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ICRA&topic=rehab)
+
 - [A Human-in-the-Loop Simulation Framework for Evaluating Control Strategies in Gait Assistive Robots](https://doi.org/10.1109/icra55743.2025.11127863)
 - [Accurately Modeling the Output Torque and Stiffness of Ankle-Foot Orthoses with a Compliant Linkage Model](https://doi.org/10.1109/icra55743.2025.11128177)
 - [Adaptive Ankle-Foot Prosthesis with Passive Agonist-Antagonist Design](https://doi.org/10.1109/icra55743.2025.11127721)
@@ -181,6 +206,8 @@ Rehabilitation, Prosthetics & Assistive Technology
 
 Genomics, Omics & Cell Biology
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ICRA&topic=omics)
+
 - [Automated Video Object Detection of Motile Cells Under Microscopy](https://doi.org/10.1109/icra55743.2025.11128014)
 
 [↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#omics)
@@ -191,6 +218,8 @@ Genomics, Omics & Cell Biology
 
 Trustworthy & Robust AI: Fairness, Privacy, Generalization & Explainability
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ICRA&topic=trust)
+
 - [Bat-VUFN: Bat-Inspired Visual-and-Ultrasound Fusion Network for Robust Perception in Adverse Conditions](https://doi.org/10.1109/icra55743.2025.11128308)
 
 [↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#trust)
@@ -200,6 +229,8 @@ Trustworthy & Robust AI: Fairness, Privacy, Generalization & Explainability
 ## 其他 · 1 篇
 
 Others
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ICRA&topic=other)
 
 - [Introducing Collaborative Robots as a First Step Towards Autonomous Reprocessing of Medical Equipment](https://doi.org/10.1109/icra55743.2025.11127893)
 

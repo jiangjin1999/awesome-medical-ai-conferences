@@ -6,11 +6,12 @@ import unittest
 from collections import Counter
 from pathlib import Path
 from unittest.mock import patch
+from urllib.parse import parse_qs, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
 import build
-from render import safe_json
+from render import SITE, safe_json
 
 
 class CatalogTests(unittest.TestCase):
@@ -54,6 +55,32 @@ class CatalogTests(unittest.TestCase):
         records = json.loads(html.split('id="papers">')[1].split('</script>')[0])
         self.assertEqual(records, [[r[field] for field in build.FIELDS] for r in self.rows])
         self.assertNotIn('<', safe_json('</script>'))
+
+    def test_directory_filters(self):
+        readme = (ROOT / 'README.md').read_text(encoding='utf-8')
+        expected = Counter((r['year'], r['conference'], r['category']) for r in self.rows)
+        links = re.findall(r'\]\((https://[^)]+)\) \| ([\d,]+) \|', readme)
+        found = {}
+        for url, count in links:
+            if not url.startswith(SITE):
+                continue
+            query = parse_qs(urlsplit(url).query)
+            key = int(query['year'][0]), query['venue'][0], query['topic'][0]
+            self.assertNotIn(key, found)
+            found[key] = int(count.replace(',', ''))
+        self.assertEqual(dict(expected), found)
+        self.assertLess(len(readme.encode()), 500 * 1024)
+
+    def test_notes_follow_paper_urls(self):
+        html = (ROOT / 'docs/index.html').read_text(encoding='utf-8')
+        notes = json.loads(html.split('id="notes">')[1].split('</script>')[0])
+        source = (ROOT / 'data/notes.jsonl').read_text(encoding='utf-8')
+        by_url = {n['url']: n for n in map(json.loads, source.splitlines())}
+        self.assertEqual(len(notes), len(self.rows))
+        for row, note in zip(self.rows, notes):
+            record = by_url.get(row['url'])
+            expected = [record[k] for k in ('summary', 'basis', 'datasets', 'data')] if record else None
+            self.assertEqual(note, expected)
 
     def test_local_links(self):
         files = [file for folder in [ROOT, ROOT / 'docs', *(ROOT / str(y) for y in build.YEARS)]

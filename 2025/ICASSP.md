@@ -10,20 +10,40 @@ IEEE International Conference on Acoustics, Speech and Signal Processing
 
 ## 目录
 
-| 方向 | 主题与篇数 |
-| :--- | :--- |
-| 语言与基础模型 | [医学大模型与智能体 6](#llm) · [医学视觉语言模型 2](#vlm) · [医学报告生成 3](#report) · [临床与生物医学 NLP 12](#nlp) · [基础模型与表征学习 9](#foundation) |
-| 影像与诊断 | [分割 71](#segmentation) · [诊断与检测 19](#diagnosis) · [计算病理 18](#pathology) · [重建与增强 16](#reconstruction) · [图像生成 7](#synthesis) · [配准 2](#registration) · [形状建模与数字孪生 2](#shape) |
-| 临床与健康 | [电子病历与决策支持 4](#ehr) · [心理健康 18](#mental) · [公共卫生 3](#publichealth) · [健康交互设计 2](#hci) |
-| 信号与机器人 | [脑机接口与神经信号 61](#neuro) · [生理信号与可穿戴设备 57](#signal) · [手术与介入机器人 11](#surgery) · [康复与辅助技术 11](#rehab) |
-| 生物医学 | [组学与细胞生物学 7](#omics) · [药物发现与治疗 4](#drug) |
-| 通用方法 | [可信与鲁棒 AI 13](#trust) · [数据集与基准 3](#dataset) |
+| 方向 | 分类 | 篇数 |
+| :--- | :--- | ---: |
+| 语言与基础模型 | [医学大模型与智能体](#llm) | 6 |
+|  | [医学视觉语言模型](#vlm) | 2 |
+|  | [医学报告生成](#report) | 3 |
+|  | [临床与生物医学 NLP](#nlp) | 12 |
+|  | [基础模型与表征学习](#foundation) | 9 |
+| 影像与诊断 | [分割](#segmentation) | 71 |
+|  | [诊断与检测](#diagnosis) | 19 |
+|  | [计算病理](#pathology) | 18 |
+|  | [重建与增强](#reconstruction) | 16 |
+|  | [图像生成](#synthesis) | 7 |
+|  | [配准](#registration) | 2 |
+|  | [形状建模与数字孪生](#shape) | 2 |
+| 临床与健康 | [电子病历与决策支持](#ehr) | 4 |
+|  | [心理健康](#mental) | 18 |
+|  | [公共卫生](#publichealth) | 3 |
+|  | [健康交互设计](#hci) | 2 |
+| 信号与机器人 | [脑机接口与神经信号](#neuro) | 61 |
+|  | [生理信号与可穿戴设备](#signal) | 57 |
+|  | [手术与介入机器人](#surgery) | 11 |
+|  | [康复与辅助技术](#rehab) | 11 |
+| 生物医学 | [组学与细胞生物学](#omics) | 7 |
+|  | [药物发现与治疗](#drug) | 4 |
+| 通用方法 | [可信与鲁棒 AI](#trust) | 13 |
+|  | [数据集与基准](#dataset) | 3 |
 
 <a id="llm"></a>
 
 ## 医学大语言模型、智能体与推理 · 6 篇
 
 Medical LLMs, Agents & Reasoning
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ICASSP&topic=llm)
 
 - [A Self-Evolving Framework for Multi-Agent Medical Consultation Based on Large Language Models](https://doi.org/10.1109/icassp49660.2025.10889517)
 - [Early Dementia Detection Using Multiple Spontaneous Speech Prompts: The PROCESS Challenge](https://doi.org/10.1109/icassp49660.2025.10889017)
@@ -40,6 +60,8 @@ Medical LLMs, Agents & Reasoning
 
 Medical Vision-Language & Multimodal LLMs
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ICASSP&topic=vlm)
+
 - [Enhancing 3D Medical Image Understanding with 2D Multimodal Large Language Models](https://doi.org/10.1109/icassp49660.2025.10889731)
 - [GCS-M3VLT: Guided Context Self-Attention based Multi-modal Medical Vision Language Transformer for Retinal Image Captioning](https://doi.org/10.1109/icassp49660.2025.10890310)
 
@@ -50,6 +72,8 @@ Medical Vision-Language & Multimodal LLMs
 ## 医学报告生成 · 3 篇
 
 Medical Report Generation
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ICASSP&topic=report)
 
 - [A Novel Single Continuous Shot Multiple Lesions Endoscopy Report Generation](https://doi.org/10.1109/icassp49660.2025.10888634)
 - [CoMT: Chain-of-Medical-Thought Reduces Hallucination in Medical Report Generation](https://doi.org/10.1109/icassp49660.2025.10887699)
@@ -62,6 +86,8 @@ Medical Report Generation
 ## 临床与生物医学自然语言处理 · 12 篇
 
 Clinical & Biomedical NLP
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ICASSP&topic=nlp)
 
 - [A Multi-Stage Feature Pipeline on Timestamped Speech Transcriptions for Dementia Assessment](https://doi.org/10.1109/icassp49660.2025.10889023)
 - [Automated Extraction of Spatio-Semantic Graphs for Identifying Cognitive Impairment](https://doi.org/10.1109/icassp49660.2025.10890726)
@@ -84,6 +110,8 @@ Clinical & Biomedical NLP
 
 Foundation Models & Multimodal Representation Learning
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ICASSP&topic=foundation)
+
 - [BCS-Net: Multi-Task Breast Cancer Screening Network Enhanced by Multi-Modality Attention](https://doi.org/10.1109/icassp49660.2025.10888652)
 - [Continual Self-supervised Learning Considering Medical Domain Knowledge in Chest CT Images](https://doi.org/10.1109/icassp49660.2025.10889714)
 - [FusionClassNet: A Multi-Scale Feature Fusion Network with Contrastive Loss-Driven Classification for Enhanced Lung Tumor Image Representations](https://doi.org/10.1109/icassp49660.2025.10889553)
@@ -101,6 +129,8 @@ Foundation Models & Multimodal Representation Learning
 ## 分割 · 71 篇
 
 Segmentation
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ICASSP&topic=segmentation)
 
 - [A Clinical Knowledge-Driven Fine-Tuning Strategy for Applying Foundation Model to Fully Automatic Acute Ischemic Stroke Lesion Segmentation on Non-Contrast CT Scans](https://doi.org/10.1109/icassp49660.2025.10890485)
 - [A Fuzzy C-Means Clustering Algorithm for Real Medical Image Segmentation](https://doi.org/10.1109/icassp49660.2025.10890136)
@@ -182,6 +212,8 @@ Segmentation
 
 Diagnosis, Detection & Classification
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ICASSP&topic=diagnosis)
+
 - [Advancing Paired Image-Mask Synthesis for Automated Nanoparticle Phenotyping](https://doi.org/10.1109/icassp49660.2025.10890401)
 - [ARIG-GCN: Anatomical Relationship and Isomorphic Graph Approximation Guided Graph Convolutional Network for Automated ASPECTS Scoring on Non-Contrast CT](https://doi.org/10.1109/icassp49660.2025.10890564)
 - [CT Image Prediction Of PD-1 Gastric Cancer Patients Based On The PLSG Framework](https://doi.org/10.1109/icassp49660.2025.10888458)
@@ -210,6 +242,8 @@ Diagnosis, Detection & Classification
 
 Computational Pathology
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ICASSP&topic=pathology)
+
 - [2.5D Top-K Ranked Multiple Instance Learning to Classify NSCLC PD-L1 Status on CT Images](https://doi.org/10.1109/icassp49660.2025.10888782)
 - [A Deformable-Based Source-Free Unsupervised Domain Adaptation Method for Cervical Cell Detection](https://doi.org/10.1109/icassp49660.2025.10888342)
 - [Automatic Numbering and Pathological Recognition of Pediatric Teeth Using CNN and Attention Mechanisms](https://doi.org/10.1109/icassp49660.2025.10890630)
@@ -237,6 +271,8 @@ Computational Pathology
 
 Reconstruction & Image Enhancement
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ICASSP&topic=reconstruction)
+
 - [An Efficient Residual-based Low-dose PET Reconstruction with Spatial-Frequency Integration](https://doi.org/10.1109/icassp49660.2025.10889863)
 - [Carver: Learning to Reconstruct Right Ventricle from Sparse Multi-View 2D Echocardiograms](https://doi.org/10.1109/icassp49660.2025.10889543)
 - [CAW-CL: Cascaded Adaptive Weighted Contrastive Learning for Unsupervised Ultrasound Plane-Wave Image Reconstruction](https://doi.org/10.1109/icassp49660.2025.10888135)
@@ -262,6 +298,8 @@ Reconstruction & Image Enhancement
 
 Image Synthesis, Generation & Augmentation
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ICASSP&topic=synthesis)
+
 - [A Counterfactual Ultrasound Anti-Interference Self-Supervised Network for B-mode Ultrasound Tongue Extraction](https://doi.org/10.1109/icassp49660.2025.10888021)
 - [AAD-DCE: An Aggregated Multimodal Attention Mechanism for Early and Late Dynamic Contrast Enhanced Prostate MRI Synthesis](https://doi.org/10.1109/icassp49660.2025.10887860)
 - [BDGAN: Boundary and Diversity-aware Generative Adversarial Network for Imbalanced Medical Image Augmentation](https://doi.org/10.1109/icassp49660.2025.10888542)
@@ -278,6 +316,8 @@ Image Synthesis, Generation & Augmentation
 
 Registration
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ICASSP&topic=registration)
+
 - [Deep Metamorphic Registration for Tumor-Affected Medical Image Alignment](https://doi.org/10.1109/icassp49660.2025.10890649)
 - [RWKVMatch: Vision RWKV-based Multi-scale Feature Matching Network for Unsupervised Deformable Medical Image Registration](https://doi.org/10.1109/icassp49660.2025.10888484)
 
@@ -289,6 +329,8 @@ Registration
 
 Shape Modeling, Atlases & Digital Twins
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ICASSP&topic=shape)
+
 - [MA-Det: A Discriminative Morphology-Aware Detector for Cervical Lesion Cell Clumps](https://doi.org/10.1109/icassp49660.2025.10889791)
 - [Revolutionizing Disease Diagnosis with simultaneous functional PET/MR and Deeply Integrated Brain Metabolic, Hemodynamic, and Perfusion Networks](https://doi.org/10.1109/icassp49660.2025.10889367)
 
@@ -299,6 +341,8 @@ Shape Modeling, Atlases & Digital Twins
 ## 电子病历、临床预测与决策支持 · 4 篇
 
 EHR, Clinical Prediction & Decision Support
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ICASSP&topic=ehr)
 
 - [CardioRiskNet: Attention-based CVAE-enabled GCN for Risk Prediction in STEMI](https://doi.org/10.1109/icassp49660.2025.10890505)
 - [CLHi-MTS: A Contrastive Learning-Based Hierarchical Framework for Masked Medical Time-Series Modeling](https://doi.org/10.1109/icassp49660.2025.10890624)
@@ -312,6 +356,8 @@ EHR, Clinical Prediction & Decision Support
 ## 心理健康与精神疾病 · 18 篇
 
 Mental Health & Psychiatry
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ICASSP&topic=mental)
 
 - [A Domain Adversarial Learning Framework for Major Depression Disorder Diagnosis](https://doi.org/10.1109/icassp49660.2025.10890636)
 - [A Frequency-aware Augmentation Network for Mental Disorders Assessment from Audio](https://doi.org/10.1109/icassp49660.2025.10889188)
@@ -340,6 +386,8 @@ Mental Health & Psychiatry
 
 Public Health & Epidemiology
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ICASSP&topic=publichealth)
+
 - [A CT-based Prediction System for Determining Respiratory Support Level in COVID-19 Patients](https://doi.org/10.1109/icassp49660.2025.10890875)
 - [Dual-Population Watermark Vaccine: Efficient and Imperceptible Adversarial Attack for Watermarked Image Protection](https://doi.org/10.1109/icassp49660.2025.10890666)
 - [Hierarchical Bayesian Estimation of COVID-19 Reproduction Number](https://doi.org/10.1109/icassp49660.2025.10889999)
@@ -352,6 +400,8 @@ Public Health & Epidemiology
 
 Human-Centered Health & Interaction Design
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ICASSP&topic=hci)
+
 - [Security-Enhanced Data Transmission Scheme for IoT-Based Healthcare in Remote Areas](https://doi.org/10.1109/icassp49660.2025.10889850)
 - [Towards Precision Characterization of Communication Disorders using Models of Perceived Pragmatic Similarity](https://doi.org/10.1109/icassp49660.2025.10890858)
 
@@ -362,6 +412,8 @@ Human-Centered Health & Interaction Design
 ## 脑解码、脑机接口与神经信号 · 61 篇
 
 Brain Decoding, BCI & Neural Signals
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ICASSP&topic=neuro)
 
 - [A Novel Multimodal Method for Decoding Speech Perception from Brain Activities](https://doi.org/10.1109/icassp49660.2025.10889637)
 - [A Novel Self-Supervised Contrastive Learning Framework for Masked EEG Motor Imagery Modeling](https://doi.org/10.1109/icassp49660.2025.10888531)
@@ -433,6 +485,8 @@ Brain Decoding, BCI & Neural Signals
 
 Physiological Signals & Wearable Health
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ICASSP&topic=signal)
+
 - [A Multi-modal Approach to Dysarthria Detection and Severity Assessment Using Speech and Text Information](https://doi.org/10.1109/icassp49660.2025.10889515)
 - [A Multi-scenario Attention-based Generative Model for Personalized Blood Pressure Time Series Forecasting](https://doi.org/10.1109/icassp49660.2025.10889293)
 - [A Multi-Wavelength Optical Sensing Framework for Calibration-Free Wearable Blood Pressure Monitoring](https://doi.org/10.1109/icassp49660.2025.10890529)
@@ -499,6 +553,8 @@ Physiological Signals & Wearable Health
 
 Surgery, Endoscopy & Interventional Robotics
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ICASSP&topic=surgery)
+
 - [DACAT: Dual-stream Adaptive Clip-aware Time Modeling for Robust Online Surgical Phase Recognition](https://doi.org/10.1109/icassp49660.2025.10890444)
 - [DirichNet Model for Detection of TMS-Induced Speech Errors in Patients Undergoing Epilepsy Surgery](https://doi.org/10.1109/icassp49660.2025.10890566)
 - [ECSNN: Spiking Neural Networks for Efficient Exposure Correction in Endoscopy Imaging](https://doi.org/10.1109/icassp49660.2025.10888020)
@@ -518,6 +574,8 @@ Surgery, Endoscopy & Interventional Robotics
 ## 康复、假肢与辅助技术 · 11 篇
 
 Rehabilitation, Prosthetics & Assistive Technology
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ICASSP&topic=rehab)
 
 - [Adversarial Learning For End-To-End Cochlear Speech Denoising Using Lightweight Deep Learning Models](https://doi.org/10.1109/icassp49660.2025.10889865)
 - [Audiogram-Informed End-to-End Noise Reduction and Wide Dynamic Range Compression for Hearing Aids](https://doi.org/10.1109/icassp49660.2025.10889182)
@@ -539,6 +597,8 @@ Rehabilitation, Prosthetics & Assistive Technology
 
 Genomics, Omics & Cell Biology
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ICASSP&topic=omics)
+
 - [Adaptive Lossless Compression for Genomics Data by Multiple (s, k)-mer Encoding and XLSTM](https://doi.org/10.1109/icassp49660.2025.10887721)
 - [Deep Unfolded Approximate Message Passing for Quantitative Acoustic Microscopy Image Reconstruction](https://doi.org/10.1109/icassp49660.2025.10889680)
 - [DiffKillR: Killing and Recreating Diffeomorphisms for Cell Annotation in Dense Microscopy Images](https://doi.org/10.1109/icassp49660.2025.10888526)
@@ -555,6 +615,8 @@ Genomics, Omics & Cell Biology
 
 Drug Discovery, Therapeutics & Treatment Planning
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ICASSP&topic=drug)
+
 - [DapPep: Domain Adaptive Peptide-agnostic Learning for Universal T-cell Receptor-antigen Binding Affinity Prediction](https://doi.org/10.1109/icassp49660.2025.10888436)
 - [MuRL-DTI: A Multimodal Feature Fusion Reinforcement Learning Approach for Cold Start in Drug-Target Interactions](https://doi.org/10.1109/icassp49660.2025.10888048)
 - [Non-Pharmacological Interventions: A Virtual Training Framework for Fine Motor Learning](https://doi.org/10.1109/icassp49660.2025.10890128)
@@ -567,6 +629,8 @@ Drug Discovery, Therapeutics & Treatment Planning
 ## 可信与鲁棒AI：公平、隐私、泛化与可解释 · 13 篇
 
 Trustworthy & Robust AI: Fairness, Privacy, Generalization & Explainability
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ICASSP&topic=trust)
 
 - [AIDC: Benchmark for Analytical Learning in Incremental Disease Classification](https://doi.org/10.1109/icassp49660.2025.10890364)
 - [Automatic Geometric Quantification and Rupture Risk Evaluation of 3D Intracranial Aneurysms](https://doi.org/10.1109/icassp49660.2025.10888305)
@@ -589,6 +653,8 @@ Trustworthy & Robust AI: Fairness, Privacy, Generalization & Explainability
 ## 数据集与基准 · 3 篇
 
 Datasets & Benchmarks
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ICASSP&topic=dataset)
 
 - [MedFocusCLIP: Improving few shot classification in medical datasets using pixel wise attention](https://doi.org/10.1109/icassp49660.2025.10889617)
 - [MSTBI: Head CT Detection and Prognostic Assessment of Traumatic Brain Injury Dataset](https://doi.org/10.1109/icassp49660.2025.10888247)

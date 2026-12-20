@@ -10,20 +10,38 @@ Conference on Neural Information Processing Systems
 
 ## 目录
 
-| 方向 | 主题与篇数 |
-| :--- | :--- |
-| 语言与基础模型 | [医学大模型与智能体 14](#llm) · [医学视觉语言模型 10](#vlm) · [医学报告生成 2](#report) · [临床与生物医学 NLP 2](#nlp) · [基础模型与表征学习 4](#foundation) |
-| 影像与诊断 | [分割 10](#segmentation) · [诊断与检测 10](#diagnosis) · [计算病理 18](#pathology) · [重建与增强 7](#reconstruction) · [图像生成 5](#synthesis) · [形状建模与数字孪生 1](#shape) |
-| 临床与健康 | [电子病历与决策支持 12](#ehr) · [心理健康 2](#mental) · [公共卫生 2](#publichealth) · [健康交互设计 1](#hci) |
-| 信号与机器人 | [脑机接口与神经信号 31](#neuro) · [生理信号与可穿戴设备 9](#signal) · [手术与介入机器人 5](#surgery) |
-| 生物医学 | [组学与细胞生物学 29](#omics) · [药物发现与治疗 18](#drug) |
-| 通用方法 | [可信与鲁棒 AI 7](#trust) · [数据集与基准 2](#dataset) |
+| 方向 | 分类 | 篇数 |
+| :--- | :--- | ---: |
+| 语言与基础模型 | [医学大模型与智能体](#llm) | 14 |
+|  | [医学视觉语言模型](#vlm) | 10 |
+|  | [医学报告生成](#report) | 2 |
+|  | [临床与生物医学 NLP](#nlp) | 2 |
+|  | [基础模型与表征学习](#foundation) | 4 |
+| 影像与诊断 | [分割](#segmentation) | 10 |
+|  | [诊断与检测](#diagnosis) | 10 |
+|  | [计算病理](#pathology) | 18 |
+|  | [重建与增强](#reconstruction) | 7 |
+|  | [图像生成](#synthesis) | 5 |
+|  | [形状建模与数字孪生](#shape) | 1 |
+| 临床与健康 | [电子病历与决策支持](#ehr) | 12 |
+|  | [心理健康](#mental) | 2 |
+|  | [公共卫生](#publichealth) | 2 |
+|  | [健康交互设计](#hci) | 1 |
+| 信号与机器人 | [脑机接口与神经信号](#neuro) | 31 |
+|  | [生理信号与可穿戴设备](#signal) | 9 |
+|  | [手术与介入机器人](#surgery) | 5 |
+| 生物医学 | [组学与细胞生物学](#omics) | 29 |
+|  | [药物发现与治疗](#drug) | 18 |
+| 通用方法 | [可信与鲁棒 AI](#trust) | 7 |
+|  | [数据集与基准](#dataset) | 2 |
 
 <a id="llm"></a>
 
 ## 医学大语言模型、智能体与推理 · 14 篇
 
 Medical LLMs, Agents & Reasoning
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=NeurIPS&topic=llm)
 
 - [CARES: Comprehensive Evaluation of Safety and Adversarial Robustness in Medical LLMs](https://papers.nips.cc/paper_files/paper/2025/hash/1ca47465a87b8e125d9076b2e6ac6c96-Abstract-Datasets_and_Benchmarks_Track.html) `Datasets & Benchmarks`
 - [CGBench: Benchmarking Language Model Scientific Reasoning for Clinical Genetics Research](https://papers.nips.cc/paper_files/paper/2025/hash/19138f8392f7863f483e90e1c2819fc9-Abstract-Datasets_and_Benchmarks_Track.html) `Datasets & Benchmarks`
@@ -48,6 +66,8 @@ Medical LLMs, Agents & Reasoning
 
 Medical Vision-Language & Multimodal LLMs
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=NeurIPS&topic=vlm)
+
 - [3D-RAD: A Comprehensive 3D Radiology Med-VQA Dataset with Multi-Temporal Analysis and Diverse Diagnostic Tasks](https://papers.nips.cc/paper_files/paper/2025/hash/f8250afec8305ed4a6b27ae405507442-Abstract-Datasets_and_Benchmarks_Track.html) `Datasets & Benchmarks`
 - [AOR: Anatomical Ontology-Guided Reasoning for Medical Large Multimodal Model in Chest X-Ray Interpretation](https://papers.nips.cc/paper_files/paper/2025/hash/1bd9b52bef7bdf59c6382eace3510b56-Abstract-Conference.html)
 - [Better Tokens for Better 3D: Advancing Vision-Language Modeling in 3D Medical Imaging](https://papers.nips.cc/paper_files/paper/2025/hash/c4861cc81b768dc36a676fceed8f7672-Abstract-Conference.html)
@@ -67,6 +87,8 @@ Medical Vision-Language & Multimodal LLMs
 
 Medical Report Generation
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=NeurIPS&topic=report)
+
 - [CURV: Coherent Uncertainty-Aware Reasoning in Vision-Language Models for X-Ray Report Generation](https://papers.nips.cc/paper_files/paper/2025/hash/86a99b74adac7c77998902371f53850d-Abstract-Conference.html)
 - [Toward a Vision-Language Foundation Model for Medical Data: Multimodal Dataset and Benchmarks for Vietnamese PET/CT Report Generation](https://papers.nips.cc/paper_files/paper/2025/hash/a9f5ebadfbf7b6b10d685c385713b35a-Abstract-Datasets_and_Benchmarks_Track.html) `Datasets & Benchmarks`
 
@@ -78,6 +100,8 @@ Medical Report Generation
 
 Clinical & Biomedical NLP
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=NeurIPS&topic=nlp)
+
 - [DQVis Dataset: Natural Language to Biomedical Visualization](https://papers.nips.cc/paper_files/paper/2025/hash/54b50a954e7e46fef6fa33f7dd83e7ec-Abstract-Datasets_and_Benchmarks_Track.html) `Datasets & Benchmarks`
 - [MedicalNarratives: Connecting Medical Vision and Language with Localized Narratives](https://papers.nips.cc/paper_files/paper/2025/hash/c12e460cd8f8ae39f1ed7a9140c62620-Abstract-Datasets_and_Benchmarks_Track.html) `Datasets & Benchmarks`
 
@@ -88,6 +112,8 @@ Clinical & Biomedical NLP
 ## 基础模型与多模态表征学习 · 4 篇
 
 Foundation Models & Multimodal Representation Learning
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=NeurIPS&topic=foundation)
 
 - [An Investigation of Memorization Risk in Healthcare Foundation Models](https://papers.nips.cc/paper_files/paper/2025/hash/0f4f18102c0dad5156e11e85414ba2d2-Abstract-Conference.html)
 - [QoQ-Med: Building Multimodal Clinical Foundation Models with Domain-Aware GRPO Training](https://papers.nips.cc/paper_files/paper/2025/hash/359ffa88712bd688963a0ca641d8330b-Abstract-Conference.html)
@@ -101,6 +127,8 @@ Foundation Models & Multimodal Representation Learning
 ## 分割 · 10 篇
 
 Segmentation
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=NeurIPS&topic=segmentation)
 
 - [GauSAM: Contour‑Guided 2D Gaussian Fields for Multi‑Scale Medical Image Segmentation with Segment Anything](https://papers.nips.cc/paper_files/paper/2025/hash/e7ed7e6f3a0962844379b3ac9629e9ec-Abstract-Conference.html)
 - [LoMix: Learnable Weighted Multi-Scale Logits Mixing for Medical Image Segmentation](https://papers.nips.cc/paper_files/paper/2025/hash/5f0e54e34ba4c30fbc6f229986dbffb4-Abstract-Conference.html)
@@ -121,6 +149,8 @@ Segmentation
 
 Diagnosis, Detection & Classification
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=NeurIPS&topic=diagnosis)
+
 - [Adaptive Frontier Exploration on Graphs with Applications to Network-Based Disease Testing](https://papers.nips.cc/paper_files/paper/2025/hash/dc300c4d75b94b211b149ae4bcbbf2d2-Abstract-Conference.html)
 - [Doctor Approved: Generating Medically Accurate Skin Disease Images through AI-Expert Feedback](https://papers.nips.cc/paper_files/paper/2025/hash/1cda90dcb11055c9d40ce6395b53d146-Abstract-Conference.html)
 - [Dual-Res Tandem Mamba-3D: Bilateral Breast Lesion Detection and Classification on Non-contrast Chest CT](https://papers.nips.cc/paper_files/paper/2025/hash/2456a42386e445ba884511aa17ca4a30-Abstract-Conference.html)
@@ -139,6 +169,8 @@ Diagnosis, Detection & Classification
 ## 计算病理 · 18 篇
 
 Computational Pathology
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=NeurIPS&topic=pathology)
 
 - [Cancer Survival Analysis via Zero-shot Tumor Microenvironment Segmentation on Low-resolution Whole Slide Pathology Images](https://papers.nips.cc/paper_files/paper/2025/hash/527d9d8f89aec80d634e366a97f49ba8-Abstract-Conference.html)
 - [CPathAgent: An Agent-based Foundation Model for Interpretable High-Resolution Pathology Image Analysis Mimicking Pathologists' Diagnostic Logic](https://papers.nips.cc/paper_files/paper/2025/hash/933b5d002cf251b3e854d586e55ac58c-Abstract-Conference.html)
@@ -167,6 +199,8 @@ Computational Pathology
 
 Reconstruction & Image Enhancement
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=NeurIPS&topic=reconstruction)
+
 - [D2SA: Dual-Stage Distribution and Slice Adaptation for Efficient Test-Time Adaptation in MRI Reconstruction](https://papers.nips.cc/paper_files/paper/2025/hash/a41a0bb8185ddb8cf37c29ef9c83e5ac-Abstract-Conference.html)
 - [Improving Deep Learning for Accelerated MRI With Data Filtering](https://papers.nips.cc/paper_files/paper/2025/hash/f9ea03241672bac37ba9390449e96a98-Abstract-Datasets_and_Benchmarks_Track.html) `Datasets & Benchmarks`
 - [OCTDiff: Bridged Diffusion Model for Portable OCT Super-Resolution and Enhancement](https://papers.nips.cc/paper_files/paper/2025/hash/3b13a29a93c85055e82e3b69881ebb37-Abstract-Conference.html)
@@ -183,6 +217,8 @@ Reconstruction & Image Enhancement
 
 Image Synthesis, Generation & Augmentation
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=NeurIPS&topic=synthesis)
+
 - [AneuG-Flow: A Large-Scale Synthetic Dataset of Diverse Intracranial Aneurysm Geometries and Hemodynamics](https://papers.nips.cc/paper_files/paper/2025/hash/e2b8ff0035bc9f572a7deefbcbea85bc-Abstract-Datasets_and_Benchmarks_Track.html) `Datasets & Benchmarks`
 - [Improving the Generation and Evaluation of Synthetic Data for Downstream Medical Causal Inference](https://papers.nips.cc/paper_files/paper/2025/hash/2ba023061bca4e2d3cbe9ceaeef37e43-Abstract-Conference.html)
 - [Investigating and Mitigating Catastrophic Forgetting in Medical Knowledge Injection through Internal Knowledge Augmentation Learning](https://papers.nips.cc/paper_files/paper/2025/hash/0d2c50691b832d8e8901715998e7c22c-Abstract-Conference.html)
@@ -197,6 +233,8 @@ Image Synthesis, Generation & Augmentation
 
 Shape Modeling, Atlases & Digital Twins
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=NeurIPS&topic=shape)
+
 - [BrainODE: Neural Shape Dynamics for Age- and Disease-aware Brain Trajectories](https://papers.nips.cc/paper_files/paper/2025/hash/abdc8c031aa6c6917c3b593166e5e340-Abstract-Conference.html)
 
 [↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#shape)
@@ -206,6 +244,8 @@ Shape Modeling, Atlases & Digital Twins
 ## 电子病历、临床预测与决策支持 · 12 篇
 
 EHR, Clinical Prediction & Decision Support
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=NeurIPS&topic=ehr)
 
 - [Care-PD: A Multi-Site Anonymized Clinical Dataset for Parkinson’s Disease Gait Assessment](https://papers.nips.cc/paper_files/paper/2025/hash/bedc73979a95be7727af0c9a99c675ce-Abstract-Datasets_and_Benchmarks_Track.html) `Datasets & Benchmarks`
 - [Causal Explanation-Guided Learning for Organ Allocation](https://papers.nips.cc/paper_files/paper/2025/hash/fde7a53da2d95f459331e308e684c9a9-Abstract-Conference.html)
@@ -228,6 +268,8 @@ EHR, Clinical Prediction & Decision Support
 
 Mental Health & Psychiatry
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=NeurIPS&topic=mental)
+
 - [MoodAngels: A Retrieval-augmented Multi-agent Framework for Psychiatry Diagnosis](https://papers.nips.cc/paper_files/paper/2025/hash/27bb4753c44e0990865583fa49296465-Abstract-Conference.html)
 - [Self-Calibrating BCIs: Ranking and Recovery of Mental Targets Without Labels](https://papers.nips.cc/paper_files/paper/2025/hash/98e975846d9ada4f406c45ef523a788b-Abstract-Conference.html)
 
@@ -238,6 +280,8 @@ Mental Health & Psychiatry
 ## 公共卫生与流行病学 · 2 篇
 
 Public Health & Epidemiology
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=NeurIPS&topic=publichealth)
 
 - [Controlling The Spread of Epidemics on Networks with Differential Privacy](https://papers.nips.cc/paper_files/paper/2025/hash/4f347493f34e4a88fecf6783dbaabfb9-Abstract-Conference.html)
 - [Scaling Epidemic Inference on Contact Networks: Theory and Algorithms](https://papers.nips.cc/paper_files/paper/2025/hash/1450de2df1dff2bb997fbb0b9136f2d0-Abstract-Conference.html)
@@ -250,6 +294,8 @@ Public Health & Epidemiology
 
 Human-Centered Health & Interaction Design
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=NeurIPS&topic=hci)
+
 - [PatientSim: A Persona-Driven Simulator for Realistic Doctor-Patient Interactions](https://papers.nips.cc/paper_files/paper/2025/hash/24945e3bdc7b3f4b2e64b9979a16f38e-Abstract-Datasets_and_Benchmarks_Track.html) `Datasets & Benchmarks`
 
 [↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#hci)
@@ -259,6 +305,8 @@ Human-Centered Health & Interaction Design
 ## 脑解码、脑机接口与神经信号 · 31 篇
 
 Brain Decoding, BCI & Neural Signals
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=NeurIPS&topic=neuro)
 
 - [\$i\$MIND: Insightful Multi-subject Invariant Neural Decoding](https://papers.nips.cc/paper_files/paper/2025/hash/daa098aa8e1fc718943ff1ab7b5b30c9-Abstract-Conference.html)
 - [A Scalable, Causal, and Energy Efficient Framework for Neural Decoding with Spiking Neural Networks](https://papers.nips.cc/paper_files/paper/2025/hash/47387bb0aeb97785f608c11f2f4bb091-Abstract-Conference.html)
@@ -300,6 +348,8 @@ Brain Decoding, BCI & Neural Signals
 
 Physiological Signals & Wearable Health
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=NeurIPS&topic=signal)
+
 - [A Multimodal BiMamba Network with Test-Time Adaptation for Emotion Recognition Based on Physiological Signals](https://papers.nips.cc/paper_files/paper/2025/hash/d616a353c711f11c722e3f28d2d9e956-Abstract-Conference.html)
 - [CogPhys: Assessing Cognitive Load via Multimodal Remote and Contact-based Physiological Sensing](https://papers.nips.cc/paper_files/paper/2025/hash/014e80b61aca7a85630e6da5d63427c6-Abstract-Datasets_and_Benchmarks_Track.html) `Datasets & Benchmarks`
 - [egoEMOTION: Egocentric Vision and Physiological Signals for Emotion and Personality Recognition in Real-world Tasks](https://papers.nips.cc/paper_files/paper/2025/hash/b9784f4c3685bebeacd387c4e680b5b2-Abstract-Datasets_and_Benchmarks_Track.html) `Datasets & Benchmarks`
@@ -318,6 +368,8 @@ Physiological Signals & Wearable Health
 
 Surgery, Endoscopy & Interventional Robotics
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=NeurIPS&topic=surgery)
+
 - [EgoExOR: An Ego-Exo-Centric Operating Room Dataset for Surgical Activity Understanding](https://papers.nips.cc/paper_files/paper/2025/hash/5e3ffa2c53dce23986ca0f8d1d2bbc7e-Abstract-Datasets_and_Benchmarks_Track.html) `Datasets & Benchmarks`
 - [EndoBench: A Comprehensive Evaluation of Multi-Modal Large Language Models for Endoscopy Analysis](https://papers.nips.cc/paper_files/paper/2025/hash/02ff2906a49d985808e7ba8798b9f9cd-Abstract-Datasets_and_Benchmarks_Track.html) `Datasets & Benchmarks`
 - [PolypSense3D: A Multi-Source Benchmark Dataset for Depth-Aware Polyp Size Measurement in Endoscopy](https://papers.nips.cc/paper_files/paper/2025/hash/7447a884f2e1f1284530bcbd03379624-Abstract-Datasets_and_Benchmarks_Track.html) `Datasets & Benchmarks`
@@ -331,6 +383,8 @@ Surgery, Endoscopy & Interventional Robotics
 ## 基因组、组学与细胞生物学 · 29 篇
 
 Genomics, Omics & Cell Biology
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=NeurIPS&topic=omics)
 
 - [\$\\epsilon\$-Seg: Sparsely Supervised Semantic Segmentation of Microscopy Data](https://papers.nips.cc/paper_files/paper/2025/hash/2bece8a80d534c625aa2503871d752ed-Abstract-Conference.html)
 - [BioReason: Incentivizing Multimodal Biological Reasoning within a DNA-LLM Model](https://papers.nips.cc/paper_files/paper/2025/hash/a1fd4072fa16e13bcaed21823a03c695-Abstract-Conference.html)
@@ -370,6 +424,8 @@ Genomics, Omics & Cell Biology
 
 Drug Discovery, Therapeutics & Treatment Planning
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=NeurIPS&topic=drug)
+
 - [A Dataset for Distilling Knowledge Priors from Literature for Therapeutic Design](https://papers.nips.cc/paper_files/paper/2025/hash/4d4e1e0ce7e201cfa738b21a48d38fdc-Abstract-Datasets_and_Benchmarks_Track.html) `Datasets & Benchmarks`
 - [A Standardized Benchmark for Multilabel Antimicrobial Peptide Classification](https://papers.nips.cc/paper_files/paper/2025/hash/bbd28018d38fc0a51021139206af9542-Abstract-Datasets_and_Benchmarks_Track.html) `Datasets & Benchmarks`
 - [Beyond Average Value Function in Precision Medicine: Maximum Probability-Driven Reinforcement Learning for Survival Analysis](https://papers.nips.cc/paper_files/paper/2025/hash/398753ddd2e10ce39d0c620e85fab922-Abstract-Conference.html)
@@ -397,6 +453,8 @@ Drug Discovery, Therapeutics & Treatment Planning
 
 Trustworthy & Robust AI: Fairness, Privacy, Generalization & Explainability
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=NeurIPS&topic=trust)
+
 - [A data and task-constrained mechanistic model of the mouse outer retina shows robustness to contrast variations](https://papers.nips.cc/paper_files/paper/2025/hash/8e5f7e1e12058f33d42bfd325af54466-Abstract-Conference.html)
 - [Aligning Evaluation with Clinical Priorities: Calibration, Label Shift, and Error Costs](https://papers.nips.cc/paper_files/paper/2025/hash/10c456d2160517581a234dfde15a7505-Abstract-Conference.html)
 - [DIsoN: Decentralized Isolation Networks for Out-of-Distribution Detection in Medical Imaging](https://papers.nips.cc/paper_files/paper/2025/hash/ee4432ad0aa3ab4c6c3dee47b2d541b5-Abstract-Conference.html)
@@ -412,6 +470,8 @@ Trustworthy & Robust AI: Fairness, Privacy, Generalization & Explainability
 ## 数据集与基准 · 2 篇
 
 Datasets & Benchmarks
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=NeurIPS&topic=dataset)
 
 - [DermaCon-IN: A Multiconcept-Annotated Dermatological Image Dataset of Indian Skin Disorders for Clinical AI Research](https://papers.nips.cc/paper_files/paper/2025/hash/a2c548b2ed3141400d86a235eaa6fad0-Abstract-Datasets_and_Benchmarks_Track.html) `Datasets & Benchmarks`
 - [RAM-W600: A Multi-Task Wrist Dataset and Benchmark for Rheumatoid Arthritis](https://papers.nips.cc/paper_files/paper/2025/hash/92059c0ca1f2db0018e49b588d4f05e9-Abstract-Datasets_and_Benchmarks_Track.html) `Datasets & Benchmarks`

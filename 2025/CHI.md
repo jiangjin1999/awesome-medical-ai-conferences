@@ -10,20 +10,32 @@ ACM CHI Conference on Human Factors in Computing Systems
 
 ## 目录
 
-| 方向 | 主题与篇数 |
-| :--- | :--- |
-| 语言与基础模型 | [医学大模型与智能体 8](#llm) · [临床与生物医学 NLP 6](#nlp) |
-| 影像与诊断 | [诊断与检测 14](#diagnosis) · [计算病理 1](#pathology) · [图像生成 1](#synthesis) |
-| 临床与健康 | [电子病历与决策支持 7](#ehr) · [心理健康 29](#mental) · [公共卫生 6](#publichealth) · [健康交互设计 16](#hci) |
-| 信号与机器人 | [脑机接口与神经信号 3](#neuro) · [生理信号与可穿戴设备 12](#signal) · [手术与介入机器人 3](#surgery) · [康复与辅助技术 3](#rehab) |
-| 生物医学 | [药物发现与治疗 5](#drug) |
-| 通用方法 | [可信与鲁棒 AI 4](#trust) · [其他 2](#other) |
+| 方向 | 分类 | 篇数 |
+| :--- | :--- | ---: |
+| 语言与基础模型 | [医学大模型与智能体](#llm) | 8 |
+|  | [临床与生物医学 NLP](#nlp) | 6 |
+| 影像与诊断 | [诊断与检测](#diagnosis) | 14 |
+|  | [计算病理](#pathology) | 1 |
+|  | [图像生成](#synthesis) | 1 |
+| 临床与健康 | [电子病历与决策支持](#ehr) | 7 |
+|  | [心理健康](#mental) | 29 |
+|  | [公共卫生](#publichealth) | 6 |
+|  | [健康交互设计](#hci) | 16 |
+| 信号与机器人 | [脑机接口与神经信号](#neuro) | 3 |
+|  | [生理信号与可穿戴设备](#signal) | 12 |
+|  | [手术与介入机器人](#surgery) | 3 |
+|  | [康复与辅助技术](#rehab) | 3 |
+| 生物医学 | [药物发现与治疗](#drug) | 5 |
+| 通用方法 | [可信与鲁棒 AI](#trust) | 4 |
+|  | [其他](#other) | 2 |
 
 <a id="llm"></a>
 
 ## 医学大语言模型、智能体与推理 · 8 篇
 
 Medical LLMs, Agents & Reasoning
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=CHI&topic=llm)
 
 - ["Kya family planning after marriage hoti hai?": Integrating Cultural Sensitivity in an LLM Chatbot for Reproductive Health](https://doi.org/10.1145/3706598.3713362)
 - [A Comparative Analysis of Information Gathering by Chatbots, Questionnaires, and Humans in Clinical Pre-Consultation](https://doi.org/10.1145/3706598.3713613)
@@ -42,6 +54,8 @@ Medical LLMs, Agents & Reasoning
 
 Clinical & Biomedical NLP
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=CHI&topic=nlp)
+
 - [DistKey: Incorporating Physical Activities into Daily Workflow through Spatially Distributed Hotkeys](https://doi.org/10.1145/3706598.3713625)
 - [eXplainMR: Generating Real-time Textual and Visual eXplanations to Facilitate UltraSonography Learning in MR](https://doi.org/10.1145/3706598.3714015)
 - [Open-ended Play For People With Dementia](https://doi.org/10.1145/3706598.3713930)
@@ -56,6 +70,8 @@ Clinical & Biomedical NLP
 ## 诊断、检测与分类 · 14 篇
 
 Diagnosis, Detection & Classification
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=CHI&topic=diagnosis)
 
 - [(Re)discovering Sexual Pleasure after Cancer: Understanding the Design Space](https://doi.org/10.1145/3706598.3713535)
 - [A Reflective Journey for Individuals with Intellectual Disabilities: Rediscovering Competency Through AI-Enhanced Iron Beads Crafting](https://doi.org/10.1145/3706598.3713984)
@@ -80,6 +96,8 @@ Diagnosis, Detection & Classification
 
 Computational Pathology
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=CHI&topic=pathology)
+
 - ["When Two Wrongs Don't Make a Right" - Examining Confirmation Bias and the Role of Time Pressure During Human-AI Collaboration in Computational Pathology](https://doi.org/10.1145/3706598.3713319)
 
 [↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#pathology)
@@ -90,6 +108,8 @@ Computational Pathology
 
 Image Synthesis, Generation & Augmentation
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=CHI&topic=synthesis)
+
 - [Visual Augmentations for Ultrasound Assessment Training of Medical Students](https://doi.org/10.1145/3706598.3714004)
 
 [↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#synthesis)
@@ -99,6 +119,8 @@ Image Synthesis, Generation & Augmentation
 ## 电子病历、临床预测与决策支持 · 7 篇
 
 EHR, Clinical Prediction & Decision Support
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=CHI&topic=ehr)
 
 - ["Watch My Health, Not My Data": Understanding Perceptions, Barriers, Emotional Impact, & Coping Strategies Pertaining to IoT Privacy and Security in Health Monitoring for Older Adults](https://doi.org/10.1145/3706598.3714019)
 - [Co-Creating Reassurance Journey Maps to Foster Engagement in Remote Patient Monitoring for Post-Operative Cancer Care](https://doi.org/10.1145/3706598.3714134)
@@ -115,6 +137,8 @@ EHR, Clinical Prediction & Decision Support
 ## 心理健康与精神疾病 · 29 篇
 
 Mental Health & Psychiatry
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=CHI&topic=mental)
 
 - ["As an Autistic Person Myself:" The Bias Paradox Around Autism in LLMs](https://doi.org/10.1145/3706598.3713420)
 - ["Don't You Dare Go Hollow": How Dark Souls Helps Players Cope with Depression, a Thematic Analysis of Reddit Discussions](https://doi.org/10.1145/3706598.3714075)
@@ -154,6 +178,8 @@ Mental Health & Psychiatry
 
 Public Health & Epidemiology
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=CHI&topic=publichealth)
+
 - [A House Divided: How U.S. Politics Could Shape Contact-Tracing Adoption in Future Pandemics](https://doi.org/10.1145/3706598.3713645)
 - [A Pandemic for the Good of Digital Literacy? An Empirical Investigation of Newly Improved Digital Skills during COVID-19 Lockdowns](https://doi.org/10.1145/3706598.3713148)
 - [ASHABot: An LLM-Powered Chatbot to Support the Informational Needs of Community Health Workers](https://doi.org/10.1145/3706598.3713680)
@@ -168,6 +194,8 @@ Public Health & Epidemiology
 ## 以人为中心的健康与交互设计 · 16 篇
 
 Human-Centered Health & Interaction Design
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=CHI&topic=hci)
 
 - ["But I Won't Say That It Was Bad Seeing a Real Vagina": Understanding Perspectives toward Learning Sensitive-Critical Health Topic](https://doi.org/10.1145/3706598.3713807)
 - ["We Have to Be Advocates for Ourselves": A Social-Ecological Approach to Mobile Health Design with Black Older Adults Living with Diabetes](https://doi.org/10.1145/3706598.3713617)
@@ -194,6 +222,8 @@ Human-Centered Health & Interaction Design
 
 Brain Decoding, BCI & Neural Signals
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=CHI&topic=neuro)
+
 - [ID.EARS: One-Ear EEG Device with Biosignal Noise for Real-Time Gesture Recognition and Various Interactions](https://doi.org/10.1145/3706598.3714185)
 - [Investigating User Perceptions of Epilepsy-Related Seizure Triggers in Mobile Apps: An Analysis of User Reviews](https://doi.org/10.1145/3706598.3713378)
 - [The Brain Knows What You Prefer: Using EEG to Decode AR Input Preferences](https://doi.org/10.1145/3706598.3713896)
@@ -205,6 +235,8 @@ Brain Decoding, BCI & Neural Signals
 ## 生理信号与可穿戴健康 · 12 篇
 
 Physiological Signals & Wearable Health
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=CHI&topic=signal)
 
 - ["The Internet is Hard. Is Words": Investigating Information Search Difficulties Experienced by People with Aphasia and Strategies for Combatting Them](https://doi.org/10.1145/3706598.3713808)
 - [BallistoBud: Heart Rate Variability Monitoring using Earbud Accelerometry for Stress Assessment](https://doi.org/10.1145/3706598.3714029)
@@ -227,6 +259,8 @@ Physiological Signals & Wearable Health
 
 Surgery, Endoscopy & Interventional Robotics
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=CHI&topic=surgery)
+
 - [An Evaluation of Spatial Anchoring to position AR Guidance in Arthroscopic Surgery](https://doi.org/10.1145/3706598.3713350)
 - [From Concept to Clinic: Multidisciplinary Design, Development, and Clinical Validation of Augmented Reality-Assisted Open Pancreatic Surgery](https://doi.org/10.1145/3706598.3713458)
 - [Who is Trusted for a Second Opinion? Comparing Collective Advice from a Medical AI and Physicians in Biopsy Decisions After Mammography Screening](https://doi.org/10.1145/3706598.3713898)
@@ -239,6 +273,8 @@ Surgery, Endoscopy & Interventional Robotics
 
 Rehabilitation, Prosthetics & Assistive Technology
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=CHI&topic=rehab)
+
 - [ExoKit: A Toolkit for Rapid Prototyping of Interactions for Arm-based Exoskeletons](https://doi.org/10.1145/3706598.3713815)
 - [Promoting Cognitive Health in Elder Care with Large Language Model-Powered Socially Assistive Robots](https://doi.org/10.1145/3706598.3713582)
 - [The Last JITAI? Exploring Large Language Models for Issuing Just-in-Time Adaptive Interventions: Fostering Physical Activity in a Prospective Cardiac Rehabilitation Setting](https://doi.org/10.1145/3706598.3713307)
@@ -250,6 +286,8 @@ Rehabilitation, Prosthetics & Assistive Technology
 ## 药物发现、治疗与治疗规划 · 5 篇
 
 Drug Discovery, Therapeutics & Treatment Planning
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=CHI&topic=drug)
 
 - ["You Can Fool Me, You Can’t Fool Her!": Autoethnographic Insights from Equine-Assisted Interventions to Inform Therapeutic Robot Design](https://doi.org/10.1145/3706598.3714311)
 - [Affective Interactions in Therapeutic Virtual Reality: A Critical Perspective](https://doi.org/10.1145/3706598.3713800)
@@ -265,6 +303,8 @@ Drug Discovery, Therapeutics & Treatment Planning
 
 Trustworthy & Robust AI: Fairness, Privacy, Generalization & Explainability
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=CHI&topic=trust)
+
 - [Deploying and Examining Beacon for At-Home Patient Self-Monitoring with Critical Flicker Frequency](https://doi.org/10.1145/3706598.3714240)
 - [Diagrammatization and Abduction to Improve AI Interpretability With Domain-Aligned Explanations for Medical Diagnosis](https://doi.org/10.1145/3706598.3714058)
 - [Measuring Risks to Users' Health Privacy Posed by Third-Party Web Tracking and Targeted Advertising](https://doi.org/10.1145/3706598.3714318)
@@ -277,6 +317,8 @@ Trustworthy & Robust AI: Fairness, Privacy, Generalization & Explainability
 ## 其他 · 2 篇
 
 Others
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=CHI&topic=other)
 
 - [MedAI-SciTS: Enhancing Interdisciplinary Collaboration between AI Researchers and Medical Experts](https://doi.org/10.1145/3706598.3713926)
 - [The Odyssey Journey: Top-Tier Medical Resource Seeking for Specialized Disorder in China](https://doi.org/10.1145/3706598.3713315)

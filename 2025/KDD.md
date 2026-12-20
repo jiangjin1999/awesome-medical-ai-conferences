@@ -10,19 +10,28 @@ ACM SIGKDD Conference on Knowledge Discovery and Data Mining
 
 ## 目录
 
-| 方向 | 主题与篇数 |
-| :--- | :--- |
-| 语言与基础模型 | [医学大模型与智能体 2](#llm) · [临床与生物医学 NLP 1](#nlp) |
-| 影像与诊断 | [分割 2](#segmentation) · [诊断与检测 2](#diagnosis) · [图像生成 2](#synthesis) |
-| 临床与健康 | [电子病历与决策支持 8](#ehr) · [心理健康 1](#mental) · [公共卫生 4](#publichealth) · [健康交互设计 1](#hci) |
-| 信号与机器人 | [手术与介入机器人 2](#surgery) |
-| 生物医学 | [组学与细胞生物学 8](#omics) · [药物发现与治疗 10](#drug) |
+| 方向 | 分类 | 篇数 |
+| :--- | :--- | ---: |
+| 语言与基础模型 | [医学大模型与智能体](#llm) | 2 |
+|  | [临床与生物医学 NLP](#nlp) | 1 |
+| 影像与诊断 | [分割](#segmentation) | 2 |
+|  | [诊断与检测](#diagnosis) | 2 |
+|  | [图像生成](#synthesis) | 2 |
+| 临床与健康 | [电子病历与决策支持](#ehr) | 8 |
+|  | [心理健康](#mental) | 1 |
+|  | [公共卫生](#publichealth) | 4 |
+|  | [健康交互设计](#hci) | 1 |
+| 信号与机器人 | [手术与介入机器人](#surgery) | 2 |
+| 生物医学 | [组学与细胞生物学](#omics) | 8 |
+|  | [药物发现与治疗](#drug) | 10 |
 
 <a id="llm"></a>
 
 ## 医学大语言模型、智能体与推理 · 2 篇
 
 Medical LLMs, Agents & Reasoning
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=KDD&topic=llm)
 
 - [A Survey on Unifying Large Language Models and Knowledge Graphs for Biomedicine and Healthcare](https://doi.org/10.1145/3711896.3736556)
 - [MOPI-HFRS: A Multi-objective Personalized Health-aware Food Recommendation System with LLM-enhanced Interpretation](https://doi.org/10.1145/3690624.3709382)
@@ -35,6 +44,8 @@ Medical LLMs, Agents & Reasoning
 
 Clinical & Biomedical NLP
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=KDD&topic=nlp)
+
 - [CURE: A dataset for Clinical Understanding & Retrieval Evaluation](https://doi.org/10.1145/3711896.3737435)
 
 [↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#nlp)
@@ -44,6 +55,8 @@ Clinical & Biomedical NLP
 ## 分割 · 2 篇
 
 Segmentation
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=KDD&topic=segmentation)
 
 - [Evidential Prototype Learning for Semi-supervised Medical Image Segmentation](https://doi.org/10.1145/3711896.3736944)
 - [FlanS: A Foundation Model for Free-Form Language-based Segmentation in Medical Images](https://doi.org/10.1145/3711896.3736963)
@@ -56,6 +69,8 @@ Segmentation
 
 Diagnosis, Detection & Classification
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=KDD&topic=diagnosis)
+
 - [Enhancing Bone Mineral Density Estimation from X-ray Images with Cross-Modal Knowledge Distillation](https://doi.org/10.1145/3711896.3737214)
 - [Neurophysiologically Realistic Environment for Comparing Adaptive Deep Brain Stimulation Algorithms in Parkinson's Disease](https://doi.org/10.1145/3711896.3737397)
 
@@ -67,6 +82,8 @@ Diagnosis, Detection & Classification
 
 Image Synthesis, Generation & Augmentation
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=KDD&topic=synthesis)
+
 - [Diffmv: A Unified Diffusion Framework for Healthcare Predictions with Random Missing Views and View Laziness](https://doi.org/10.1145/3711896.3736908)
 - [MedDiTPro: A Prompt-Guided Diffusion Transformer for Multimodal Longitudinal Medical Data Synthesis](https://doi.org/10.1145/3711896.3737045)
 
@@ -77,6 +94,8 @@ Image Synthesis, Generation & Augmentation
 ## 电子病历、临床预测与决策支持 · 8 篇
 
 EHR, Clinical Prediction & Decision Support
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=KDD&topic=ehr)
 
 - [A Diffusion-Based Method for Learning the Multi-Outcome Distribution of Medical Treatments](https://doi.org/10.1145/3711896.3736819)
 - [Interpretable Prediction and Feature Selection for Survival Analysis](https://doi.org/10.1145/3690624.3709245)
@@ -95,6 +114,8 @@ EHR, Clinical Prediction & Decision Support
 
 Mental Health & Psychiatry
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=KDD&topic=mental)
+
 - [MentalChat16K: A Benchmark Dataset for Conversational Mental Health Assistance](https://doi.org/10.1145/3711896.3737393)
 
 [↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#mental)
@@ -104,6 +125,8 @@ Mental Health & Psychiatry
 ## 公共卫生与流行病学 · 4 篇
 
 Public Health & Epidemiology
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=KDD&topic=publichealth)
 
 - [AntAkso: Claims Management System for Health Insurance in Alipay](https://doi.org/10.1145/3690624.3709398)
 - [Asymmetrical Reciprocity-based Federated Learning for Resolving Disparities in Medical Diagnosis](https://doi.org/10.1145/3690624.3709235)
@@ -118,6 +141,8 @@ Public Health & Epidemiology
 
 Human-Centered Health & Interaction Design
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=KDD&topic=hci)
+
 - [CLEAR: Addressing Representation Contamination in Multimodal Healthcare Analytics](https://doi.org/10.1145/3690624.3709164)
 
 [↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#hci)
@@ -127,6 +152,8 @@ Human-Centered Health & Interaction Design
 ## 手术、内镜与介入机器人 · 2 篇
 
 Surgery, Endoscopy & Interventional Robotics
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=KDD&topic=surgery)
 
 - [Characterizing the Risk of Atrial Fibrillation in Cardiac Patients with Exceptional Electrocardiogram Phenotypes](https://doi.org/10.1145/3711896.3737200)
 - [ECGrecover: A Deep Learning Approach for Electrocardiogram Signal Completion](https://doi.org/10.1145/3690624.3709405)
@@ -138,6 +165,8 @@ Surgery, Endoscopy & Interventional Robotics
 ## 基因组、组学与细胞生物学 · 8 篇
 
 Genomics, Omics & Cell Biology
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=KDD&topic=omics)
 
 - [Biological Pathway Guided Gene Selection Through Collaborative Reinforcement Learning](https://doi.org/10.1145/3711896.3737198)
 - [Capillary Dataset: A Dataset of Nail-fold Capillaries Captured by Microscopy for Diabetes Detection](https://doi.org/10.1145/3711896.3737425)
@@ -155,6 +184,8 @@ Genomics, Omics & Cell Biology
 ## 药物发现、治疗与治疗规划 · 10 篇
 
 Drug Discovery, Therapeutics & Treatment Planning
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=KDD&topic=drug)
 
 - [A Deep Subgrouping Framework for Precision Drug Repurposing via Emulating Clinical Trials on Real-world Patient Data](https://doi.org/10.1145/3690624.3709418)
 - [Advancing Confidence Calibration and Quantification in Medication Recommendation](https://doi.org/10.1145/3690624.3709232)

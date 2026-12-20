@@ -10,20 +10,37 @@ International Conference on Machine Learning
 
 ## 目录
 
-| 方向 | 主题与篇数 |
-| :--- | :--- |
-| 语言与基础模型 | [医学大模型与智能体 19](#llm) · [医学视觉语言模型 6](#vlm) · [医学报告生成 2](#report) · [基础模型与表征学习 5](#foundation) |
-| 影像与诊断 | [分割 6](#segmentation) · [诊断与检测 4](#diagnosis) · [计算病理 9](#pathology) · [重建与增强 5](#reconstruction) · [图像生成 2](#synthesis) · [形状建模与数字孪生 1](#shape) |
-| 临床与健康 | [电子病历与决策支持 21](#ehr) · [心理健康 4](#mental) · [公共卫生 6](#publichealth) |
-| 信号与机器人 | [脑机接口与神经信号 25](#neuro) · [生理信号与可穿戴设备 14](#signal) · [手术与介入机器人 6](#surgery) · [康复与辅助技术 1](#rehab) |
-| 生物医学 | [组学与细胞生物学 47](#omics) · [药物发现与治疗 13](#drug) |
-| 通用方法 | [可信与鲁棒 AI 5](#trust) · [数据集与基准 3](#dataset) |
+| 方向 | 分类 | 篇数 |
+| :--- | :--- | ---: |
+| 语言与基础模型 | [医学大模型与智能体](#llm) | 19 |
+|  | [医学视觉语言模型](#vlm) | 6 |
+|  | [医学报告生成](#report) | 2 |
+|  | [基础模型与表征学习](#foundation) | 5 |
+| 影像与诊断 | [分割](#segmentation) | 6 |
+|  | [诊断与检测](#diagnosis) | 4 |
+|  | [计算病理](#pathology) | 9 |
+|  | [重建与增强](#reconstruction) | 5 |
+|  | [图像生成](#synthesis) | 2 |
+|  | [形状建模与数字孪生](#shape) | 1 |
+| 临床与健康 | [电子病历与决策支持](#ehr) | 21 |
+|  | [心理健康](#mental) | 4 |
+|  | [公共卫生](#publichealth) | 6 |
+| 信号与机器人 | [脑机接口与神经信号](#neuro) | 25 |
+|  | [生理信号与可穿戴设备](#signal) | 14 |
+|  | [手术与介入机器人](#surgery) | 6 |
+|  | [康复与辅助技术](#rehab) | 1 |
+| 生物医学 | [组学与细胞生物学](#omics) | 47 |
+|  | [药物发现与治疗](#drug) | 13 |
+| 通用方法 | [可信与鲁棒 AI](#trust) | 5 |
+|  | [数据集与基准](#dataset) | 3 |
 
 <a id="llm"></a>
 
 ## 医学大语言模型、智能体与推理 · 19 篇
 
 Medical LLMs, Agents & Reasoning
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=ICML&topic=llm)
 
 - [CLINIC : Evaluating Multilingual Trustworthiness in Language Models for Healthcare](https://proceedings.mlr.press/v306/ghosh26b.html)
 - [ClinTutor-R1: Advancing Scalable and Robust One-to-Many Alignment in Clinical Socratic Education](https://proceedings.mlr.press/v306/he26as.html)
@@ -53,6 +70,8 @@ Medical LLMs, Agents & Reasoning
 
 Medical Vision-Language & Multimodal LLMs
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=ICML&topic=vlm)
+
 - [Disease-Centric Vision-Language Pretraining with Hybrid Visual Encoding for 3D Computed Tomography](https://proceedings.mlr.press/v306/shi26b.html)
 - [Dynamic Decision Learning: Test-Time Evolution for Abnormality Grounding in Rare Diseases](https://proceedings.mlr.press/v306/li26dj.html)
 - [Med-Scout: Curing MLLMs’ Geometric Blindness in Medical Perception via Geometry-Aware RL Post-Training](https://proceedings.mlr.press/v306/liu26q.html)
@@ -68,6 +87,8 @@ Medical Vision-Language & Multimodal LLMs
 
 Medical Report Generation
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=ICML&topic=report)
+
 - [SGERA: Stein-Guided ECG-Report Alignment for ECG Representation Learning](https://proceedings.mlr.press/v306/chen26y.html)
 - [The Double Dilemma in Multi-Task Radiology Report Generation: A Gradient Dynamics Analysis and Solution](https://proceedings.mlr.press/v306/zhang26bh.html)
 
@@ -78,6 +99,8 @@ Medical Report Generation
 ## 基础模型与多模态表征学习 · 5 篇
 
 Foundation Models & Multimodal Representation Learning
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=ICML&topic=foundation)
 
 - [M-IDoL: Information Decomposition for Modality-Specific and Diverse Representation Learning in Medical Foundation Model](https://proceedings.mlr.press/v306/liu26fg.html)
 - [Scalable Medical Multimodal Fusion via Symmetric Consistency Modeling](https://proceedings.mlr.press/v306/sun26u.html)
@@ -92,6 +115,8 @@ Foundation Models & Multimodal Representation Learning
 ## 分割 · 6 篇
 
 Segmentation
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=ICML&topic=segmentation)
 
 - [Are We Overconfident in Models and Results for Semi-Supervised 3D Medical Image Segmentation?](https://proceedings.mlr.press/v306/li26et.html)
 - [Med-SegLens: Latent-Level Model Diffing for Interpretable Medical Image Segmentation](https://proceedings.mlr.press/v306/ahmed26a.html)
@@ -108,6 +133,8 @@ Segmentation
 
 Diagnosis, Detection & Classification
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=ICML&topic=diagnosis)
+
 - [3DMedAgent: Unified Perception-to-Understanding for 3D Medical Analysis](https://proceedings.mlr.press/v306/wang26o.html)
 - [Beyond Instance-Level Self-Supervision in 3D Multi-Modal Medical Imaging](https://proceedings.mlr.press/v306/pan26i.html)
 - [LERD: Latent Event-Relational Dynamics for Neurodegenerative Classification](https://proceedings.mlr.press/v306/feng26b.html)
@@ -120,6 +147,8 @@ Diagnosis, Detection & Classification
 ## 计算病理 · 9 篇
 
 Computational Pathology
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=ICML&topic=pathology)
 
 - [Benchmarking the Scientific Mind: A Pathology-Derived Biomedical VQA Benchmark for Complex Scientific Reasoning](https://proceedings.mlr.press/v306/zhao26ac.html)
 - [Cello: A Universal Cell-wise Feature Aggregation framework for Reliable Pathology Images Analysis](https://proceedings.mlr.press/v306/lou26d.html)
@@ -139,6 +168,8 @@ Computational Pathology
 
 Reconstruction & Image Enhancement
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=ICML&topic=reconstruction)
+
 - [FlowPET: Physics-Informed Symplectic Flow Matching for Low-Count PET Reconstruction](https://proceedings.mlr.press/v306/zhang26fo.html)
 - [Foundation VAEs for CT Reconstruction, Augmentation, and Generation](https://proceedings.mlr.press/v306/chen26u.html)
 - [Plug-and-Play Diffusion Meets ADMM: Dual-Variable Coupling for Robust Medical Image Reconstruction](https://proceedings.mlr.press/v306/du26n.html)
@@ -153,6 +184,8 @@ Reconstruction & Image Enhancement
 
 Image Synthesis, Generation & Augmentation
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=ICML&topic=synthesis)
+
 - [Expert-guided Clinical Text Augmentation via Query-Based Model Collaboration](https://proceedings.mlr.press/v306/cho26i.html)
 - [From Conflict to Consensus: Boosting Medical Reasoning via Multi-Round Agentic RAG](https://proceedings.mlr.press/v306/wu26ba.html)
 
@@ -164,6 +197,8 @@ Image Synthesis, Generation & Augmentation
 
 Shape Modeling, Atlases & Digital Twins
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=ICML&topic=shape)
+
 - [Geometrically Constrained Stenosis Editing in Coronary Angiography via Entropic Optimal Transport](https://proceedings.mlr.press/v306/li26jn.html)
 
 [↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#shape)
@@ -173,6 +208,8 @@ Shape Modeling, Atlases & Digital Twins
 ## 电子病历、临床预测与决策支持 · 21 篇
 
 EHR, Clinical Prediction & Decision Support
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=ICML&topic=ehr)
 
 - [A Machine-Learned Comorbidity Index](https://proceedings.mlr.press/v306/baloch26a.html)
 - [Automatic Construction of Clinical Scoring Systems with LLM Agents](https://proceedings.mlr.press/v306/estevez26a.html)
@@ -204,6 +241,8 @@ EHR, Clinical Prediction & Decision Support
 
 Mental Health & Psychiatry
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=ICML&topic=mental)
+
 - [ADHD Disease Detection Based on Short- and Long-Term Brain Function Encoding and Memory Graph Network](https://proceedings.mlr.press/v306/jiang26r.html)
 - [SI-IGCL: Subject Invariance-aware Inverse Graph Contrastive Learning for Psychiatric Disorder Identification](https://proceedings.mlr.press/v306/lu26ak.html)
 - [Structured Multi-modal Graph Disentanglement for Psychiatric Diagnosis](https://proceedings.mlr.press/v306/shi26ag.html)
@@ -216,6 +255,8 @@ Mental Health & Psychiatry
 ## 公共卫生与流行病学 · 6 篇
 
 Public Health & Epidemiology
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=ICML&topic=publichealth)
 
 - [Agentic Framework for Epidemiological Modeling](https://proceedings.mlr.press/v306/datta26a.html)
 - [Bridging Dynamics and Data: A Unified Diffusion Framework for Mechanistically-Informed Epidemic Forecasting](https://proceedings.mlr.press/v306/min26b.html)
@@ -231,6 +272,8 @@ Public Health & Epidemiology
 ## 脑解码、脑机接口与神经信号 · 25 篇
 
 Brain Decoding, BCI & Neural Signals
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=ICML&topic=neuro)
 
 - [BIT-LLM: Brain Instruction Tuned LLM with persistent Cross-Attention for fMRI-to-Text Decoding](https://proceedings.mlr.press/v306/lee26v.html)
 - [Brain Networks Should Be Learned, Not Constructed](https://proceedings.mlr.press/v306/yang26df.html)
@@ -266,6 +309,8 @@ Brain Decoding, BCI & Neural Signals
 
 Physiological Signals & Wearable Health
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=ICML&topic=signal)
+
 - [A Conflict-aware Evidential Framework for Reliable Sleep Stage Classification](https://proceedings.mlr.press/v306/tian26i.html)
 - [A robust PPG foundation model using multimodal physiological supervision](https://proceedings.mlr.press/v306/geenjaar26a.html)
 - [ECG-R1: Protocol-Guided and Modality-Agnostic MLLM for Reliable ECG Interpretation](https://proceedings.mlr.press/v306/jin26l.html)
@@ -289,6 +334,8 @@ Physiological Signals & Wearable Health
 
 Surgery, Endoscopy & Interventional Robotics
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=ICML&topic=surgery)
+
 - [Auditing Sybil: Explaining Deep Lung Cancer Risk Prediction Through Generative Interventional Attributions](https://proceedings.mlr.press/v306/sobieski26a.html)
 - [Cardio-mmFlow: A Gaussian-Prior-Free Physics-Informed Flow Matching Framework for Electrocardiogram to mmWave Radar Synthesis](https://proceedings.mlr.press/v306/liu26ey.html)
 - [Mitigating Surgical Data Imbalance with Dual-Prediction Video Diffusion Model](https://proceedings.mlr.press/v306/venkatesh26a.html)
@@ -304,6 +351,8 @@ Surgery, Endoscopy & Interventional Robotics
 
 Rehabilitation, Prosthetics & Assistive Technology
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=ICML&topic=rehab)
+
 - [Image-to-Brain Signal Generation for Visual Prosthesis with CLIP Guided Multimodal Diffusion Models](https://proceedings.mlr.press/v306/xu26z.html)
 
 [↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#rehab)
@@ -313,6 +362,8 @@ Rehabilitation, Prosthetics & Assistive Technology
 ## 基因组、组学与细胞生物学 · 47 篇
 
 Genomics, Omics & Cell Biology
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=ICML&topic=omics)
 
 - [Adaptive DNA Sequence Modeling via Synergistic Plasticity Units](https://proceedings.mlr.press/v306/liu26gj.html)
 - [Asymmetric Contrastive Objectives for Efficient Phenotypic Screening](https://proceedings.mlr.press/v306/nightingale26a.html)
@@ -370,6 +421,8 @@ Genomics, Omics & Cell Biology
 
 Drug Discovery, Therapeutics & Treatment Planning
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=ICML&topic=drug)
+
 - [Active Policy Optimization for Individualized Dosing via Gradient Variance Minimization](https://proceedings.mlr.press/v306/wan26l.html)
 - [Conditionally Site-Independent Neural Evolution of Antibody Sequences](https://proceedings.mlr.press/v306/lu26ah.html)
 - [Contrastive Geometric Learning Unlocks Unified Structure- and Ligand-Based Drug Design](https://proceedings.mlr.press/v306/schneckenreiter26a.html)
@@ -392,6 +445,8 @@ Drug Discovery, Therapeutics & Treatment Planning
 
 Trustworthy & Robust AI: Fairness, Privacy, Generalization & Explainability
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=ICML&topic=trust)
+
 - [Exploring Accurate and Transparent Domain Adaptation in Predictive Healthcare via Concept-Grounded Orthogonal Inference](https://proceedings.mlr.press/v306/hu26aj.html)
 - [Fair-FedMOE: Group-Fair One-Shot Federated Learning via Prototype-Guided Experts for Medical Imaging Analysis](https://proceedings.mlr.press/v306/meng26c.html)
 - [Position: Benchmarks Cannot Establish Deployment Readiness of Clinical AI](https://proceedings.mlr.press/v306/zhang26jq.html)
@@ -405,6 +460,8 @@ Trustworthy & Robust AI: Fairness, Privacy, Generalization & Explainability
 ## 数据集与基准 · 3 篇
 
 Datasets & Benchmarks
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=ICML&topic=dataset)
 
 - [MedMosaic: A Challenging Large Scale Benchmark of Diverse Medical Audio](https://proceedings.mlr.press/v306/rajgarhia26a.html)
 - [Position: The Open Benchmark Paradox Must Be Resolved through Sovereign Medical Evaluation](https://proceedings.mlr.press/v306/kim26cd.html)

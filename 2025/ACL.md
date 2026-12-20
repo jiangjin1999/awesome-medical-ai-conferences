@@ -10,19 +10,30 @@ Annual Meeting of the Association for Computational Linguistics
 
 ## 目录
 
-| 方向 | 主题与篇数 |
-| :--- | :--- |
-| 语言与基础模型 | [医学大模型与智能体 37](#llm) · [医学视觉语言模型 8](#vlm) · [医学报告生成 8](#report) · [临床与生物医学 NLP 15](#nlp) · [基础模型与表征学习 1](#foundation) |
-| 影像与诊断 | [诊断与检测 2](#diagnosis) · [计算病理 1](#pathology) · [图像生成 4](#synthesis) |
-| 临床与健康 | [电子病历与决策支持 5](#ehr) · [心理健康 25](#mental) |
-| 信号与机器人 | [脑机接口与神经信号 1](#neuro) · [生理信号与可穿戴设备 4](#signal) |
-| 生物医学 | [组学与细胞生物学 4](#omics) · [药物发现与治疗 5](#drug) |
+| 方向 | 分类 | 篇数 |
+| :--- | :--- | ---: |
+| 语言与基础模型 | [医学大模型与智能体](#llm) | 37 |
+|  | [医学视觉语言模型](#vlm) | 8 |
+|  | [医学报告生成](#report) | 8 |
+|  | [临床与生物医学 NLP](#nlp) | 15 |
+|  | [基础模型与表征学习](#foundation) | 1 |
+| 影像与诊断 | [诊断与检测](#diagnosis) | 2 |
+|  | [计算病理](#pathology) | 1 |
+|  | [图像生成](#synthesis) | 4 |
+| 临床与健康 | [电子病历与决策支持](#ehr) | 5 |
+|  | [心理健康](#mental) | 25 |
+| 信号与机器人 | [脑机接口与神经信号](#neuro) | 1 |
+|  | [生理信号与可穿戴设备](#signal) | 4 |
+| 生物医学 | [组学与细胞生物学](#omics) | 4 |
+|  | [药物发现与治疗](#drug) | 5 |
 
 <a id="llm"></a>
 
 ## 医学大语言模型、智能体与推理 · 37 篇
 
 Medical LLMs, Agents & Reasoning
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ACL&topic=llm)
 
 - [A General Knowledge Injection Framework for ICD Coding](https://aclanthology.org/2025.findings-acl.374/) `Findings`
 - [A Survey of LLM-based Agents in Medicine: How far are we from Baymax?](https://aclanthology.org/2025.findings-acl.539/) `Findings`
@@ -70,6 +81,8 @@ Medical LLMs, Agents & Reasoning
 
 Medical Vision-Language & Multimodal LLMs
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ACL&topic=vlm)
+
 - [Asclepius: A Spectrum Evaluation Benchmark for Medical Multi-Modal Large Language Models](https://aclanthology.org/2025.acl-long.1178/)
 - [Can We Trust AI Doctors? A Survey of Medical Hallucination in Large Language and Large Vision-Language Models](https://aclanthology.org/2025.findings-acl.350/) `Findings`
 - [Exploring Compositional Generalization of Multimodal LLMs for Medical Imaging](https://aclanthology.org/2025.acl-long.639/)
@@ -87,6 +100,8 @@ Medical Vision-Language & Multimodal LLMs
 
 Medical Report Generation
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ACL&topic=report)
+
 - [Argus: Benchmarking and Enhancing Vision-Language Models for 3D Radiology Report Generation](https://aclanthology.org/2025.findings-acl.845/) `Findings`
 - [Automated Structured Radiology Report Generation](https://aclanthology.org/2025.acl-long.1301/)
 - [CSTRL: Context-Driven Sequential Transfer Learning for Abstractive Radiology Report Summarization](https://aclanthology.org/2025.findings-acl.1360/) `Findings`
@@ -103,6 +118,8 @@ Medical Report Generation
 ## 临床与生物医学自然语言处理 · 15 篇
 
 Clinical & Biomedical NLP
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ACL&topic=nlp)
 
 - [Adverse Event Extraction from Discharge Summaries: A New Dataset, Annotation Scheme, and Initial Findings](https://aclanthology.org/2025.acl-long.1386/)
 - [Aligning AI Research with the Needs of Clinical Coding Workflows: Eight Recommendations Based on US Data Analysis and Critical Review](https://aclanthology.org/2025.acl-long.45/)
@@ -128,6 +145,8 @@ Clinical & Biomedical NLP
 
 Foundation Models & Multimodal Representation Learning
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ACL&topic=foundation)
+
 - [Delta-KNN: Improving Demonstration Selection in In-Context Learning for Alzheimer’s Disease Detection](https://aclanthology.org/2025.acl-long.1253/)
 
 [↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#foundation)
@@ -137,6 +156,8 @@ Foundation Models & Multimodal Representation Learning
 ## 诊断、检测与分类 · 2 篇
 
 Diagnosis, Detection & Classification
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ACL&topic=diagnosis)
 
 - [Libra: Leveraging Temporal Images for Biomedical Radiology Analysis](https://aclanthology.org/2025.findings-acl.888/) `Findings`
 - [Pattern Recognition or Medical Knowledge? The Problem with Multiple-Choice Questions in Medicine](https://aclanthology.org/2025.acl-long.266/)
@@ -149,6 +170,8 @@ Diagnosis, Detection & Classification
 
 Computational Pathology
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ACL&topic=pathology)
+
 - [EAGLE: Expert-Guided Self-Enhancement for Preference Alignment in Pathology Large Vision-Language Model](https://aclanthology.org/2025.acl-long.711/)
 
 [↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#pathology)
@@ -158,6 +181,8 @@ Computational Pathology
 ## 图像合成、生成与数据增强 · 4 篇
 
 Image Synthesis, Generation & Augmentation
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ACL&topic=synthesis)
 
 - [A Modular Approach for Clinical SLMs Driven by Synthetic Data with Pre-Instruction Tuning, Model Merging, and Clinical-Tasks Alignment](https://aclanthology.org/2025.acl-long.950/)
 - [Can Medical Vision-Language Pre-training Succeed with Purely Synthetic Data?](https://aclanthology.org/2025.findings-acl.843/) `Findings`
@@ -172,6 +197,8 @@ Image Synthesis, Generation & Augmentation
 
 EHR, Clinical Prediction & Decision Support
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ACL&topic=ehr)
+
 - [CTPD: Cross-Modal Temporal Pattern Discovery for Enhanced Multimodal Electronic Health Records Analysis](https://aclanthology.org/2025.findings-acl.352/) `Findings`
 - [DiaLLMs: EHR-Enhanced Clinical Conversational System for Clinical Test Recommendation and Diagnosis Prediction](https://aclanthology.org/2025.findings-acl.1313/) `Findings`
 - [EMRs2CSP : Mining Clinical Status Pathway from Electronic Medical Records](https://aclanthology.org/2025.findings-acl.886/) `Findings`
@@ -185,6 +212,8 @@ EHR, Clinical Prediction & Decision Support
 ## 心理健康与精神疾病 · 25 篇
 
 Mental Health & Psychiatry
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ACL&topic=mental)
 
 - [A Fully Generative Motivational Interviewing Counsellor Chatbot for Moving Smokers Towards the Decision to Quit](https://aclanthology.org/2025.findings-acl.1283/) `Findings`
 - [A Survey of Large Language Models in Psychotherapy: Current Landscape and Future Directions](https://aclanthology.org/2025.findings-acl.385/) `Findings`
@@ -220,6 +249,8 @@ Mental Health & Psychiatry
 
 Brain Decoding, BCI & Neural Signals
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ACL&topic=neuro)
+
 - [BrainECHO: Semantic Brain Signal Decoding through Vector-Quantized Spectrogram Reconstruction for Whisper-Enhanced Text Generation](https://aclanthology.org/2025.findings-acl.142/) `Findings`
 
 [↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#neuro)
@@ -229,6 +260,8 @@ Brain Decoding, BCI & Neural Signals
 ## 生理信号与可穿戴健康 · 4 篇
 
 Physiological Signals & Wearable Health
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ACL&topic=signal)
 
 - [Automated main concept generation for narrative discourse assessment in aphasia](https://aclanthology.org/2025.findings-acl.1255/) `Findings`
 - [EMGLLM: Data-to-Text Alignment for Electromyogram Diagnosis Generation with Medical Numerical Data Encoding](https://aclanthology.org/2025.findings-acl.1050/) `Findings`
@@ -243,6 +276,8 @@ Physiological Signals & Wearable Health
 
 Genomics, Omics & Cell Biology
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ACL&topic=omics)
+
 - [A Survey on Foundation Language Models for Single-cell Biology](https://aclanthology.org/2025.acl-long.26/)
 - [GRNFormer: A Biologically-Guided Framework for Integrating Gene Regulatory Networks into RNA Foundation Models](https://aclanthology.org/2025.findings-acl.196/) `Findings`
 - [Identifying Cellular Niches in Spatial Transcriptomics: An Investigation into the Capabilities of Large Language Models](https://aclanthology.org/2025.acl-long.455/)
@@ -255,6 +290,8 @@ Genomics, Omics & Cell Biology
 ## 药物发现、治疗与治疗规划 · 5 篇
 
 Drug Discovery, Therapeutics & Treatment Planning
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=ACL&topic=drug)
 
 - [EC-RAFT: Automated Generation of Clinical Trial Eligibility Criteria through Retrieval-Augmented Fine-Tuning](https://aclanthology.org/2025.findings-acl.491/) `Findings`
 - [PKAG-DDI: Pairwise Knowledge-Augmented Language Model for Drug-Drug Interaction Event Text Generation](https://aclanthology.org/2025.acl-long.539/)

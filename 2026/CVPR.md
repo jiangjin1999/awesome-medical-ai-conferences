@@ -10,20 +10,36 @@ IEEE/CVF Conference on Computer Vision and Pattern Recognition
 
 ## 目录
 
-| 方向 | 主题与篇数 |
-| :--- | :--- |
-| 语言与基础模型 | [医学大模型与智能体 6](#llm) · [医学视觉语言模型 21](#vlm) · [医学报告生成 8](#report) · [临床与生物医学 NLP 2](#nlp) · [基础模型与表征学习 5](#foundation) |
-| 影像与诊断 | [分割 33](#segmentation) · [诊断与检测 7](#diagnosis) · [计算病理 24](#pathology) · [重建与增强 12](#reconstruction) · [图像生成 11](#synthesis) · [配准 2](#registration) |
-| 临床与健康 | [电子病历与决策支持 3](#ehr) · [心理健康 1](#mental) |
-| 信号与机器人 | [脑机接口与神经信号 13](#neuro) · [生理信号与可穿戴设备 3](#signal) · [手术与介入机器人 11](#surgery) |
-| 生物医学 | [组学与细胞生物学 12](#omics) · [药物发现与治疗 3](#drug) |
-| 通用方法 | [可信与鲁棒 AI 3](#trust) · [数据集与基准 2](#dataset) |
+| 方向 | 分类 | 篇数 |
+| :--- | :--- | ---: |
+| 语言与基础模型 | [医学大模型与智能体](#llm) | 6 |
+|  | [医学视觉语言模型](#vlm) | 21 |
+|  | [医学报告生成](#report) | 8 |
+|  | [临床与生物医学 NLP](#nlp) | 2 |
+|  | [基础模型与表征学习](#foundation) | 5 |
+| 影像与诊断 | [分割](#segmentation) | 33 |
+|  | [诊断与检测](#diagnosis) | 7 |
+|  | [计算病理](#pathology) | 24 |
+|  | [重建与增强](#reconstruction) | 12 |
+|  | [图像生成](#synthesis) | 11 |
+|  | [配准](#registration) | 2 |
+| 临床与健康 | [电子病历与决策支持](#ehr) | 3 |
+|  | [心理健康](#mental) | 1 |
+| 信号与机器人 | [脑机接口与神经信号](#neuro) | 13 |
+|  | [生理信号与可穿戴设备](#signal) | 3 |
+|  | [手术与介入机器人](#surgery) | 11 |
+| 生物医学 | [组学与细胞生物学](#omics) | 12 |
+|  | [药物发现与治疗](#drug) | 3 |
+| 通用方法 | [可信与鲁棒 AI](#trust) | 3 |
+|  | [数据集与基准](#dataset) | 2 |
 
 <a id="llm"></a>
 
 ## 医学大语言模型、智能体与推理 · 6 篇
 
 Medical LLMs, Agents & Reasoning
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=CVPR&topic=llm)
 
 - [MedGRPO: Multi-Task Reinforcement Learning for Heterogeneous Medical Video Understanding](https://openaccess.thecvf.com/content/CVPR2026/html/Su_MedGRPO_Multi-Task_Reinforcement_Learning_for_Heterogeneous_Medical_Video_Understanding_CVPR_2026_paper.html)
 - [OctoMed: Data Recipes for State-of-the-Art Multimodal Medical Reasoning](https://openaccess.thecvf.com/content/CVPR2026/html/Ossowski_OctoMed_Data_Recipes_for_State-of-the-Art_Multimodal_Medical_Reasoning_CVPR_2026_paper.html)
@@ -39,6 +55,8 @@ Medical LLMs, Agents & Reasoning
 ## 医学视觉-语言与多模态大模型 · 21 篇
 
 Medical Vision-Language & Multimodal LLMs
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=CVPR&topic=vlm)
 
 - [BiomedCCPL: Causal Conditional Prompt Learning for Biomedical Vision-Language Models](https://openaccess.thecvf.com/content/CVPR2026/html/Cui_BiomedCCPL_Causal_Conditional_Prompt_Learning_for_Biomedical_Vision-Language_Models_CVPR_2026_paper.html)
 - [Dual-Level Confidence based Implicit Self-Refinement for Medical Visual Question Answering](https://openaccess.thecvf.com/content/CVPR2026/html/Pan_Dual-Level_Confidence_based_Implicit_Self-Refinement_for_Medical_Visual_Question_Answering_CVPR_2026_paper.html)
@@ -70,6 +88,8 @@ Medical Vision-Language & Multimodal LLMs
 
 Medical Report Generation
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=CVPR&topic=report)
+
 - [BiOTPrompt: Bidirectional Optimal Transport Guided Prompting for Disease Evolution-aware Radiology Report Generation](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_BiOTPrompt_Bidirectional_Optimal_Transport_Guided_Prompting_for_Disease_Evolution-aware_Radiology_CVPR_2026_paper.html)
 - [CURE: Curriculum-guided Multi-task Training for Reliable Anatomy Grounded Report Generation](https://openaccess.thecvf.com/content/CVPR2026/html/Messina_CURE_Curriculum-guided_Multi-task_Training_for_Reliable_Anatomy_Grounded_Report_Generation_CVPR_2026_paper.html)
 - [F\$^2\$-Assist: Multi-Phase Fetal Growth Forecast and Report Generation from Ultrasound Examination](https://openaccess.thecvf.com/content/CVPR2026/html/Pu_F2-Assist_Multi-Phase_Fetal_Growth_Forecast_and_Report_Generation_from_Ultrasound_CVPR_2026_paper.html)
@@ -87,6 +107,8 @@ Medical Report Generation
 
 Clinical & Biomedical NLP
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=CVPR&topic=nlp)
+
 - [Factorized Context Aggregation for Robust Cancer Risk Estimation via Soft Re-Ranked Retrieval and Hierarchical Anchors](https://openaccess.thecvf.com/content/CVPR2026/html/Moghadam_Factorized_Context_Aggregation_for_Robust_Cancer_Risk_Estimation_via_Soft_CVPR_2026_paper.html)
 - [Forging a Dynamic Memory: Retrieval-Guided Continual Learning for Generalist Medical Foundation Models](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Forging_a_Dynamic_Memory_Retrieval-Guided_Continual_Learning_for_Generalist_Medical_CVPR_2026_paper.html)
 
@@ -97,6 +119,8 @@ Clinical & Biomedical NLP
 ## 基础模型与多模态表征学习 · 5 篇
 
 Foundation Models & Multimodal Representation Learning
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=CVPR&topic=foundation)
 
 - [InvCoSS: Inversion-driven Continual Self-supervised Learning in Medical Multi-modal Image Pre-training](https://openaccess.thecvf.com/content/CVPR2026/html/Luo_InvCoSS_Inversion-driven_Continual_Self-supervised_Learning_in_Medical_Multi-modal_Image_Pre-training_CVPR_2026_paper.html)
 - [KAMP: Knowledge-Anchored Multimodal Pretraining Framework for Medical Image Representation](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_KAMP_Knowledge-Anchored_Multimodal_Pretraining_Framework_for_Medical_Image_Representation_CVPR_2026_paper.html)
@@ -111,6 +135,8 @@ Foundation Models & Multimodal Representation Learning
 ## 分割 · 33 篇
 
 Segmentation
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=CVPR&topic=segmentation)
 
 - [AD-GBC: Anisotropic Granular-Ball Skip-Connection Refiner for UNet-Based Medical Image Segmentation](https://openaccess.thecvf.com/content/CVPR2026/html/Shen_AD-GBC_Anisotropic_Granular-Ball_Skip-Connection_Refiner_for_UNet-Based_Medical_Image_Segmentation_CVPR_2026_paper.html)
 - [BackSplit: The Importance of Sub-dividing the Background in Biomedical Lesion Segmentation](https://openaccess.thecvf.com/content/CVPR2026/html/Saluja_BackSplit_The_Importance_of_Sub-dividing_the_Background_in_Biomedical_Lesion_CVPR_2026_paper.html)
@@ -154,6 +180,8 @@ Segmentation
 
 Diagnosis, Detection & Classification
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=CVPR&topic=diagnosis)
+
 - [Cross-domain Dual-stream Feature Disentanglement for Brain Disorder Prediction with Sparsely Labeled PET](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Cross-domain_Dual-stream_Feature_Disentanglement_for_Brain_Disorder_Prediction_with_Sparsely_CVPR_2026_paper.html)
 - [EMAD: Evidence-Centric Grounded Multimodal Diagnosis for Alzheimer's Disease](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_EMAD_Evidence-Centric_Grounded_Multimodal_Diagnosis_for_Alzheimers_Disease_CVPR_2026_paper.html)
 - [Learning Generalizable 3D Medical Image Representations from Mask-Guided Self-Supervision](https://openaccess.thecvf.com/content/CVPR2026/html/Gao_Learning_Generalizable_3D_Medical_Image_Representations_from_Mask-Guided_Self-Supervision_CVPR_2026_paper.html)
@@ -169,6 +197,8 @@ Diagnosis, Detection & Classification
 ## 计算病理 · 24 篇
 
 Computational Pathology
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=CVPR&topic=pathology)
 
 - [Act Like a Pathologist: Tissue-Aware Whole Slide Image Reasoning](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_Act_Like_a_Pathologist_Tissue-Aware_Whole_Slide_Image_Reasoning_CVPR_2026_paper.html)
 - [Adapting a Pre-trained Single-Cell Foundation Model to Spatial Gene Expression Generation from Histology Images](https://openaccess.thecvf.com/content/CVPR2026/html/Fang_Adapting_a_Pre-trained_Single-Cell_Foundation_Model_to_Spatial_Gene_Expression_CVPR_2026_paper.html)
@@ -203,6 +233,8 @@ Computational Pathology
 
 Reconstruction & Image Enhancement
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=CVPR&topic=reconstruction)
+
 - [Adaptive Anisotropic Gaussian Splatting for Multi-contrast MRI Arbitrary-Scale Super-Resolution with Anatomy Guidance](https://openaccess.thecvf.com/content/CVPR2026/html/Yan_Adaptive_Anisotropic_Gaussian_Splatting_for_Multi-contrast_MRI_Arbitrary-Scale_Super-Resolution_with_CVPR_2026_paper.html)
 - [Beyond the Static-World: Lifelong Learning for All-in-One Medical Image Restoration](https://openaccess.thecvf.com/content/CVPR2026/html/Shan_Beyond_the_Static-World_Lifelong_Learning_for_All-in-One_Medical_Image_Restoration_CVPR_2026_paper.html)
 - [Breaking the Continuum: Discrete Distribution Learning for Structural MRI Reconstruction](https://openaccess.thecvf.com/content/CVPR2026/html/Lyu_Breaking_the_Continuum_Discrete_Distribution_Learning_for_Structural_MRI_Reconstruction_CVPR_2026_paper.html)
@@ -224,6 +256,8 @@ Reconstruction & Image Enhancement
 
 Image Synthesis, Generation & Augmentation
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=CVPR&topic=synthesis)
+
 - [Anatomica: Localized Control over Geometric and Topological Properties for Anatomical Diffusion Models](https://openaccess.thecvf.com/content/CVPR2026/html/Kadry_Anatomica_Localized_Control_over_Geometric_and_Topological_Properties_for_Anatomical_CVPR_2026_paper.html)
 - [Clinically-Grounded Counterfactual Reasoning for Medical Video Diagnosis](https://openaccess.thecvf.com/content/CVPR2026/html/Gao_Clinically-Grounded_Counterfactual_Reasoning_for_Medical_Video_Diagnosis_CVPR_2026_paper.html)
 - [DARC: Dual Adjustment Reasoning with Counterfactuals for Trustworthy Chest X-ray Classification](https://openaccess.thecvf.com/content/CVPR2026/html/Liao_DARC_Dual_Adjustment_Reasoning_with_Counterfactuals_for_Trustworthy_Chest_X-ray_CVPR_2026_paper.html)
@@ -244,6 +278,8 @@ Image Synthesis, Generation & Augmentation
 
 Registration
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=CVPR&topic=registration)
+
 - [Dynamic Stream Network for Combinatorial Explosion Problem in Deformable Medical Image Registration](https://openaccess.thecvf.com/content/CVPR2026/html/Bi_Dynamic_Stream_Network_for_Combinatorial_Explosion_Problem_in_Deformable_Medical_CVPR_2026_paper.html)
 - [Learning Diffeomorphism for Medical Image Registration with Time-Embedded Architectures Using Semigroup Regularization](https://openaccess.thecvf.com/content/CVPR2026/html/Matinkia_Learning_Diffeomorphism_for_Medical_Image_Registration_with_Time-Embedded_Architectures_Using_CVPR_2026_paper.html)
 
@@ -254,6 +290,8 @@ Registration
 ## 电子病历、临床预测与决策支持 · 3 篇
 
 EHR, Clinical Prediction & Decision Support
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=CVPR&topic=ehr)
 
 - [H2-Surv: Hierarchical Hyperbolic Multimodal Representation Learning for Survival Prediction](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_H2-Surv_Hierarchical_Hyperbolic_Multimodal_Representation_Learning_for_Survival_Prediction_CVPR_2026_paper.html)
 - [MDCS-MoAME: Multi-directional Composite Scanning with Mixture of Attention and Mamba Experts for Cancer Survival Prediction](https://openaccess.thecvf.com/content/CVPR2026/html/Qu_MDCS-MoAME_Multi-directional_Composite_Scanning_with_Mixture_of_Attention_and_Mamba_CVPR_2026_paper.html)
@@ -267,6 +305,8 @@ EHR, Clinical Prediction & Decision Support
 
 Mental Health & Psychiatry
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=CVPR&topic=mental)
+
 - [Cross-Modal Guided Visual Synthesis for Data-Efficient Multimodal Depression Recognition](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Cross-Modal_Guided_Visual_Synthesis_for_Data-Efficient_Multimodal_Depression_Recognition_CVPR_2026_paper.html)
 
 [↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#mental)
@@ -276,6 +316,8 @@ Mental Health & Psychiatry
 ## 脑解码、脑机接口与神经信号 · 13 篇
 
 Brain Decoding, BCI & Neural Signals
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=CVPR&topic=neuro)
 
 - [Bridging Brain and Semantics: A Hierarchical Framework for Semantically Enhanced fMRI-to-Video Reconstruction](https://openaccess.thecvf.com/content/CVPR2026/html/Wei_Bridging_Brain_and_Semantics_A_Hierarchical_Framework_for_Semantically_Enhanced_CVPR_2026_paper.html)
 - [Can Natural Image Autoencoders Compactly Tokenize fMRI Volumes for Long-Range Dynamics Modeling?](https://openaccess.thecvf.com/content/CVPR2026/html/Kim_Can_Natural_Image_Autoencoders_Compactly_Tokenize_fMRI_Volumes_for_Long-Range_CVPR_2026_paper.html)
@@ -299,6 +341,8 @@ Brain Decoding, BCI & Neural Signals
 
 Physiological Signals & Wearable Health
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=CVPR&topic=signal)
+
 - [PHASE-Net: Physics-Grounded Harmonic Attention System for Efficient Remote Photoplethysmography Measurement](https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_PHASE-Net_Physics-Grounded_Harmonic_Attention_System_for_Efficient_Remote_Photoplethysmography_Measurement_CVPR_2026_paper.html)
 - [rPPG-VQA: A Video Quality Assessment Framework for Unsupervised rPPG Training](https://openaccess.thecvf.com/content/CVPR2026/html/Dai_rPPG-VQA_A_Video_Quality_Assessment_Framework_for_Unsupervised_rPPG_Training_CVPR_2026_paper.html)
 - [TAMER: A Tri-Modal Contrastive Alignment and Multi-Scale Embedding Refinement Framework for Zero-Shot ECG Diagnosis](https://openaccess.thecvf.com/content/CVPR2026/html/Zhou_TAMER_A_Tri-Modal_Contrastive_Alignment_and_Multi-Scale_Embedding_Refinement_Framework_CVPR_2026_paper.html)
@@ -310,6 +354,8 @@ Physiological Signals & Wearable Health
 ## 手术、内镜与介入机器人 · 11 篇
 
 Surgery, Endoscopy & Interventional Robotics
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=CVPR&topic=surgery)
 
 - [Benchmarking Endoscopic Surgical Image Restoration and Beyond](https://openaccess.thecvf.com/content/CVPR2026/html/Pei_Benchmarking_Endoscopic_Surgical_Image_Restoration_and_Beyond_CVPR_2026_paper.html)
 - [Depth Any Endoscopy: Towards Self-Supervised Generalizable Depth Estimation in Monocular Endoscopy](https://openaccess.thecvf.com/content/CVPR2026/html/Shao_Depth_Any_Endoscopy_Towards_Self-Supervised_Generalizable_Depth_Estimation_in_Monocular_CVPR_2026_paper.html)
@@ -330,6 +376,8 @@ Surgery, Endoscopy & Interventional Robotics
 ## 基因组、组学与细胞生物学 · 12 篇
 
 Genomics, Omics & Cell Biology
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=CVPR&topic=omics)
 
 - [Building Robust Vision Encoders for Cross-Dataset Evaluation in Immunofluorescent Microscopy](https://openaccess.thecvf.com/content/CVPR2026/html/Marikkar_Building_Robust_Vision_Encoders_for_Cross-Dataset_Evaluation_in_Immunofluorescent_Microscopy_CVPR_2026_paper.html)
 - [Bulk RNA-seq Guided Multi-modal Detection of Anomalous Regions in Human Cancer via Spatial Transcriptomics](https://openaccess.thecvf.com/content/CVPR2026/html/Shi_Bulk_RNA-seq_Guided_Multi-modal_Detection_of_Anomalous_Regions_in_Human_CVPR_2026_paper.html)
@@ -352,6 +400,8 @@ Genomics, Omics & Cell Biology
 
 Drug Discovery, Therapeutics & Treatment Planning
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=CVPR&topic=drug)
+
 - [Any2Any 3D Diffusion Models with Knowledge Transfer: A Radiotherapy Planning Study](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Any2Any_3D_Diffusion_Models_with_Knowledge_Transfer_A_Radiotherapy_Planning_CVPR_2026_paper.html)
 - [BiGMINT: Biologically-guided Hierarchical Multimodal Integration for Modeling Multiple Compound Activities in Drug Discovery](https://openaccess.thecvf.com/content/CVPR2026/html/Pati_BiGMINT_Biologically-guided_Hierarchical_Multimodal_Integration_for_Modeling_Multiple_Compound_Activities_CVPR_2026_paper.html)
 - [TRIDENT: A Trimodal Cascade Generative Framework for Drug and RNA-Conditioned Cellular Morphology Synthesis](https://openaccess.thecvf.com/content/CVPR2026/html/Peng_TRIDENT_A_Trimodal_Cascade_Generative_Framework_for_Drug_and_RNA-Conditioned_CVPR_2026_paper.html)
@@ -364,6 +414,8 @@ Drug Discovery, Therapeutics & Treatment Planning
 
 Trustworthy & Robust AI: Fairness, Privacy, Generalization & Explainability
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=CVPR&topic=trust)
+
 - [DK-DDIL: Adaptive Knowledge Retention for Dynamic Domain-Incremental Learning in Medical Imaging](https://openaccess.thecvf.com/content/CVPR2026/html/Ma_DK-DDIL_Adaptive_Knowledge_Retention_for_Dynamic_Domain-Incremental_Learning_in_Medical_CVPR_2026_paper.html)
 - [MedLIME: A Distribution-Aligned and Evidence-Supported Framework for Medical Saliency Explanations](https://openaccess.thecvf.com/content/CVPR2026/html/Magazine_MedLIME_A_Distribution-Aligned_and_Evidence-Supported_Framework_for_Medical_Saliency_Explanations_CVPR_2026_paper.html)
 - [TANGO: Learning Distribution-wise Foundation Prior Consistency and Instance-wise Style Calibration for Medical Image Generalization](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_TANGO_Learning_Distribution-wise_Foundation_Prior_Consistency_and_Instance-wise_Style_Calibration_CVPR_2026_paper.html)
@@ -375,6 +427,8 @@ Trustworthy & Robust AI: Fairness, Privacy, Generalization & Explainability
 ## 数据集与基准 · 2 篇
 
 Datasets & Benchmarks
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=CVPR&topic=dataset)
 
 - [RDFace: A Benchmark Dataset for Rare Disease Facial Image Analysis under Extreme Data Scarcity and Phenotype-Aware Synthetic Generation](https://openaccess.thecvf.com/content/CVPR2026/html/Feng_RDFace_A_Benchmark_Dataset_for_Rare_Disease_Facial_Image_Analysis_CVPR_2026_paper.html)
 - [SIMSPINE: A Biomechanics-Aware Simulation Framework for 3D Spine Motion Annotation and Benchmarking](https://openaccess.thecvf.com/content/CVPR2026/html/Khan_SIMSPINE_A_Biomechanics-Aware_Simulation_Framework_for_3D_Spine_Motion_Annotation_CVPR_2026_paper.html)

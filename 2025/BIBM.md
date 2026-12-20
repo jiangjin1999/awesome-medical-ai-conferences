@@ -10,20 +10,39 @@ IEEE International Conference on Bioinformatics and Biomedicine
 
 ## 目录
 
-| 方向 | 主题与篇数 |
-| :--- | :--- |
-| 语言与基础模型 | [医学大模型与智能体 47](#llm) · [医学视觉语言模型 23](#vlm) · [医学报告生成 15](#report) · [临床与生物医学 NLP 25](#nlp) · [基础模型与表征学习 19](#foundation) |
-| 影像与诊断 | [分割 152](#segmentation) · [诊断与检测 76](#diagnosis) · [计算病理 38](#pathology) · [重建与增强 30](#reconstruction) · [图像生成 24](#synthesis) · [配准 9](#registration) · [形状建模与数字孪生 3](#shape) |
-| 临床与健康 | [电子病历与决策支持 50](#ehr) · [心理健康 29](#mental) · [公共卫生 10](#publichealth) · [健康交互设计 14](#hci) |
-| 信号与机器人 | [脑机接口与神经信号 62](#neuro) · [生理信号与可穿戴设备 47](#signal) · [手术与介入机器人 23](#surgery) |
-| 生物医学 | [组学与细胞生物学 157](#omics) · [药物发现与治疗 123](#drug) |
-| 通用方法 | [可信与鲁棒 AI 34](#trust) · [其他 6](#other) |
+| 方向 | 分类 | 篇数 |
+| :--- | :--- | ---: |
+| 语言与基础模型 | [医学大模型与智能体](#llm) | 47 |
+|  | [医学视觉语言模型](#vlm) | 23 |
+|  | [医学报告生成](#report) | 15 |
+|  | [临床与生物医学 NLP](#nlp) | 25 |
+|  | [基础模型与表征学习](#foundation) | 19 |
+| 影像与诊断 | [分割](#segmentation) | 152 |
+|  | [诊断与检测](#diagnosis) | 76 |
+|  | [计算病理](#pathology) | 38 |
+|  | [重建与增强](#reconstruction) | 30 |
+|  | [图像生成](#synthesis) | 24 |
+|  | [配准](#registration) | 9 |
+|  | [形状建模与数字孪生](#shape) | 3 |
+| 临床与健康 | [电子病历与决策支持](#ehr) | 50 |
+|  | [心理健康](#mental) | 29 |
+|  | [公共卫生](#publichealth) | 10 |
+|  | [健康交互设计](#hci) | 14 |
+| 信号与机器人 | [脑机接口与神经信号](#neuro) | 62 |
+|  | [生理信号与可穿戴设备](#signal) | 47 |
+|  | [手术与介入机器人](#surgery) | 23 |
+| 生物医学 | [组学与细胞生物学](#omics) | 157 |
+|  | [药物发现与治疗](#drug) | 123 |
+| 通用方法 | [可信与鲁棒 AI](#trust) | 34 |
+|  | [其他](#other) | 6 |
 
 <a id="llm"></a>
 
 ## 医学大语言模型、智能体与推理 · 47 篇
 
 Medical LLMs, Agents & Reasoning
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=BIBM&topic=llm)
 
 - [A Causality-Driven Multi-Modal Alignment Method in Medical Classification](https://doi.org/10.1109/bibm66473.2025.11356276)
 - [A Comprehensive Benchmark of Tool-Augmented Large Language Models for Biomedical Knowledge Retrieval and Integration](https://doi.org/10.1109/bibm66473.2025.11356640)
@@ -81,6 +100,8 @@ Medical LLMs, Agents & Reasoning
 
 Medical Vision-Language & Multimodal LLMs
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=BIBM&topic=vlm)
+
 - [Advancing Reliable Medical VQA: Evaluation and Enhancement of Model Robustness](https://doi.org/10.1109/bibm66473.2025.11356296)
 - [Anatomy-Aware Adaptation of Pre-Trained Models for Medical Difference Visual Question Answering](https://doi.org/10.1109/bibm66473.2025.11356508)
 - [CLINav-GKD: Vision-Language Latent Hyperbolic Geometric Knowledge Distillation for Real-World 6-DOF Echocardiography Probe Navigation\*](https://doi.org/10.1109/bibm66473.2025.11356857)
@@ -113,6 +134,8 @@ Medical Vision-Language & Multimodal LLMs
 
 Medical Report Generation
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=BIBM&topic=report)
+
 - [BiECG-LLM: An Approach to ECG Classification and Report Generation Using a Fine-Tuned LLM with Bi-Modal ECG](https://doi.org/10.1109/bibm66473.2025.11356067)
 - [CyclicAligner: Knowledge-Enhanced Cyclical Alignment for Chest X-Ray Report Generation](https://doi.org/10.1109/bibm66473.2025.11356622)
 - [Deep Learning-based ENT Endoscopy Image Classification: A Technical Report for ENTRep 2025 Challenge](https://doi.org/10.1109/bibm66473.2025.11356461)
@@ -136,6 +159,8 @@ Medical Report Generation
 ## 临床与生物医学自然语言处理 · 25 篇
 
 Clinical & Biomedical NLP
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=BIBM&topic=nlp)
 
 - [\$\\mathrm{D}^{2}\$ KGMed: Dynamic Diagnostic Knowledge Graphs for Medical Diagnosis Prediction](https://doi.org/10.1109/bibm66473.2025.11357158)
 - [A Curriculum Learning-Based Machine Translation Model with Terminology-Constrained Decoding for Classical Chinese Medical Texts](https://doi.org/10.1109/bibm66473.2025.11356600)
@@ -171,6 +196,8 @@ Clinical & Biomedical NLP
 
 Foundation Models & Multimodal Representation Learning
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=BIBM&topic=foundation)
+
 - [A Multi-Branch Contrastive Learning Feature Fusion Network for Breast Ultrasound Images](https://doi.org/10.1109/bibm66473.2025.11356660)
 - [A Personalized Transfer Learning Framework for Myocardial Infarction Localization](https://doi.org/10.1109/bibm66473.2025.11356410)
 - [Adapting 2D Foundation Models for Parkinson's Disease Diagnosis on 3D Brain MRI Images](https://doi.org/10.1109/bibm66473.2025.11356328)
@@ -198,6 +225,8 @@ Foundation Models & Multimodal Representation Learning
 ## 分割 · 152 篇
 
 Segmentation
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=BIBM&topic=segmentation)
 
 - [A Diffusion and Spatial Prototype Learning Method for Semi-Supervised Medical Image Segmentation](https://doi.org/10.1109/bibm66473.2025.11356306)
 - [A Dual-Branch Contrastive Network Using Symmetric Counterfactual Generation for Multi-Modal Ocular Adnexal Lymphoma Segmentation](https://doi.org/10.1109/bibm66473.2025.11356729)
@@ -360,6 +389,8 @@ Segmentation
 
 Diagnosis, Detection & Classification
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=BIBM&topic=diagnosis)
+
 - [3D-HSPA: Integrating 3D Spatial Information with Hierarchical Slice-Patch Attention for Knee MRI Analysis](https://doi.org/10.1109/bibm66473.2025.11356937)
 - [A Breast Cancer Biomarker Prediction Method Based on Cross-Modal Adaptive Attention Collaboration](https://doi.org/10.1109/bibm66473.2025.11356194)
 - [A Data-Driven Brain Imaging Quantitative Trait Mediation Effect Identification Method for Alzheimer's Disease](https://doi.org/10.1109/bibm66473.2025.11356607)
@@ -445,6 +476,8 @@ Diagnosis, Detection & Classification
 
 Computational Pathology
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=BIBM&topic=pathology)
+
 - [A Hierarchical Geometry-Guided Transformer for Histological Subtyping of Primary Liver Cancer](https://doi.org/10.1109/bibm66473.2025.11357200)
 - [Active Learning for Meibomian Gland Segmentation in Infrared Meibography Images](https://doi.org/10.1109/bibm66473.2025.11356122)
 - [An End-to-End Dual-View Architecture for Spatial Clustering of Spatial Transcriptomics Data by Integrating Histology Images](https://doi.org/10.1109/bibm66473.2025.11356152)
@@ -492,6 +525,8 @@ Computational Pathology
 
 Reconstruction & Image Enhancement
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=BIBM&topic=reconstruction)
+
 - [3D CT Reconstruction from X-Ray Projections Under Simulated Clinical Conditions](https://doi.org/10.1109/bibm66473.2025.11356148)
 - [A Novel Sparse-Aware Topology Reconstruction and Global Dependency Enhanced Method for Predicting Human Microbe-Disease Associations](https://doi.org/10.1109/bibm66473.2025.11356151)
 - [A Transform-Domain Approach with Symmetric and Edge Constraints for MRI Super-Resolution](https://doi.org/10.1109/bibm66473.2025.11356362)
@@ -531,6 +566,8 @@ Reconstruction & Image Enhancement
 
 Image Synthesis, Generation & Augmentation
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=BIBM&topic=synthesis)
+
 - [Adapting Generative Foundation Models for Cross-Domain Medical Image Generation With Limited Sample Size](https://doi.org/10.1109/bibm66473.2025.11356256)
 - [AnatoMaskGAN: GNN-Driven Slice Feature Fusion and Noise Augmentation for Medical Semantic Image Synthesis](https://doi.org/10.1109/bibm66473.2025.11356443)
 - [AngioDiff: Structure-Preserving and 3D-Consistent Diffusion for CT Angiography Synthesis](https://doi.org/10.1109/bibm66473.2025.11356786)
@@ -564,6 +601,8 @@ Image Synthesis, Generation & Augmentation
 
 Registration
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=BIBM&topic=registration)
+
 - [A Survey of Medical Point Cloud Shape Learning: Registration, Reconstruction and Variation](https://doi.org/10.1109/bibm66473.2025.11357130)
 - [Edge-Guided CNN-Transformer Network for Retinal Images Registration](https://doi.org/10.1109/bibm66473.2025.11356576)
 - [From Global to Local: Mamba-Based Hierarchical Registration for Respiratory Lung Deformation](https://doi.org/10.1109/bibm66473.2025.11356220)
@@ -582,6 +621,8 @@ Registration
 
 Shape Modeling, Atlases & Digital Twins
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=BIBM&topic=shape)
+
 - [A Coarse-to-Fine Progressive Ensemble Framework for Coronary Artery Labeling](https://doi.org/10.1109/bibm66473.2025.11356701)
 - [A Multi-Modal Deep Learning Framework for Psoriasis Diagnosis by Integrating Unaffected Fingernail Morphology and Clinical Indicators](https://doi.org/10.1109/bibm66473.2025.11357204)
 - [Human Brainnetome Atlas Guided Neuromodulation Methods and Device for Brain Diseases](https://doi.org/10.1109/bibm66473.2025.11356389)
@@ -593,6 +634,8 @@ Shape Modeling, Atlases & Digital Twins
 ## 电子病历、临床预测与决策支持 · 50 篇
 
 EHR, Clinical Prediction & Decision Support
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=BIBM&topic=ehr)
 
 - [A Dynamic Bayesian Network Approach for Generating Synthetic Longitudinal Clinical Data: A Case Study on Long-Term Diabetes Outcomes](https://doi.org/10.1109/bibm66473.2025.11356456)
 - [A Flow Model with Low-Rank Transformers for Incomplete Multimodal Survival Analysis](https://doi.org/10.1109/bibm66473.2025.11356098)
@@ -653,6 +696,8 @@ EHR, Clinical Prediction & Decision Support
 
 Mental Health & Psychiatry
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=BIBM&topic=mental)
+
 - [A Multi-Modal Framework for Major Depressive Disorder Prediction Integrating Variant-Based Genomics, Wearables, and Clinical Data](https://doi.org/10.1109/bibm66473.2025.11356566)
 - [Advancing Stress Detection with Chaotic Attractor Informed Synthesis of PPG Signal](https://doi.org/10.1109/bibm66473.2025.11356883)
 - [An Auxiliary Diagnostic Method for Neurological and Psychiatric Disorders Based on Hemisynap Polarity Attention and Adversarial Training](https://doi.org/10.1109/bibm66473.2025.11356297)
@@ -691,6 +736,8 @@ Mental Health & Psychiatry
 
 Public Health & Epidemiology
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=BIBM&topic=publichealth)
+
 - [Bridging Cognitive Divide: Uncovering Cognitive Disparities among Diabetic Patients via Metaphor](https://doi.org/10.1109/bibm66473.2025.11357175)
 - [Can Herpes Zoster Vaccine Reduce Alzheimer's Disease Risk? A KG and LLMS Synergistic Integration Approach](https://doi.org/10.1109/bibm66473.2025.11356685)
 - [Digital Twin COVID Tracker Using Wastewater Data: A Middle-School Led Study Within the U.S. NSF National Research Traineeship Program Framework](https://doi.org/10.1109/bibm66473.2025.11357124)
@@ -709,6 +756,8 @@ Public Health & Epidemiology
 ## 以人为中心的健康与交互设计 · 14 篇
 
 Human-Centered Health & Interaction Design
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=BIBM&topic=hci)
 
 - [A Study on the Demographic Characteristics and Distribution Patterns of Traditional Chinese Medicine Syndromes in 12,173 Elderly Patients with Vertigo](https://doi.org/10.1109/bibm66473.2025.11356138)
 - [An Effective VAE-Based Framework with Triple-Stage Training Strategy for Generating Antibiotics Treating Salmonella](https://doi.org/10.1109/bibm66473.2025.11356246)
@@ -732,6 +781,8 @@ Human-Centered Health & Interaction Design
 ## 脑解码、脑机接口与神经信号 · 62 篇
 
 Brain Decoding, BCI & Neural Signals
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=BIBM&topic=neuro)
 
 - [A Spatio-Temporal Expert Fusion Framework Integrating Mamba and KAN for EEG Emotion Recognition](https://doi.org/10.1109/bibm66473.2025.11356326)
 - [Adaptive Progressive Attention Graph Neural Network for EEG Emotion Recognition](https://doi.org/10.1109/bibm66473.2025.11356439)
@@ -804,6 +855,8 @@ Brain Decoding, BCI & Neural Signals
 
 Physiological Signals & Wearable Health
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=BIBM&topic=signal)
+
 - [3S-ECG: Three Stage Self-Supervised Model for ECG Classification](https://doi.org/10.1109/bibm66473.2025.11356036)
 - [A Multimodal Sleep Stage Classification Model Based on Self-Supervised Pretraining and Cross-Attention Mechanism](https://doi.org/10.1109/bibm66473.2025.11357166)
 - [AdaptiveGait: A Fair-by-Design Architecture for Gait-Aware Fall Detection in Smart Walkers](https://doi.org/10.1109/bibm66473.2025.11356591)
@@ -860,6 +913,8 @@ Physiological Signals & Wearable Health
 
 Surgery, Endoscopy & Interventional Robotics
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=BIBM&topic=surgery)
+
 - [3D Venous Anatomy Analysis for Pancreatic Surgery Using Large Vision-Language Model](https://doi.org/10.1109/bibm66473.2025.11356698)
 - [A Plug-and-Play Discrepancy and Time Aware Block for Mortality Risk Prediction from Serial Electrocardiograms](https://doi.org/10.1109/bibm66473.2025.11356844)
 - [Beyond Synthetic Data: Leveraging Natural Image Pretraining and Finetuning for Mixed Exposure Correction in Capsule Endoscopy](https://doi.org/10.1109/bibm66473.2025.11356226)
@@ -891,6 +946,8 @@ Surgery, Endoscopy & Interventional Robotics
 ## 基因组、组学与细胞生物学 · 157 篇
 
 Genomics, Omics & Cell Biology
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=BIBM&topic=omics)
 
 - [A Convergence Roadmap for AI-Enabled, Omics-Guided Living-Interface Engineering. A National Science Foundation (NSF) National Research Traineeship (NRT) Initiative](https://doi.org/10.1109/bibm66473.2025.11357029)
 - [A Cross-Disease Knowledge Transfer Framework for Small-Sample Omics Analysis with GNNs](https://doi.org/10.1109/bibm66473.2025.11356578)
@@ -1058,6 +1115,8 @@ Genomics, Omics & Cell Biology
 
 Drug Discovery, Therapeutics & Treatment Planning
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=BIBM&topic=drug)
+
 - [A Conformation Enhanced Graph Attention Framework for Predicting Synergistic Drug Combinations](https://doi.org/10.1109/bibm66473.2025.11357183)
 - [A Deep Transfer Learning Method Based on Multi-Perspective Feature Alignment for Cancer Drug Response Prediction](https://doi.org/10.1109/bibm66473.2025.11357178)
 - [A Multi-Level Information Capture Model for Drug Synergy Prediction](https://doi.org/10.1109/bibm66473.2025.11356621)
@@ -1190,6 +1249,8 @@ Drug Discovery, Therapeutics & Treatment Planning
 
 Trustworthy & Robust AI: Fairness, Privacy, Generalization & Explainability
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=BIBM&topic=trust)
+
 - [A Meta-Bootstrapping Weight Network for Robust Medical Image Classification with Noisy Labels](https://doi.org/10.1109/bibm66473.2025.11356953)
 - [A Multiview Learning Pipeline for Contrast-Enhanced Mammography: Comparative Evaluation of Different Fusion Strategies](https://doi.org/10.1109/bibm66473.2025.11356777)
 - [A Tri-Factor Collaborative Optimization Federated Learning Framework for Fetal Brain Age Prediction using MRI](https://doi.org/10.1109/bibm66473.2025.11356809)
@@ -1232,6 +1293,8 @@ Trustworthy & Robust AI: Fairness, Privacy, Generalization & Explainability
 ## 其他 · 6 篇
 
 Others
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=BIBM&topic=other)
 
 - [Correlation Between Integrated Traditional Chinese and Western Medicine Therapy and Erythrocyte Sedimentation Rate in Rheumatoid Arthritis](https://doi.org/10.1109/bibm66473.2025.11356046)
 - [Intelligent Inspection of Traditional Chinese Medicine: A Brief Review](https://doi.org/10.1109/bibm66473.2025.11356347)

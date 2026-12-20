@@ -10,20 +10,37 @@ AAAI Conference on Artificial Intelligence
 
 ## 目录
 
-| 方向 | 主题与篇数 |
-| :--- | :--- |
-| 语言与基础模型 | [医学大模型与智能体 9](#llm) · [医学视觉语言模型 7](#vlm) · [医学报告生成 5](#report) · [临床与生物医学 NLP 2](#nlp) · [基础模型与表征学习 4](#foundation) |
-| 影像与诊断 | [分割 22](#segmentation) · [诊断与检测 11](#diagnosis) · [计算病理 12](#pathology) · [重建与增强 7](#reconstruction) · [图像生成 3](#synthesis) |
-| 临床与健康 | [电子病历与决策支持 3](#ehr) · [心理健康 6](#mental) · [公共卫生 3](#publichealth) |
-| 信号与机器人 | [脑机接口与神经信号 9](#neuro) · [生理信号与可穿戴设备 5](#signal) · [手术与介入机器人 3](#surgery) |
-| 生物医学 | [组学与细胞生物学 17](#omics) · [药物发现与治疗 15](#drug) |
-| 通用方法 | [可信与鲁棒 AI 11](#trust) · [数据集与基准 2](#dataset) · [其他 2](#other) |
+| 方向 | 分类 | 篇数 |
+| :--- | :--- | ---: |
+| 语言与基础模型 | [医学大模型与智能体](#llm) | 9 |
+|  | [医学视觉语言模型](#vlm) | 7 |
+|  | [医学报告生成](#report) | 5 |
+|  | [临床与生物医学 NLP](#nlp) | 2 |
+|  | [基础模型与表征学习](#foundation) | 4 |
+| 影像与诊断 | [分割](#segmentation) | 22 |
+|  | [诊断与检测](#diagnosis) | 11 |
+|  | [计算病理](#pathology) | 12 |
+|  | [重建与增强](#reconstruction) | 7 |
+|  | [图像生成](#synthesis) | 3 |
+| 临床与健康 | [电子病历与决策支持](#ehr) | 3 |
+|  | [心理健康](#mental) | 6 |
+|  | [公共卫生](#publichealth) | 3 |
+| 信号与机器人 | [脑机接口与神经信号](#neuro) | 9 |
+|  | [生理信号与可穿戴设备](#signal) | 5 |
+|  | [手术与介入机器人](#surgery) | 3 |
+| 生物医学 | [组学与细胞生物学](#omics) | 17 |
+|  | [药物发现与治疗](#drug) | 15 |
+| 通用方法 | [可信与鲁棒 AI](#trust) | 11 |
+|  | [数据集与基准](#dataset) | 2 |
+|  | [其他](#other) | 2 |
 
 <a id="llm"></a>
 
 ## 医学大语言模型、智能体与推理 · 9 篇
 
 Medical LLMs, Agents & Reasoning
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=AAAI&topic=llm)
 
 - [BSAFusion: A Bidirectional Stepwise Feature Alignment Network for Unaligned Medical Image Fusion](https://doi.org/10.1609/aaai.v39i5.32499)
 - [CareBot: A Pioneering Full-Process Open-Source Medical Language Model](https://doi.org/10.1609/aaai.v39i24.34799)
@@ -43,6 +60,8 @@ Medical LLMs, Agents & Reasoning
 
 Medical Vision-Language & Multimodal LLMs
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=AAAI&topic=vlm)
+
 - [Enhancing Vision-Language Models with Morphological and Taxonomic Knowledge: Towards Coral Recognition for Ocean Health](https://doi.org/10.1609/aaai.v39i27.35023)
 - [Fine-grained Adaptive Visual Prompt for Generative Medical Visual Question Answering](https://doi.org/10.1609/aaai.v39i9.33047)
 - [KPL: Training-Free Medical Knowledge Mining of Vision-Language Models](https://doi.org/10.1609/aaai.v39i18.34075)
@@ -59,6 +78,8 @@ Medical Vision-Language & Multimodal LLMs
 
 Medical Report Generation
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=AAAI&topic=report)
+
 - [DAMPER: A Dual-Stage Medical Report Generation Framework with Coarse-Grained MeSH Alignment and Fine-Grained Hypergraph Matching](https://doi.org/10.1609/aaai.v39i4.32393)
 - [HC-LLM: Historical-Constrained Large Language Models for Radiology Report Generation](https://doi.org/10.1609/aaai.v39i6.32596)
 - [LLM-RG4: Flexible and Factual Radiology Report Generation Across Diverse Input Contexts](https://doi.org/10.1609/aaai.v39i8.32890)
@@ -73,6 +94,8 @@ Medical Report Generation
 
 Clinical & Biomedical NLP
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=AAAI&topic=nlp)
+
 - [Incongruent Multimodal Federated Learning for Medical Vision and Language-based Multi-label Disease Detection](https://doi.org/10.1609/aaai.v39i27.35054)
 - [Medical Manifestation-Aware De-Identification](https://doi.org/10.1609/aaai.v39i25.34835)
 
@@ -83,6 +106,8 @@ Clinical & Biomedical NLP
 ## 基础模型与多模态表征学习 · 4 篇
 
 Foundation Models & Multimodal Representation Learning
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=AAAI&topic=foundation)
 
 - [AFiRe: Anatomy-Driven Self-Supervised Learning for Fine-Grained Representation in Radiographic Images](https://doi.org/10.1609/aaai.v39i18.34091)
 - [Domain Generalized Medical Landmark Detection via Robust Boundary-Aware Pre-Training](https://doi.org/10.1609/aaai.v39i3.32323)
@@ -96,6 +121,8 @@ Foundation Models & Multimodal Representation Learning
 ## 分割 · 22 篇
 
 Segmentation
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=AAAI&topic=segmentation)
 
 - [A Unified Loss for Handling Inter-Class and Intra-Class Imbalance in Medical Image Segmentation](https://doi.org/10.1609/aaai.v39i8.32956)
 - [AIF-SFDA: Autonomous Information Filter Driven Source-Free Domain Adaptation for Medical Image Segmentation](https://doi.org/10.1609/aaai.v39i5.32498)
@@ -128,6 +155,8 @@ Segmentation
 
 Diagnosis, Detection & Classification
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=AAAI&topic=diagnosis)
+
 - [Accessible, At-Home Detection of Parkinson’s Disease via Multi-Task Video Analysis](https://doi.org/10.1609/aaai.v39i27.35031)
 - [Anatomical Knowledge Mining and Matching for Semi-supervised Medical Multi-structure Detection](https://doi.org/10.1609/aaai.v39i6.32699)
 - [Autoregressive Sequence Modeling for 3D Medical Image Representation](https://doi.org/10.1609/aaai.v39i8.32848)
@@ -147,6 +176,8 @@ Diagnosis, Detection & Classification
 ## 计算病理 · 12 篇
 
 Computational Pathology
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=AAAI&topic=pathology)
 
 - [Category Prompt Mamba Network for Nuclei Segmentation and Classification](https://doi.org/10.1609/aaai.v39i10.33116)
 - [Dynamic Entity-Masked Graph Diffusion Model for Histopathology Image Representation Learning](https://doi.org/10.1609/aaai.v39i10.33202)
@@ -169,6 +200,8 @@ Computational Pathology
 
 Reconstruction & Image Enhancement
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=AAAI&topic=reconstruction)
+
 - [A Compact Implicit Neural Representation for Efficient Storage of Massive 4D Functional Magnetic Resonance Imaging](https://doi.org/10.1609/aaai.v39i5.32520)
 - [Boosting ViT-based MRI Reconstruction from the Perspectives of Frequency Modulation, Spatial Purification, and Scale Diversification](https://doi.org/10.1609/aaai.v39i6.32656)
 - [Breaking Information Isolation: Accelerating MRI via Inter-sequence Mapping and Progressive Masking](https://doi.org/10.1609/aaai.v39i10.33147)
@@ -185,6 +218,8 @@ Reconstruction & Image Enhancement
 
 Image Synthesis, Generation & Augmentation
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=AAAI&topic=synthesis)
+
 - [BLS-GAN: A Deep Layer Separation Framework for Eliminating Bone Overlap in Conventional Radiographs](https://doi.org/10.1609/aaai.v39i7.32826)
 - [DECT: Harnessing LLM-assisted Fine-Grained Linguistic Knowledge and Label-Switched and Label-Preserved Data Generation for Diagnosis of Alzheimer’s Disease](https://doi.org/10.1609/aaai.v39i23.34671)
 - [TCAM-Diff: Triplane-Aware Cross-Attention Medical Diffusion Model](https://doi.org/10.1609/aaai.v39i21.34433)
@@ -197,6 +232,8 @@ Image Synthesis, Generation & Augmentation
 
 EHR, Clinical Prediction & Decision Support
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=AAAI&topic=ehr)
+
 - [Fair Federated Survival Analysis](https://doi.org/10.1609/aaai.v39i19.34214)
 - [Integrating Sequence and Image Modeling in Irregular Medical Time Series Through Self-Supervised Learning](https://doi.org/10.1609/aaai.v39i15.33737)
 - [PersonalizedUS: Interpretable Breast Cancer Risk Assessment with Local Coverage Uncertainty Quantification](https://doi.org/10.1609/aaai.v39i27.35017)
@@ -208,6 +245,8 @@ EHR, Clinical Prediction & Decision Support
 ## 心理健康与精神疾病 · 6 篇
 
 Mental Health & Psychiatry
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=AAAI&topic=mental)
 
 - [DepMGNN: Matrixial Graph Neural Network for Video-based Automatic Depression Assessment](https://doi.org/10.1609/aaai.v39i2.32153)
 - [From Crayons to Code: AI-Driven Insights into a Child’s Mental Health Through Drawings](https://doi.org/10.1609/aaai.v39i28.35160)
@@ -224,6 +263,8 @@ Mental Health & Psychiatry
 
 Public Health & Epidemiology
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=AAAI&topic=publichealth)
+
 - [Aligning Time-series by Local Trends: Applications in Public Health](https://doi.org/10.1609/aaai.v39i27.35062)
 - [Context in Public Health for Underserved Communities: A Bayesian Approach to Online Restless Bandits](https://doi.org/10.1609/aaai.v39i27.35039)
 - [HHAN: Comprehensive Infectious Disease Source Tracing via Heterogeneous Hypergraph Neural Network](https://doi.org/10.1609/aaai.v39i1.32006)
@@ -235,6 +276,8 @@ Public Health & Epidemiology
 ## 脑解码、脑机接口与神经信号 · 9 篇
 
 Brain Decoding, BCI & Neural Signals
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=AAAI&topic=neuro)
 
 - [BrainGuard: Privacy-Preserving Multisubject Image Reconstructions from Brain Activities](https://doi.org/10.1609/aaai.v39i13.33579)
 - [BrainMAP: Learning Multiple Activation Pathways in Brain Networks](https://doi.org/10.1609/aaai.v39i13.33581)
@@ -254,6 +297,8 @@ Brain Decoding, BCI & Neural Signals
 
 Physiological Signals & Wearable Health
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=AAAI&topic=signal)
+
 - [AnchorInv: Few-Shot Class-Incremental Learning of Physiological Signals via Feature Space-Guided Inversion](https://doi.org/10.1609/aaai.v39i13.33563)
 - [Optimizing Vital Sign Monitoring in Resource-Constrained Maternal Care: An RL-Based Restless Bandit Approach](https://doi.org/10.1609/aaai.v39i28.35149)
 - [Personalized Sleep Staging Leveraging Source-free Unsupervised Domain Adaptation](https://doi.org/10.1609/aaai.v39i13.33592)
@@ -268,6 +313,8 @@ Physiological Signals & Wearable Health
 
 Surgery, Endoscopy & Interventional Robotics
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=AAAI&topic=surgery)
+
 - [Label-Efficient Data Augmentation with Video Diffusion Models for Guidewire Segmentation in Cardiac Fluoroscopy](https://doi.org/10.1609/aaai.v39i6.32675)
 - [Surgical Workflow Recognition and Blocking Effectiveness Detection in Laparoscopic Liver Resection with Pringle Maneuver](https://doi.org/10.1609/aaai.v39i3.32332)
 - [Unsupervised Photometric-Consistent Depth Estimation from Endoscopic Monocular Video](https://doi.org/10.1609/aaai.v39i5.32521)
@@ -279,6 +326,8 @@ Surgery, Endoscopy & Interventional Robotics
 ## 基因组、组学与细胞生物学 · 17 篇
 
 Genomics, Omics & Cell Biology
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=AAAI&topic=omics)
 
 - [A Simple and Comprehensive Benchmark for Single-Cell Transcriptomics](https://doi.org/10.1609/aaai.v39i1.32049)
 - [Bridging Sequence-Structure Alignment in RNA Foundation Models](https://doi.org/10.1609/aaai.v39i20.35500)
@@ -306,6 +355,8 @@ Genomics, Omics & Cell Biology
 
 Drug Discovery, Therapeutics & Treatment Planning
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=AAAI&topic=drug)
+
 - [A Deployed Online Reinforcement Learning Algorithm in an Oral Health Clinical Trial](https://doi.org/10.1609/aaai.v39i28.35143)
 - [A Spatio-temporal Cluster-aware Supervised Learning Framework for Predicting County-level Drug Overdose Deaths](https://doi.org/10.1609/aaai.v39i27.35015)
 - [Blend the Separated: Mixture of Synergistic Experts for Data-Scarcity Drug-Target Interaction Prediction](https://doi.org/10.1609/aaai.v39i21.34389)
@@ -330,6 +381,8 @@ Drug Discovery, Therapeutics & Treatment Planning
 
 Trustworthy & Robust AI: Fairness, Privacy, Generalization & Explainability
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=AAAI&topic=trust)
+
 - [A Trusted Lesion-assessment Network for Interpretable Diagnosis of Coronary Artery Disease in Coronary CT Angiography](https://doi.org/10.1609/aaai.v39i6.32642)
 - [A Unified Degradation-Robust Approach to SSL and UDA for 3D Medical Images](https://doi.org/10.1609/aaai.v39i4.32466)
 - [Adversarial Learning Under Hybrid Perturbations for Robust Acute Lymphoblastic Leukemia Classification](https://doi.org/10.1609/aaai.v39i2.32204)
@@ -350,6 +403,8 @@ Trustworthy & Robust AI: Fairness, Privacy, Generalization & Explainability
 
 Datasets & Benchmarks
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=AAAI&topic=dataset)
+
 - [CUPCase: Clinically Uncommon Patient Cases and Diagnoses Dataset](https://doi.org/10.1609/aaai.v39i27.35050)
 - [VidSole: A Multimodal Dataset for Joint Kinetics Quantification and Disease Detection with Deep Learning](https://doi.org/10.1609/aaai.v39i27.35033)
 
@@ -360,6 +415,8 @@ Datasets & Benchmarks
 ## 其他 · 2 篇
 
 Others
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=AAAI&topic=other)
 
 - [Developing a Postgraduate Program for AI in Medicine with Kern’s Six-Step Curriculum Development Approach in Singapore](https://doi.org/10.1609/aaai.v39i28.35167)
 - [Semi-Markovian Planning to Coordinate Aerial and Maritime Medical Evacuation Platforms](https://doi.org/10.1609/aaai.v39i28.35138)

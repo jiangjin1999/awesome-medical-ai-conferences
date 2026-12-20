@@ -10,17 +10,19 @@ SIAM International Conference on Data Mining
 
 ## 目录
 
-| 方向 | 主题与篇数 |
-| :--- | :--- |
-| 影像与诊断 | [分割 1](#segmentation) |
-| 临床与健康 | [电子病历与决策支持 2](#ehr) |
-| 生物医学 | [药物发现与治疗 2](#drug) |
+| 方向 | 分类 | 篇数 |
+| :--- | :--- | ---: |
+| 影像与诊断 | [分割](#segmentation) | 1 |
+| 临床与健康 | [电子病历与决策支持](#ehr) | 2 |
+| 生物医学 | [药物发现与治疗](#drug) | 2 |
 
 <a id="segmentation"></a>
 
 ## 分割 · 1 篇
 
 Segmentation
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=SDM&topic=segmentation)
 
 - [Spatially-Delineated Domain-Adapted AI Classification: An Application for Oncology Data](https://doi.org/10.1137/1.9781611978520.53)
 
@@ -32,6 +34,8 @@ Segmentation
 
 EHR, Clinical Prediction & Decision Support
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=SDM&topic=ehr)
+
 - [Constraint-Focused Training for Multistate Survival Analysis with Neural Networks](https://doi.org/10.1137/1.9781611978520.13)
 - [Domain Knowledge Augmented Contrastive Learning on Dynamic Hypergraphs for Improved Health Risk Prediction](https://doi.org/10.1137/1.9781611978520.52)
 
@@ -42,6 +46,8 @@ EHR, Clinical Prediction & Decision Support
 ## 药物发现、治疗与治疗规划 · 2 篇
 
 Drug Discovery, Therapeutics & Treatment Planning
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=SDM&topic=drug)
 
 - [AnchorDrug: A system for drug-induced gene expression prediction in new contexts through active learning](https://doi.org/10.1137/1.9781611978520.49)
 - [MEXA-CTP: Mode Experts Cross-Attention for Clinical Trial Outcome Prediction](https://doi.org/10.1137/1.9781611978520.51)

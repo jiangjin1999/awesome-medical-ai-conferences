@@ -10,20 +10,35 @@ International Joint Conference on Artificial Intelligence
 
 ## 目录
 
-| 方向 | 主题与篇数 |
-| :--- | :--- |
-| 语言与基础模型 | [医学大模型与智能体 6](#llm) · [医学视觉语言模型 3](#vlm) · [医学报告生成 2](#report) · [基础模型与表征学习 3](#foundation) |
-| 影像与诊断 | [分割 8](#segmentation) · [诊断与检测 4](#diagnosis) · [计算病理 6](#pathology) · [重建与增强 1](#reconstruction) · [图像生成 3](#synthesis) |
-| 临床与健康 | [电子病历与决策支持 8](#ehr) · [心理健康 4](#mental) · [健康交互设计 2](#hci) |
-| 信号与机器人 | [脑机接口与神经信号 4](#neuro) · [生理信号与可穿戴设备 6](#signal) |
-| 生物医学 | [组学与细胞生物学 8](#omics) · [药物发现与治疗 8](#drug) |
-| 通用方法 | [可信与鲁棒 AI 1](#trust) · [数据集与基准 1](#dataset) · [其他 1](#other) |
+| 方向 | 分类 | 篇数 |
+| :--- | :--- | ---: |
+| 语言与基础模型 | [医学大模型与智能体](#llm) | 6 |
+|  | [医学视觉语言模型](#vlm) | 3 |
+|  | [医学报告生成](#report) | 2 |
+|  | [基础模型与表征学习](#foundation) | 3 |
+| 影像与诊断 | [分割](#segmentation) | 8 |
+|  | [诊断与检测](#diagnosis) | 4 |
+|  | [计算病理](#pathology) | 6 |
+|  | [重建与增强](#reconstruction) | 1 |
+|  | [图像生成](#synthesis) | 3 |
+| 临床与健康 | [电子病历与决策支持](#ehr) | 8 |
+|  | [心理健康](#mental) | 4 |
+|  | [健康交互设计](#hci) | 2 |
+| 信号与机器人 | [脑机接口与神经信号](#neuro) | 4 |
+|  | [生理信号与可穿戴设备](#signal) | 6 |
+| 生物医学 | [组学与细胞生物学](#omics) | 8 |
+|  | [药物发现与治疗](#drug) | 8 |
+| 通用方法 | [可信与鲁棒 AI](#trust) | 1 |
+|  | [数据集与基准](#dataset) | 1 |
+|  | [其他](#other) | 1 |
 
 <a id="llm"></a>
 
 ## 医学大语言模型、智能体与推理 · 6 篇
 
 Medical LLMs, Agents & Reasoning
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=IJCAI&topic=llm)
 
 - [A Smart Multimodal Healthcare Copilot with Powerful LLM Reasoning](https://www.ijcai.org/proceedings/2025/1278) `Demo Track`
 - [Deep Reinforcement Learning for Efficient and Fair Allocation of Healthcare Resources](https://www.ijcai.org/proceedings/2025/1088) `AI and Social Good`
@@ -40,6 +55,8 @@ Medical LLMs, Agents & Reasoning
 
 Medical Vision-Language & Multimodal LLMs
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=IJCAI&topic=vlm)
+
 - [Cause-Effect Driven Optimization for Robust Medical Visual Question Answering with Language Biases](https://www.ijcai.org/proceedings/2025/280)
 - [Localizing Before Answering: A Benchmark for Grounded Medical Visual Question Answering](https://www.ijcai.org/proceedings/2025/853)
 - [MCD-CLIP: Multi-view Chest Disease Diagnosis with Disentangled CLIP](https://www.ijcai.org/proceedings/2025/79)
@@ -52,6 +69,8 @@ Medical Vision-Language & Multimodal LLMs
 
 Medical Report Generation
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=IJCAI&topic=report)
+
 - [DERI: Cross-Modal ECG Representation Learning with Deep ECG-Report Interaction](https://www.ijcai.org/proceedings/2025/537)
 - [RRG-Mamba: Efficient Radiology Report Generation with State Space Model](https://www.ijcai.org/proceedings/2025/824)
 
@@ -62,6 +81,8 @@ Medical Report Generation
 ## 基础模型与多模态表征学习 · 3 篇
 
 Foundation Models & Multimodal Representation Learning
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=IJCAI&topic=foundation)
 
 - [A Medical Image Classification Network Based on Multi-View Consistent Momentum Contrastive Learning](https://www.ijcai.org/proceedings/2025/82)
 - [CureGraph: Contrastive Multi-Modal Graph Representation Learning for Urban Living Circle Health Profiling and Prediction (Abstract Reprint)](https://www.ijcai.org/proceedings/2025/1228) `Journal Track`
@@ -74,6 +95,8 @@ Foundation Models & Multimodal Representation Learning
 ## 分割 · 8 篇
 
 Segmentation
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=IJCAI&topic=segmentation)
 
 - [CFII-Net: Explicit Class Embeddings and Feature Maps Through Iterative Interaction for Boosting Medical Image Segmentation](https://www.ijcai.org/proceedings/2025/283)
 - [Concentrate on Weakness: Mining Hard Prototypes for Few-Shot Medical Image Segmentation](https://www.ijcai.org/proceedings/2025/139)
@@ -92,6 +115,8 @@ Segmentation
 
 Diagnosis, Detection & Classification
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=IJCAI&topic=diagnosis)
+
 - [Community-Aware Graph Transformer for Brain Disorder Identification](https://www.ijcai.org/proceedings/2025/467)
 - [Data-Centric AI for Chest X-Ray Analysis in Resource-Constrained Settings](https://www.ijcai.org/proceedings/2025/1237) `Doctoral Consortium`
 - [EchoGPT: An Interactive Cardiac Function Assessment Model for Echocardiogram Videos](https://www.ijcai.org/proceedings/2025/874)
@@ -104,6 +129,8 @@ Diagnosis, Detection & Classification
 ## 计算病理 · 6 篇
 
 Computational Pathology
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=IJCAI&topic=pathology)
 
 - [A Survey of Pathology Foundation Model: Progress and Future Directions](https://www.ijcai.org/proceedings/2025/1193) `Survey Track`
 - [Advancing Stain Transfer for Multi-Biomarkers: A Human Annotation-Free Method Based on Auxiliary Task Supervision](https://www.ijcai.org/proceedings/2025/236)
@@ -120,6 +147,8 @@ Computational Pathology
 
 Reconstruction & Image Enhancement
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=IJCAI&topic=reconstruction)
+
 - [Outstanding Orthodontist: No More Artifactual Teeth in Talking Face](https://www.ijcai.org/proceedings/2025/211)
 
 [↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#reconstruction)
@@ -129,6 +158,8 @@ Reconstruction & Image Enhancement
 ## 图像合成、生成与数据增强 · 3 篇
 
 Image Synthesis, Generation & Augmentation
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=IJCAI&topic=synthesis)
 
 - [DFCA: Disentangled Feature Contrastive Learning and Augmentation for Fairer Dermatological Diagnostics](https://www.ijcai.org/proceedings/2025/73)
 - [MedDiT: A Knowledge-Controlled Diffusion Transformer Framework for Dynamic Medical Image Generation in Virtual Simulated Patient](https://www.ijcai.org/proceedings/2025/1267) `Demo Track`
@@ -141,6 +172,8 @@ Image Synthesis, Generation & Augmentation
 ## 电子病历、临床预测与决策支持 · 8 篇
 
 EHR, Clinical Prediction & Decision Support
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=IJCAI&topic=ehr)
 
 - [AI Diagnostic Assistant (AIDA): A Predictive Model for Diagnoses from Health Records in Clinical Decision Support Systems](https://www.ijcai.org/proceedings/2025/1098) `AI and Social Good`
 - [AI-Assisted Triage and Decision Support of Head and Neck Cancer Screening and Diagnosis in Low-Resourced Settings](https://www.ijcai.org/proceedings/2025/1087) `AI and Social Good`
@@ -159,6 +192,8 @@ EHR, Clinical Prediction & Decision Support
 
 Mental Health & Psychiatry
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=IJCAI&topic=mental)
+
 - [KnowMDD: Knowledge-guided Cross Contrastive Learning for Major Depressive Disorder Diagnosis](https://www.ijcai.org/proceedings/2025/838)
 - [SAHAY: Multimodal, Privacy-Preserving AI for Suicide Risk Detection and Intervention in India](https://www.ijcai.org/proceedings/2025/1096) `AI and Social Good`
 - [Taking STEPS Forward: Enhancing Online Peer-Counseling with Schema Therapy via Socratic Questioning](https://www.ijcai.org/proceedings/2025/1248) `Demo Track`
@@ -172,6 +207,8 @@ Mental Health & Psychiatry
 
 Human-Centered Health & Interaction Design
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=IJCAI&topic=hci)
+
 - [AI-Assisted Human-Pet Artistic Musical Co-Creation for Wellness Therapy](https://www.ijcai.org/proceedings/2025/1135) `AI, Arts & Creativity`
 - [Leveraging Artificial Intelligence to Bridge Gaps in Pediatric Oncology Care for Marginalized Spanish-Speaking Communities](https://www.ijcai.org/proceedings/2025/1085) `AI and Social Good`
 
@@ -182,6 +219,8 @@ Human-Centered Health & Interaction Design
 ## 脑解码、脑机接口与神经信号 · 4 篇
 
 Brain Decoding, BCI & Neural Signals
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=IJCAI&topic=neuro)
 
 - [A Correlation Manifold Self-Attention Network for EEG Decoding](https://www.ijcai.org/proceedings/2025/598)
 - [Category-aware EEG Image Generation Based on Wavelet Transform and Contrast Semantic Loss](https://www.ijcai.org/proceedings/2025/881)
@@ -195,6 +234,8 @@ Brain Decoding, BCI & Neural Signals
 ## 生理信号与可穿戴健康 · 6 篇
 
 Physiological Signals & Wearable Health
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=IJCAI&topic=signal)
 
 - [DiffECG: Diffusion Model-Powered Label-Efficient and Personalized Arrhythmia Diagnosis](https://www.ijcai.org/proceedings/2025/890)
 - [Early Detection of Patient Deterioration from Real-Time Wearable Monitoring System](https://www.ijcai.org/proceedings/2025/1097) `AI and Social Good`
@@ -210,6 +251,8 @@ Physiological Signals & Wearable Health
 ## 基因组、组学与细胞生物学 · 8 篇
 
 Genomics, Omics & Cell Biology
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=IJCAI&topic=omics)
 
 - [Conditional Causal Representation Learning for Heterogeneous Single-cell RNA Data Integration and Prediction](https://www.ijcai.org/proceedings/2025/822)
 - [CycSeq: Leveraging Cyclic Data Generation for Accurate Perturbation Prediction in Single-Cell RNA-Seq](https://www.ijcai.org/proceedings/2025/1031) `AI4Tech: AI Enabling Technologies`
@@ -228,6 +271,8 @@ Genomics, Omics & Cell Biology
 
 Drug Discovery, Therapeutics & Treatment Planning
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=IJCAI&topic=drug)
+
 - [Antibody Design and Optimization with Multi-scale Equivariant Graph Diffusion Models for Accurate Complex Antigen Binding](https://www.ijcai.org/proceedings/2025/303)
 - [ARMR: Adaptively Responsive Network for Medication Recommendation](https://www.ijcai.org/proceedings/2025/871)
 - [Diversity-Aware Reinforcement Learning for de novo Drug Design](https://www.ijcai.org/proceedings/2025/1022) `AI4Tech: AI Enabling Technologies`
@@ -245,6 +290,8 @@ Drug Discovery, Therapeutics & Treatment Planning
 
 Trustworthy & Robust AI: Fairness, Privacy, Generalization & Explainability
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=IJCAI&topic=trust)
+
 - [Explainability Through Human-Centric Design for XAI in Lung Cancer Detection](https://www.ijcai.org/proceedings/2025/1147) `Human-Centred AI`
 
 [↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#trust)
@@ -255,6 +302,8 @@ Trustworthy & Robust AI: Fairness, Privacy, Generalization & Explainability
 
 Datasets & Benchmarks
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=IJCAI&topic=dataset)
+
 - [Multimodal Retina Image Analysis Survey: Datasets, Tasks and Methods](https://www.ijcai.org/proceedings/2025/1182) `Survey Track`
 
 [↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#dataset)
@@ -264,6 +313,8 @@ Datasets & Benchmarks
 ## 其他 · 1 篇
 
 Others
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=IJCAI&topic=other)
 
 - [Machine Learning Driven Optimization of Fe-Based TMCs for Photodynamic Therapy](https://www.ijcai.org/proceedings/2025/1269) `Demo Track`
 

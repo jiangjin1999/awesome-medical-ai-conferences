@@ -10,20 +10,34 @@ Annual Meeting of the Association for Computational Linguistics
 
 ## 目录
 
-| 方向 | 主题与篇数 |
-| :--- | :--- |
-| 语言与基础模型 | [医学大模型与智能体 59](#llm) · [医学视觉语言模型 15](#vlm) · [医学报告生成 12](#report) · [临床与生物医学 NLP 7](#nlp) · [基础模型与表征学习 1](#foundation) |
-| 影像与诊断 | [图像生成 5](#synthesis) |
-| 临床与健康 | [电子病历与决策支持 14](#ehr) · [心理健康 45](#mental) · [公共卫生 2](#publichealth) · [健康交互设计 3](#hci) |
-| 信号与机器人 | [脑机接口与神经信号 1](#neuro) · [生理信号与可穿戴设备 4](#signal) · [手术与介入机器人 1](#surgery) · [康复与辅助技术 1](#rehab) |
-| 生物医学 | [组学与细胞生物学 6](#omics) · [药物发现与治疗 4](#drug) |
-| 通用方法 | [可信与鲁棒 AI 2](#trust) · [数据集与基准 3](#dataset) |
+| 方向 | 分类 | 篇数 |
+| :--- | :--- | ---: |
+| 语言与基础模型 | [医学大模型与智能体](#llm) | 59 |
+|  | [医学视觉语言模型](#vlm) | 15 |
+|  | [医学报告生成](#report) | 12 |
+|  | [临床与生物医学 NLP](#nlp) | 7 |
+|  | [基础模型与表征学习](#foundation) | 1 |
+| 影像与诊断 | [图像生成](#synthesis) | 5 |
+| 临床与健康 | [电子病历与决策支持](#ehr) | 14 |
+|  | [心理健康](#mental) | 45 |
+|  | [公共卫生](#publichealth) | 2 |
+|  | [健康交互设计](#hci) | 3 |
+| 信号与机器人 | [脑机接口与神经信号](#neuro) | 1 |
+|  | [生理信号与可穿戴设备](#signal) | 4 |
+|  | [手术与介入机器人](#surgery) | 1 |
+|  | [康复与辅助技术](#rehab) | 1 |
+| 生物医学 | [组学与细胞生物学](#omics) | 6 |
+|  | [药物发现与治疗](#drug) | 4 |
+| 通用方法 | [可信与鲁棒 AI](#trust) | 2 |
+|  | [数据集与基准](#dataset) | 3 |
 
 <a id="llm"></a>
 
 ## 医学大语言模型、智能体与推理 · 59 篇
 
 Medical LLMs, Agents & Reasoning
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=ACL&topic=llm)
 
 - ["Excuse me, may I say something..." CoLabScience, A Proactive AI Assistant for Biomedical Discovery and LLM-Expert Collaborations](https://aclanthology.org/2026.acl-long.1671/)
 - [A Herd of Language Models Makes a Better Zero-shot Annotator for Clinical Named Entity Recognition](https://aclanthology.org/2026.findings-acl.599/) `Findings`
@@ -93,6 +107,8 @@ Medical LLMs, Agents & Reasoning
 
 Medical Vision-Language & Multimodal LLMs
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=ACL&topic=vlm)
+
 - [Act as you think: Reinforcing Consistent Reasoning in Medical Visual Question Answering](https://aclanthology.org/2026.acl-long.81/)
 - [Benchmarking Egocentric Clinical Intent Understanding Capability for Medical Multimodal Large Language Models](https://aclanthology.org/2026.acl-long.1228/)
 - [Beyond Single View: A Comprehensive Benchmark for Medical Multimodal Large Language Models on Multi-Image Understanding](https://aclanthology.org/2026.acl-long.1263/)
@@ -117,6 +133,8 @@ Medical Vision-Language & Multimodal LLMs
 
 Medical Report Generation
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=ACL&topic=report)
+
 - [CPR-RAG: Clinical Prior-Regularized Retrieval for Anatomy-Aware 3D CT Report Generation](https://aclanthology.org/2026.acl-long.1411/)
 - [CT-FineBench: A Diagnostic Fidelity Benchmark for Fine-Grained Evaluation of CT Report Generation](https://aclanthology.org/2026.acl-long.2038/)
 - [EchoMLLM: Incentivizing Echocardiographic Video Understanding with Keyframe Grounding and Report Generation](https://aclanthology.org/2026.findings-acl.1001/) `Findings`
@@ -138,6 +156,8 @@ Medical Report Generation
 
 Clinical & Biomedical NLP
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=ACL&topic=nlp)
+
 - [Benchmarking and Enabling Efficient Chinese Medical Retrieval via Asymmetric Encoders](https://aclanthology.org/2026.acl-long.916/)
 - [BioHiCL: Hierarchical Multi-Label Contrastive Learning for Biomedical Retrieval with MeSH Labels](https://aclanthology.org/2026.acl-short.62/) `Short`
 - [Budget-Aware Routing for Long Clinical Text](https://aclanthology.org/2026.findings-acl.2114/) `Findings`
@@ -154,6 +174,8 @@ Clinical & Biomedical NLP
 
 Foundation Models & Multimodal Representation Learning
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=ACL&topic=foundation)
+
 - [Biomed-Enriched: Data-Efficient Biomedical Pretraining via Paragraph-Level Annotation](https://aclanthology.org/2026.findings-acl.1713/) `Findings`
 
 [↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#foundation)
@@ -163,6 +185,8 @@ Foundation Models & Multimodal Representation Learning
 ## 图像合成、生成与数据增强 · 5 篇
 
 Image Synthesis, Generation & Augmentation
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=ACL&topic=synthesis)
 
 - [DualAlign: Generating Clinically Grounded Synthetic Data](https://aclanthology.org/2026.findings-acl.1405/) `Findings`
 - [Eliciting Medical Reasoning with Knowledge-enhanced Data Synthesis: A Semi-Supervised Reinforcement Learning Approach](https://aclanthology.org/2026.findings-acl.137/) `Findings`
@@ -177,6 +201,8 @@ Image Synthesis, Generation & Augmentation
 ## 电子病历、临床预测与决策支持 · 14 篇
 
 EHR, Clinical Prediction & Decision Support
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=ACL&topic=ehr)
 
 - [Beyond Benchmarks: A Capability-Based Maturity Model for Systematic AI Integration in Hospitals](https://aclanthology.org/2026.findings-acl.1047/) `Findings`
 - [Beyond the Individual: Virtualizing Multi-Disciplinary Reasoning for Clinical Intake via Collaborative Agents](https://aclanthology.org/2026.findings-acl.789/) `Findings`
@@ -200,6 +226,8 @@ EHR, Clinical Prediction & Decision Support
 ## 心理健康与精神疾病 · 45 篇
 
 Mental Health & Psychiatry
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=ACL&topic=mental)
 
 - [Anonpsy: A Graph-Based Framework for Structure-Preserving De-identification of Psychiatric Narratives](https://aclanthology.org/2026.findings-acl.963/) `Findings`
 - [Auditing LLM Responses to Harmful Stereotypes Targeting Mental Health Groups](https://aclanthology.org/2026.findings-acl.2010/) `Findings`
@@ -255,6 +283,8 @@ Mental Health & Psychiatry
 
 Public Health & Epidemiology
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=ACL&topic=publichealth)
+
 - [Beyond the Crowd: LLM-Augmented Community Notes for Governing Health Misinformation](https://aclanthology.org/2026.acl-long.233/)
 - [MED-COREASONER: Reducing Language Disparities in Medical Reasoning via Language-Informed Co-Reasoning](https://aclanthology.org/2026.acl-long.1140/)
 
@@ -265,6 +295,8 @@ Public Health & Epidemiology
 ## 以人为中心的健康与交互设计 · 3 篇
 
 Human-Centered Health & Interaction Design
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=ACL&topic=hci)
 
 - [Empathy Applicability Modeling for General Health Queries](https://aclanthology.org/2026.findings-acl.1983/) `Findings`
 - [Learning What to Ignore: Mitigating Negative Transfer in Medical Knowledge Fusion via Clinical Task-Adaptive Selection](https://aclanthology.org/2026.acl-long.1067/)
@@ -278,6 +310,8 @@ Human-Centered Health & Interaction Design
 
 Brain Decoding, BCI & Neural Signals
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=ACL&topic=neuro)
+
 - [Language Reconstruction with Brain Predictive Coding from fMRI Data](https://aclanthology.org/2026.acl-long.949/)
 
 [↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#neuro)
@@ -287,6 +321,8 @@ Brain Decoding, BCI & Neural Signals
 ## 生理信号与可穿戴健康 · 4 篇
 
 Physiological Signals & Wearable Health
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=ACL&topic=signal)
 
 - [emg2speech: synthesizing speech from electromyography using self-supervised speech models](https://aclanthology.org/2026.acl-long.750/)
 - [From Prediction to Intervention: Personalized Meal-Level Glucose Regulation via an LLM Agent](https://aclanthology.org/2026.findings-acl.1087/) `Findings`
@@ -301,6 +337,8 @@ Physiological Signals & Wearable Health
 
 Surgery, Endoscopy & Interventional Robotics
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=ACL&topic=surgery)
+
 - [Safety-Utility Conflicts Are Not Global: Surgical Alignment via Head-Level Diagnosis](https://aclanthology.org/2026.acl-long.340/)
 
 [↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#surgery)
@@ -311,6 +349,8 @@ Surgery, Endoscopy & Interventional Robotics
 
 Rehabilitation, Prosthetics & Assistive Technology
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=ACL&topic=rehab)
+
 - [Non-invasive electromyographic speech neuroprosthesis: a geometric perspective](https://aclanthology.org/2026.findings-acl.564/) `Findings`
 
 [↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#rehab)
@@ -320,6 +360,8 @@ Rehabilitation, Prosthetics & Assistive Technology
 ## 基因组、组学与细胞生物学 · 6 篇
 
 Genomics, Omics & Cell Biology
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=ACL&topic=omics)
 
 - [AgentGC: Evolutionary Learning-based Lossless Compression for Genomics Data with LLM-driven Multiple Agent](https://aclanthology.org/2026.findings-acl.131/) `Findings`
 - [AROMA: Augmented Reasoning Over a Multimodal Architecture for Virtual Cell Genetic Perturbation Modeling](https://aclanthology.org/2026.findings-acl.1594/) `Findings`
@@ -336,6 +378,8 @@ Genomics, Omics & Cell Biology
 
 Drug Discovery, Therapeutics & Treatment Planning
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=ACL&topic=drug)
+
 - [Applicability Condition Extraction for Therapeutic Drug-Disease Relations](https://aclanthology.org/2026.findings-acl.154/) `Findings`
 - [PsychePass: Calibrating LLM Therapeutic Competence via Trajectory-Anchored Tournaments](https://aclanthology.org/2026.findings-acl.1993/) `Findings`
 - [StoryMI: Steerable Multi-Agent Therapeutic Dialogue Generation](https://aclanthology.org/2026.findings-acl.468/) `Findings`
@@ -349,6 +393,8 @@ Drug Discovery, Therapeutics & Treatment Planning
 
 Trustworthy & Robust AI: Fairness, Privacy, Generalization & Explainability
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=ACL&topic=trust)
+
 - [From Regulatory Approvals to Patents: Cross-Domain Linking for Cardiovascular Device Traceability](https://aclanthology.org/2026.acl-long.1611/)
 - [MedScore: Generalizable Factuality Evaluation of Open-ended Long-form Medical Answers by Domain-adapted Claim Decomposition and Verification](https://aclanthology.org/2026.findings-acl.693/) `Findings`
 
@@ -359,6 +405,8 @@ Trustworthy & Robust AI: Fairness, Privacy, Generalization & Explainability
 ## 数据集与基准 · 3 篇
 
 Datasets & Benchmarks
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=ACL&topic=dataset)
 
 - [HCFD: A Benchmark for Audio Deepfake Detection in Healthcare](https://aclanthology.org/2026.findings-acl.1739/) `Findings`
 - [Inflated Excellence or True Performance? Rethinking Medical Diagnostic Benchmarks with Dynamic Evaluation](https://aclanthology.org/2026.acl-long.1218/)

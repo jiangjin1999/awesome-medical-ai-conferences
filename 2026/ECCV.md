@@ -10,20 +10,35 @@ European Conference on Computer Vision
 
 ## 目录
 
-| 方向 | 主题与篇数 |
-| :--- | :--- |
-| 语言与基础模型 | [医学大模型与智能体 6](#llm) · [医学视觉语言模型 10](#vlm) · [医学报告生成 8](#report) · [临床与生物医学 NLP 2](#nlp) · [基础模型与表征学习 1](#foundation) |
-| 影像与诊断 | [分割 20](#segmentation) · [诊断与检测 7](#diagnosis) · [计算病理 17](#pathology) · [重建与增强 14](#reconstruction) · [图像生成 9](#synthesis) · [配准 1](#registration) |
-| 临床与健康 | [电子病历与决策支持 3](#ehr) · [心理健康 1](#mental) |
-| 信号与机器人 | [脑机接口与神经信号 5](#neuro) · [生理信号与可穿戴设备 6](#signal) · [手术与介入机器人 2](#surgery) · [康复与辅助技术 1](#rehab) |
-| 生物医学 | [组学与细胞生物学 8](#omics) |
-| 通用方法 | [数据集与基准 1](#dataset) |
+| 方向 | 分类 | 篇数 |
+| :--- | :--- | ---: |
+| 语言与基础模型 | [医学大模型与智能体](#llm) | 6 |
+|  | [医学视觉语言模型](#vlm) | 10 |
+|  | [医学报告生成](#report) | 8 |
+|  | [临床与生物医学 NLP](#nlp) | 2 |
+|  | [基础模型与表征学习](#foundation) | 1 |
+| 影像与诊断 | [分割](#segmentation) | 20 |
+|  | [诊断与检测](#diagnosis) | 7 |
+|  | [计算病理](#pathology) | 17 |
+|  | [重建与增强](#reconstruction) | 14 |
+|  | [图像生成](#synthesis) | 9 |
+|  | [配准](#registration) | 1 |
+| 临床与健康 | [电子病历与决策支持](#ehr) | 3 |
+|  | [心理健康](#mental) | 1 |
+| 信号与机器人 | [脑机接口与神经信号](#neuro) | 5 |
+|  | [生理信号与可穿戴设备](#signal) | 6 |
+|  | [手术与介入机器人](#surgery) | 2 |
+|  | [康复与辅助技术](#rehab) | 1 |
+| 生物医学 | [组学与细胞生物学](#omics) | 8 |
+| 通用方法 | [数据集与基准](#dataset) | 1 |
 
 <a id="llm"></a>
 
 ## 医学大语言模型、智能体与推理 · 6 篇
 
 Medical LLMs, Agents & Reasoning
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=ECCV&topic=llm)
 
 - [Beyond Isolated Scans: Cross-Phase Alignment of Structure and Topology for 3D Medical Pretraining](https://doi.org/10.1007/978-3-032-37419-6_24)
 - [BioMedVR: Confusion-Aware Mixture-of-Prompt Experts for Biomedical Visual Reprogramming](https://doi.org/10.1007/978-3-032-37490-5_3)
@@ -39,6 +54,8 @@ Medical LLMs, Agents & Reasoning
 ## 医学视觉-语言与多模态大模型 · 10 篇
 
 Medical Vision-Language & Multimodal LLMs
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=ECCV&topic=vlm)
 
 - [Clinical Cognition Alignment for Gastrointestinal Diagnosis with Multimodal LLMs](https://doi.org/10.1007/978-3-032-37242-0_16)
 - [Do Multimodal LLMs Understand Intraoral Dental Data? Dataset, Platform, and Baselines](https://doi.org/10.1007/978-3-032-37574-2_26)
@@ -59,6 +76,8 @@ Medical Vision-Language & Multimodal LLMs
 
 Medical Report Generation
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=ECCV&topic=report)
+
 - [DiffVP: Differential Visual Semantic Prompting for LLM-Based CT Report Generation](https://doi.org/10.1007/978-3-032-37314-4_15)
 - [ECHO: Efficient Chest X-Ray Report Generation with One-Step Block Diffusion](https://doi.org/10.1007/978-3-032-37350-2_14)
 - [Linguistically-Aligned and Visually-Grounded Preference Optimization for Clinically-Augmented Medical Report Generation](https://doi.org/10.1007/978-3-032-37211-6_11)
@@ -76,6 +95,8 @@ Medical Report Generation
 
 Clinical & Biomedical NLP
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=ECCV&topic=nlp)
+
 - [Comprehensive Language–Image Pre-training for 3D Medical Image Understanding](https://doi.org/10.1007/978-3-032-37624-4_24)
 - [PhenoLIP: Phenotype Guided Medical Vision–Language Pretraining](https://doi.org/10.1007/978-3-032-37592-6_7)
 
@@ -87,6 +108,8 @@ Clinical & Biomedical NLP
 
 Foundation Models & Multimodal Representation Learning
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=ECCV&topic=foundation)
+
 - [Adapting Video Foundation Models to 3D Medical Volumes via Latent Trajectory Priors](https://doi.org/10.1007/978-3-032-37517-9_9)
 
 [↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#foundation)
@@ -96,6 +119,8 @@ Foundation Models & Multimodal Representation Learning
 ## 分割 · 20 篇
 
 Segmentation
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=ECCV&topic=segmentation)
 
 - [A Dual-Space Patch-Driven Complementary Learning Framework for Semi-Supervised Multi-organ Segmentation](https://doi.org/10.1007/978-3-032-37429-5_21)
 - [Atlas is Your Perfect Context: One-Shot Customization for Generalizable Foundational Medical Image Segmentation](https://doi.org/10.1007/978-3-032-37255-0_30)
@@ -126,6 +151,8 @@ Segmentation
 
 Diagnosis, Detection & Classification
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=ECCV&topic=diagnosis)
+
 - [AlphaRAD: Grounded Zero-Shot Classification in Chest Radiology via \$\$\\alpha \$\$-Corrected Binary Cross Entropy and Factorized Latent Supervision](https://doi.org/10.1007/978-3-032-37372-4_36)
 - [CerDETR: Cell-Prior Empowered DETR for Cervical Lesion Detection](https://doi.org/10.1007/978-3-032-37592-6_2)
 - [Equivariant Symmetry-Aware Head Pose Estimation for Fetal MRI](https://doi.org/10.1007/978-3-032-37577-3_21)
@@ -141,6 +168,8 @@ Diagnosis, Detection & Classification
 ## 计算病理 · 17 篇
 
 Computational Pathology
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=ECCV&topic=pathology)
 
 - [Compact and Structurally Transparent Cervical Cytology with Geometry-Driven Features and Closed-Form Attention](https://doi.org/10.1007/978-3-032-37098-3_34)
 - [From Multi-resolution Cells to Gigapixel Whole Slide Images Foundation Model for Computational Pathology](https://doi.org/10.1007/978-3-032-36969-7_9)
@@ -168,6 +197,8 @@ Computational Pathology
 
 Reconstruction & Image Enhancement
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=ECCV&topic=reconstruction)
+
 - [DRIFT: Difficulty-Aware Rectified Flows for Through-Plane MRI Super-Resolution](https://doi.org/10.1007/978-3-032-37035-8_24)
 - [Dual-Prior Guided Null-Space Learning with Mixture-of-Splines for Arbitrary Medical Slice Super-Resolution](https://doi.org/10.1007/978-3-032-37321-2_33)
 - [FaCT-GS: Fast and Scalable CT Reconstruction with Gaussian Splatting](https://doi.org/10.1007/978-3-032-37464-6_13)
@@ -191,6 +222,8 @@ Reconstruction & Image Enhancement
 
 Image Synthesis, Generation & Augmentation
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=ECCV&topic=synthesis)
+
 - [Discrete Diffusion Models with MLLMs for Unified Medical Multimodal Generation](https://doi.org/10.1007/978-3-032-37550-6_30)
 - [Multi-channel Uncertainty-Weighted Score Matching for Conditional Diffusion in Medical UDA](https://doi.org/10.1007/978-3-032-37020-4_32)
 - [Posterior Samplings are Missing Modalities Generators for Medical Image Translation](https://doi.org/10.1007/978-3-032-37242-0_13)
@@ -209,6 +242,8 @@ Image Synthesis, Generation & Augmentation
 
 Registration
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=ECCV&topic=registration)
+
 - [Foundation-Guided Representation Alignment for Multimodal Medical Image Registration](https://doi.org/10.1007/978-3-032-37435-6_28)
 
 [↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#registration)
@@ -218,6 +253,8 @@ Registration
 ## 电子病历、临床预测与决策支持 · 3 篇
 
 EHR, Clinical Prediction & Decision Support
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=ECCV&topic=ehr)
 
 - [CLARITY: Medical World Model for Guiding Treatment Decisions by Simulating Context-Aware Disease Trajectories](https://doi.org/10.1007/978-3-032-37038-9_12)
 - [Physics-Grounded Disentangled Flow Modeling for Brain Disease Progression Trajectory](https://doi.org/10.1007/978-3-032-37350-2_22)
@@ -231,6 +268,8 @@ EHR, Clinical Prediction & Decision Support
 
 Mental Health & Psychiatry
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=ECCV&topic=mental)
+
 - [FedMental: Topology-Aware Federated Prototype Learning for Polymorphic Multimodal Psychiatry](https://doi.org/10.1007/978-3-032-37464-6_34)
 
 [↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#mental)
@@ -240,6 +279,8 @@ Mental Health & Psychiatry
 ## 脑解码、脑机接口与神经信号 · 5 篇
 
 Brain Decoding, BCI & Neural Signals
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=ECCV&topic=neuro)
 
 - [BrainRiem: Riemannian Prototype Learning for Source-Free Cross-Site Brain Network Diagnosis](https://doi.org/10.1007/978-3-032-37174-4_18)
 - [CortexVideo: A Semantic-Spatial Dual-Anchor Framework for High-Fidelity fMRI-to-Video Reconstruction](https://doi.org/10.1007/978-3-032-37314-4_37)
@@ -254,6 +295,8 @@ Brain Decoding, BCI & Neural Signals
 ## 生理信号与可穿戴健康 · 6 篇
 
 Physiological Signals & Wearable Health
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=ECCV&topic=signal)
 
 - [EgoHRV: Continuous Heart Rate Variability Estimation from Egocentric Systems for Autonomic Response and Skill Assessment](https://doi.org/10.1007/978-3-032-37095-2_32)
 - [FreqPhys: Repurposing Implicit Physiological Frequency Prior for Robust Remote Photoplethysmography](https://doi.org/10.1007/978-3-032-37432-5_28)
@@ -270,6 +313,8 @@ Physiological Signals & Wearable Health
 
 Surgery, Endoscopy & Interventional Robotics
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=ECCV&topic=surgery)
+
 - [EraseSAE: Surgical Concept Erasure in Text-to-Video Diffusion Models via Sparse Autoencoders](https://doi.org/10.1007/978-3-032-37718-0_21)
 - [iMED: A Multi-endoscope Dataset for Surgical 3D Perception](https://doi.org/10.1007/978-3-032-37393-9_19)
 
@@ -281,6 +326,8 @@ Surgery, Endoscopy & Interventional Robotics
 
 Rehabilitation, Prosthetics & Assistive Technology
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=ECCV&topic=rehab)
+
 - [Prosthesis-Aware 3D Human Pose Estimation: A Dataset and Benchmark for RSP Users](https://doi.org/10.1007/978-3-032-37095-2_24)
 
 [↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#rehab)
@@ -290,6 +337,8 @@ Rehabilitation, Prosthetics & Assistive Technology
 ## 基因组、组学与细胞生物学 · 8 篇
 
 Genomics, Omics & Cell Biology
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=ECCV&topic=omics)
 
 - [\$\$\\lambda \$\$Split: Self-Supervised Content-Aware Spectral Unmixing for Fluorescence Microscopy](https://doi.org/10.1007/978-3-032-37211-6_29)
 - [AFFMAE: Scalable Vision Pre-training for High-Resolution Microscopy Segmentation on Desktop Hardware](https://doi.org/10.1007/978-3-032-37372-4_7)
@@ -307,6 +356,8 @@ Genomics, Omics & Cell Biology
 ## 数据集与基准 · 1 篇
 
 Datasets & Benchmarks
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=ECCV&topic=dataset)
 
 - [NutriBench-Kitchen: Benchmarking Embodied AI for Nutrition Management](https://doi.org/10.1007/978-3-032-37550-6_21)
 

@@ -10,20 +10,28 @@ Annual Conference of the Nations of the Americas Chapter of the ACL
 
 ## 目录
 
-| 方向 | 主题与篇数 |
-| :--- | :--- |
-| 语言与基础模型 | [医学大模型与智能体 11](#llm) · [医学视觉语言模型 5](#vlm) · [医学报告生成 4](#report) · [临床与生物医学 NLP 5](#nlp) |
-| 影像与诊断 | [图像生成 1](#synthesis) |
-| 临床与健康 | [电子病历与决策支持 2](#ehr) · [心理健康 9](#mental) |
-| 信号与机器人 | [脑机接口与神经信号 1](#neuro) · [生理信号与可穿戴设备 1](#signal) |
-| 生物医学 | [药物发现与治疗 1](#drug) |
-| 通用方法 | [可信与鲁棒 AI 1](#trust) · [数据集与基准 1](#dataset) |
+| 方向 | 分类 | 篇数 |
+| :--- | :--- | ---: |
+| 语言与基础模型 | [医学大模型与智能体](#llm) | 11 |
+|  | [医学视觉语言模型](#vlm) | 5 |
+|  | [医学报告生成](#report) | 4 |
+|  | [临床与生物医学 NLP](#nlp) | 5 |
+| 影像与诊断 | [图像生成](#synthesis) | 1 |
+| 临床与健康 | [电子病历与决策支持](#ehr) | 2 |
+|  | [心理健康](#mental) | 9 |
+| 信号与机器人 | [脑机接口与神经信号](#neuro) | 1 |
+|  | [生理信号与可穿戴设备](#signal) | 1 |
+| 生物医学 | [药物发现与治疗](#drug) | 1 |
+| 通用方法 | [可信与鲁棒 AI](#trust) | 1 |
+|  | [数据集与基准](#dataset) | 1 |
 
 <a id="llm"></a>
 
 ## 医学大语言模型、智能体与推理 · 11 篇
 
 Medical LLMs, Agents & Reasoning
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=NAACL&topic=llm)
 
 - [A Layered Debating Multi-Agent System for Similar Disease Diagnosis](https://aclanthology.org/2025.naacl-short.46/) `Short`
 - [Afrispeech-Dialog: A Benchmark Dataset for Spontaneous English Conversations in Healthcare and Beyond](https://aclanthology.org/2025.naacl-long.426/)
@@ -45,6 +53,8 @@ Medical LLMs, Agents & Reasoning
 
 Medical Vision-Language & Multimodal LLMs
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=NAACL&topic=vlm)
+
 - [Guiding Medical Vision-Language Models with Diverse Visual Prompts: Framework Design and Comprehensive Exploration of Prompt Variations](https://aclanthology.org/2025.naacl-long.587/)
 - [LMOD: A Large Multimodal Ophthalmology Dataset and Benchmark for Large Vision-Language Models](https://aclanthology.org/2025.findings-naacl.135/) `Findings`
 - [MedThink: A Rationale-Guided Framework for Explaining Medical Visual Question Answering](https://aclanthology.org/2025.findings-naacl.415/) `Findings`
@@ -59,6 +69,8 @@ Medical Vision-Language & Multimodal LLMs
 
 Medical Report Generation
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=NAACL&topic=report)
+
 - [DDGIP: Radiology Report Generation Through Disease Description Graph and Informed Prompting](https://aclanthology.org/2025.findings-naacl.215/) `Findings`
 - [Fact-Aware Multimodal Retrieval Augmentation for Accurate Medical Radiology Report Generation](https://aclanthology.org/2025.naacl-long.28/)
 - [GPT-4V Cannot Generate Radiology Reports Yet](https://aclanthology.org/2025.findings-naacl.113/) `Findings`
@@ -71,6 +83,8 @@ Medical Report Generation
 ## 临床与生物医学自然语言处理 · 5 篇
 
 Clinical & Biomedical NLP
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=NAACL&topic=nlp)
 
 - [BioEL: A Comprehensive Python Package for Biomedical Entity Linking](https://aclanthology.org/2025.findings-naacl.93/) `Findings`
 - [Entangled Relations: Leveraging NLI and Meta-analysis to Enhance Biomedical Relation Extraction](https://aclanthology.org/2025.naacl-long.165/)
@@ -86,6 +100,8 @@ Clinical & Biomedical NLP
 
 Image Synthesis, Generation & Augmentation
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=NAACL&topic=synthesis)
+
 - [SFMSS: Service Flow aware Medical Scenario Simulation for Conversational Data Generation](https://aclanthology.org/2025.findings-naacl.259/) `Findings`
 
 [↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#synthesis)
@@ -95,6 +111,8 @@ Image Synthesis, Generation & Augmentation
 ## 电子病历、临床预测与决策支持 · 2 篇
 
 EHR, Clinical Prediction & Decision Support
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=NAACL&topic=ehr)
 
 - [How Can We Diagnose and Treat Bias in Large Language Models for Clinical Decision-Making?](https://aclanthology.org/2025.naacl-long.114/)
 - [Uncertainty Quantification for Clinical Outcome Predictions with (Large) Language Models](https://aclanthology.org/2025.findings-naacl.419/) `Findings`
@@ -106,6 +124,8 @@ EHR, Clinical Prediction & Decision Support
 ## 心理健康与精神疾病 · 9 篇
 
 Mental Health & Psychiatry
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=NAACL&topic=mental)
 
 - [Breaking the Stigma! Unobtrusively Probe Symptoms in Depression Disorder Diagnosis Dialogue](https://aclanthology.org/2025.findings-naacl.10/) `Findings`
 - [CBT-Bench: Evaluating Large Language Models on Assisting Cognitive Behavior Therapy](https://aclanthology.org/2025.naacl-long.196/)
@@ -125,6 +145,8 @@ Mental Health & Psychiatry
 
 Brain Decoding, BCI & Neural Signals
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=NAACL&topic=neuro)
+
 - [Thought2Text: Text Generation from EEG Signal using Large Language Models (LLMs)](https://aclanthology.org/2025.findings-naacl.207/) `Findings`
 
 [↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#neuro)
@@ -134,6 +156,8 @@ Brain Decoding, BCI & Neural Signals
 ## 生理信号与可穿戴健康 · 1 篇
 
 Physiological Signals & Wearable Health
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=NAACL&topic=signal)
 
 - [DyPCL: Dynamic Phoneme-level Contrastive Learning for Dysarthric Speech Recognition](https://aclanthology.org/2025.naacl-long.240/)
 
@@ -145,6 +169,8 @@ Physiological Signals & Wearable Health
 
 Drug Discovery, Therapeutics & Treatment Planning
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=NAACL&topic=drug)
+
 - [Are Large Language Models Effective in Clinical Trial Design? A Study on Baseline Feature Generation](https://aclanthology.org/2025.findings-naacl.308/) `Findings`
 
 [↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#drug)
@@ -155,6 +181,8 @@ Drug Discovery, Therapeutics & Treatment Planning
 
 Trustworthy & Robust AI: Fairness, Privacy, Generalization & Explainability
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=NAACL&topic=trust)
+
 - [“Women do not have heart attacks!” Gender Biases in Automatically Generated Clinical Cases in French](https://aclanthology.org/2025.findings-naacl.398/) `Findings`
 
 [↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#trust)
@@ -164,6 +192,8 @@ Trustworthy & Robust AI: Fairness, Privacy, Generalization & Explainability
 ## 数据集与基准 · 1 篇
 
 Datasets & Benchmarks
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=NAACL&topic=dataset)
 
 - [MedOdyssey: A Medical Domain Benchmark for Long Context Evaluation Up to 200K Tokens](https://aclanthology.org/2025.findings-naacl.3/) `Findings`
 

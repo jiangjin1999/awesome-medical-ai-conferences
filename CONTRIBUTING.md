@@ -27,6 +27,12 @@ python3 -m unittest discover -s tests
 
 `--render` 仅读取 CSV，不抓取网络数据，也不应用标题名单。将数据与重新生成的页面一起提交。直接修改生成页面会在下次构建时被覆盖。双击 [docs/index.html](docs/index.html) 即可在本地测试检索。
 
+## 维护概括与数据
+
+在 [notes.jsonl](data/notes.jsonl) 中按论文的 `url` 查找记录。每行一个 JSON 对象，按 URL 与 CSV 关联。填写一句话 `summary` 和依据 `basis`（`reviewed` 为单独核对过的概括、`abstract` 为自动整理的摘要概括、`title` 为题意概括）。`datasets` 记录来源明确提到的名称，`data` 记录数据类型或样本信息。未查到时用空字符串，避免凭任务类别猜测数据集。
+
+添加新论文后可单独补录信息。更新 URL 时，请同时调整对应记录。自动发布流程读取已有记录，不自动补写概括。运行上面的生成与检查命令后，一起提交改动。
+
 ## 发布在线检索
 
 每次推送到 `main`，[发布流程](https://github.com/jiangjin1999/awesome-medical-ai-conferences/actions/workflows/pages.yml) 会从仓库中的 CSV 重新生成检索页。测试通过后，GitHub Pages 会更新[在线检索](https://jiangjin1999.github.io/awesome-medical-ai-conferences/)。发布只包含 `index.html`，不会抓取新论文或回写仓库。也可在 Actions 中选择 `main` 手动运行该流程。

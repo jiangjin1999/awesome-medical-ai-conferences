@@ -10,20 +10,40 @@ Conference on Neural Information Processing Systems
 
 ## 目录
 
-| 方向 | 主题与篇数 |
-| :--- | :--- |
-| 语言与基础模型 | [医学大模型与智能体 37](#llm) · [医学视觉语言模型 22](#vlm) · [医学报告生成 10](#report) · [临床与生物医学 NLP 2](#nlp) · [基础模型与表征学习 10](#foundation) |
-| 影像与诊断 | [分割 20](#segmentation) · [诊断与检测 8](#diagnosis) · [计算病理 28](#pathology) · [重建与增强 6](#reconstruction) · [图像生成 12](#synthesis) · [配准 2](#registration) · [形状建模与数字孪生 4](#shape) |
-| 临床与健康 | [电子病历与决策支持 27](#ehr) · [心理健康 7](#mental) · [公共卫生 5](#publichealth) |
-| 信号与机器人 | [脑机接口与神经信号 50](#neuro) · [生理信号与可穿戴设备 16](#signal) · [手术与介入机器人 7](#surgery) · [康复与辅助技术 2](#rehab) |
-| 生物医学 | [组学与细胞生物学 70](#omics) · [药物发现与治疗 31](#drug) |
-| 通用方法 | [可信与鲁棒 AI 8](#trust) · [数据集与基准 6](#dataset) · [其他 2](#other) |
+| 方向 | 分类 | 篇数 |
+| :--- | :--- | ---: |
+| 语言与基础模型 | [医学大模型与智能体](#llm) | 37 |
+|  | [医学视觉语言模型](#vlm) | 22 |
+|  | [医学报告生成](#report) | 10 |
+|  | [临床与生物医学 NLP](#nlp) | 2 |
+|  | [基础模型与表征学习](#foundation) | 10 |
+| 影像与诊断 | [分割](#segmentation) | 20 |
+|  | [诊断与检测](#diagnosis) | 8 |
+|  | [计算病理](#pathology) | 28 |
+|  | [重建与增强](#reconstruction) | 6 |
+|  | [图像生成](#synthesis) | 12 |
+|  | [配准](#registration) | 2 |
+|  | [形状建模与数字孪生](#shape) | 4 |
+| 临床与健康 | [电子病历与决策支持](#ehr) | 27 |
+|  | [心理健康](#mental) | 7 |
+|  | [公共卫生](#publichealth) | 5 |
+| 信号与机器人 | [脑机接口与神经信号](#neuro) | 50 |
+|  | [生理信号与可穿戴设备](#signal) | 16 |
+|  | [手术与介入机器人](#surgery) | 7 |
+|  | [康复与辅助技术](#rehab) | 2 |
+| 生物医学 | [组学与细胞生物学](#omics) | 70 |
+|  | [药物发现与治疗](#drug) | 31 |
+| 通用方法 | [可信与鲁棒 AI](#trust) | 8 |
+|  | [数据集与基准](#dataset) | 6 |
+|  | [其他](#other) | 2 |
 
 <a id="llm"></a>
 
 ## 医学大语言模型、智能体与推理 · 37 篇
 
 Medical LLMs, Agents & Reasoning
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=NeurIPS&topic=llm)
 
 - [\$\\chi\$-Bench: Can AI Agents Automate End-to-End, Long-Horizon, Policy-Rich Healthcare Workflows?](https://neurips.cc/virtual/2026/poster/139361)
 - [A Stratified Multi-Rater Evaluation of LLM-Based Virtual Standardized Patients with a Deployed Data-Generation Platform](https://neurips.cc/virtual/2026/poster/139188)
@@ -71,6 +91,8 @@ Medical LLMs, Agents & Reasoning
 
 Medical Vision-Language & Multimodal LLMs
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=NeurIPS&topic=vlm)
+
 - [Anatomy-Activated Mixture-of-Experts for 3D Medical Vision-Language Pre-training](https://neurips.cc/virtual/2026/poster/151182)
 - [ASSET: Acquisition-Sensitive Subspace Estimation for Test-Time Adaptation of Medical VLMs](https://neurips.cc/virtual/2026/poster/153026)
 - [CardioLens: Revealing the Clinical Reality Gap of MLLMs via Multi-Sequence Cardiac MRI Evaluations](https://neurips.cc/virtual/2026/poster/139679)
@@ -102,6 +124,8 @@ Medical Vision-Language & Multimodal LLMs
 
 Medical Report Generation
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=NeurIPS&topic=report)
+
 - [Anchoring LLM-based Chest X-ray Report Generation via Diffusion Language Planning](https://neurips.cc/virtual/2026/poster/148935)
 - [CasePlay: Self-Play Reinforcement Learning from Case Reports for Medical Reasoning](https://neurips.cc/virtual/2026/poster/153097)
 - [EndoSCOP-V: A Multi-Turn Video Understanding Evaluation Framework for Multimodal Models in Endoscopy Reporting and Clinical Reasoning](https://neurips.cc/virtual/2026/poster/138889)
@@ -121,6 +145,8 @@ Medical Report Generation
 
 Clinical & Biomedical NLP
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=NeurIPS&topic=nlp)
+
 - [Rethinking Contrastive Targets in Radiology Language-Image Pretraining](https://neurips.cc/virtual/2026/poster/148888)
 - [SMI: Ontology-Grounded Semantic IDs for Hierarchy-Aware Medical Concept Representation](https://neurips.cc/virtual/2026/poster/154857)
 
@@ -131,6 +157,8 @@ Clinical & Biomedical NLP
 ## 基础模型与多模态表征学习 · 10 篇
 
 Foundation Models & Multimodal Representation Learning
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=NeurIPS&topic=foundation)
 
 - [Does Cross-Panel Pretraining Transfer Under Marker Heterogeneity? A Large-Scale Empirical Study in Clinical Flow Cytometry](https://neurips.cc/virtual/2026/poster/153804)
 - [From Heartbeat to Cardiochoreography: A Mechanics Foundation Model for Individualized 4D Cardiac Motion Generation Conditioned on Electrophysiology](https://neurips.cc/virtual/2026/poster/151117)
@@ -150,6 +178,8 @@ Foundation Models & Multimodal Representation Learning
 ## 分割 · 20 篇
 
 Segmentation
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=NeurIPS&topic=segmentation)
 
 - [3DABSeg: Adaptive 3D Ankle Bone Segmentation with Multiscale Feature Fusion Mixture-of-Experts](https://neurips.cc/virtual/2026/poster/151779)
 - [Anatomy-aware Spatio-Temporal Modeling for Echocardiography Segmentation](https://neurips.cc/virtual/2026/poster/155842)
@@ -180,6 +210,8 @@ Segmentation
 
 Diagnosis, Detection & Classification
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=NeurIPS&topic=diagnosis)
+
 - [Coherent Hierarchical Multi-Label Learning to Defer for Medical Imaging](https://neurips.cc/virtual/2026/poster/149553)
 - [Higher-Order Cell Tracking Transformer](https://neurips.cc/virtual/2026/poster/150453)
 - [Information Bottleneck-Guided Adaptive Hypergraph Transformer for Brain Disease Diagnosis](https://neurips.cc/virtual/2026/poster/151673)
@@ -196,6 +228,8 @@ Diagnosis, Detection & Classification
 ## 计算病理 · 28 篇
 
 Computational Pathology
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=NeurIPS&topic=pathology)
 
 - [Beyond Sparse Captions: Aligning Slide-Level Text and Patch-Level Vision in Pathology](https://neurips.cc/virtual/2026/poster/149751)
 - [Beyond ViT Tokens: Masked-Diffusion Pretrained Convolutional Pathology Foundation Model for Cell-Level Dense Prediction](https://neurips.cc/virtual/2026/poster/148943)
@@ -234,6 +268,8 @@ Computational Pathology
 
 Reconstruction & Image Enhancement
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=NeurIPS&topic=reconstruction)
+
 - [Coarse-to-Fine 3D MRI Reconstruction via Resolution-Agnostic Neural Operators](https://neurips.cc/virtual/2026/poster/151950)
 - [CycleSpectra: Cyclic Motion Spectra for Phase-Queryable 4D Cardiac Reconstruction](https://neurips.cc/virtual/2026/poster/152695)
 - [Extremely Sparse-View Computed Tomography from 2D Projections via Pose-Aware Diffusion Priors](https://neurips.cc/virtual/2026/poster/153894)
@@ -248,6 +284,8 @@ Reconstruction & Image Enhancement
 ## 图像合成、生成与数据增强 · 12 篇
 
 Image Synthesis, Generation & Augmentation
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=NeurIPS&topic=synthesis)
 
 - [A World Model of Radiologist Reading for Medical Image Representation Learning](https://neurips.cc/virtual/2026/poster/154476)
 - [AnaDiffusion: Anatomically Compositional Latent Diffusion for Controllable 3D Brain MRI Generation](https://neurips.cc/virtual/2026/poster/150996)
@@ -270,6 +308,8 @@ Image Synthesis, Generation & Augmentation
 
 Registration
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=NeurIPS&topic=registration)
+
 - [A Steerable Deep Network for Model-Free Diffusion MRI Registration](https://neurips.cc/virtual/2026/poster/156020)
 - [Uncertainty Estimation for Pretrained Medical Image Registration Models via Transformation Equivariance](https://neurips.cc/virtual/2026/poster/148713)
 
@@ -280,6 +320,8 @@ Registration
 ## 形状建模、图谱与数字孪生 · 4 篇
 
 Shape Modeling, Atlases & Digital Twins
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=NeurIPS&topic=shape)
 
 - [A Scientific Claim Stability Framework for Evaluating MRI Morphometry Pipelines](https://neurips.cc/virtual/2026/poster/139330)
 - [DoAtlas-1: A Causal Compilation Paradigm for Clinical AI](https://neurips.cc/virtual/2026/poster/152826)
@@ -293,6 +335,8 @@ Shape Modeling, Atlases & Digital Twins
 ## 电子病历、临床预测与决策支持 · 27 篇
 
 EHR, Clinical Prediction & Decision Support
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=NeurIPS&topic=ehr)
 
 - [A Scalable Nonparametric Continuous-Time Survival Model through Numerical Quadrature](https://neurips.cc/virtual/2026/poster/151002)
 - [AdaPCLA: Curriculum Prior Internalization For Long-Tailed Longitudinal EHR Generation](https://neurips.cc/virtual/2026/poster/150249)
@@ -330,6 +374,8 @@ EHR, Clinical Prediction & Decision Support
 
 Mental Health & Psychiatry
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=NeurIPS&topic=mental)
+
 - [AVID: A 5T fMRI Dataset for Benchmarking Auditory-induced Visual Mental Imagery Decoding](https://neurips.cc/virtual/2026/poster/139564)
 - [Dynamic Context Modeling for Longitudinal Mental Health Monitoring under Distribution Shift](https://neurips.cc/virtual/2026/poster/151758)
 - [EmoTrack: Clinical-Semantic Modeling for Text-Based Depression Severity Estimation](https://neurips.cc/virtual/2026/poster/152590)
@@ -346,6 +392,8 @@ Mental Health & Psychiatry
 
 Public Health & Epidemiology
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=NeurIPS&topic=publichealth)
+
 - [A Multimodal Benchmark for Evaluating Cause-of-Death Inference Using Child Health and Mortality Data](https://neurips.cc/virtual/2026/poster/139715)
 - [Evaluating AI-based Scientific Knowledge Synthesis with Epidemiological Systematic Reviews](https://neurips.cc/virtual/2026/poster/139724)
 - [FedVaccine: Knowledge Recall after Spatial-Temporal Catastrophic Forgetting in Federated Continual Learning via Gradient-Based Vaccine](https://neurips.cc/virtual/2026/poster/152313)
@@ -359,6 +407,8 @@ Public Health & Epidemiology
 ## 脑解码、脑机接口与神经信号 · 50 篇
 
 Brain Decoding, BCI & Neural Signals
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=NeurIPS&topic=neuro)
 
 - [A Confound-Controlled EEG Handwriting Dataset for Foundation Models](https://neurips.cc/virtual/2026/poster/139358)
 - [A Hierarchical Tokenization Framework for Voxel-Level fMRI Representation Learning](https://neurips.cc/virtual/2026/poster/153906)
@@ -419,6 +469,8 @@ Brain Decoding, BCI & Neural Signals
 
 Physiological Signals & Wearable Health
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=NeurIPS&topic=signal)
+
 - [Anchoring Physiological Invariance, Expanding Domain Plasticity: Prior-Stabilized Dynamic Adaptation for Continual rPPG Measurement](https://neurips.cc/virtual/2026/poster/149063)
 - [Cylindrical Geodesic Flow Matching for Quasiperiodic Physiological Signal Transformation](https://neurips.cc/virtual/2026/poster/155983)
 - [DeepArrhythmia: Segment-Contextualized ECG Arrhythmia Classification via Selective Evidence Acquisition](https://neurips.cc/virtual/2026/poster/150425)
@@ -444,6 +496,8 @@ Physiological Signals & Wearable Health
 
 Surgery, Endoscopy & Interventional Robotics
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=NeurIPS&topic=surgery)
+
 - [C3VD-DEFCOL: A Deformable Colonoscopy Dataset with Time-Resolved 3D Ground Truth and Realistic Appearance](https://neurips.cc/virtual/2026/poster/139182)
 - [EgoSurgHands: An Egocentric 3D Hand Pose Dataset & Benchmark for Open-Surgery Training](https://neurips.cc/virtual/2026/poster/139540)
 - [From Articulated Kinematics to Routed Visual Control for Action-Conditioned Surgical Video Generation](https://neurips.cc/virtual/2026/poster/150152)
@@ -460,6 +514,8 @@ Surgery, Endoscopy & Interventional Robotics
 
 Rehabilitation, Prosthetics & Assistive Technology
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=NeurIPS&topic=rehab)
+
 - [BrainWhisperer: Leveraging Whisper for Speech Decoding in Neuroprosthetics](https://neurips.cc/virtual/2026/poster/155029)
 - [Decide Before You Record: Heterogeneity-Guided Pre-Acquisition Stimulus Selection for Cross-Day Neuroprostheses](https://neurips.cc/virtual/2026/poster/149170)
 
@@ -470,6 +526,8 @@ Rehabilitation, Prosthetics & Assistive Technology
 ## 基因组、组学与细胞生物学 · 70 篇
 
 Genomics, Omics & Cell Biology
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=NeurIPS&topic=omics)
 
 - [\$\\texttt{RNAGenScape}\$: property-guided, optimized generation of mRNA sequences with manifold Langevin dynamics](https://neurips.cc/virtual/2026/poster/151375)
 - [Adapting Vision Transformers to Organoid Imaging](https://neurips.cc/virtual/2026/poster/150605)
@@ -550,6 +608,8 @@ Genomics, Omics & Cell Biology
 
 Drug Discovery, Therapeutics & Treatment Planning
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=NeurIPS&topic=drug)
+
 - [AbFlowNet: Optimizing Antibody-Antigen Binding Energy via Diffusion-GFlowNet Fusion](https://neurips.cc/virtual/2026/poster/152550)
 - [AbSpecAlign: Specificity Reward Alignment for Antigen-Conditioned Antibody Generation](https://neurips.cc/virtual/2026/poster/151374)
 - [ACER: Towards Generalizable Protein-ligand Co-folding](https://neurips.cc/virtual/2026/poster/151500)
@@ -590,6 +650,8 @@ Drug Discovery, Therapeutics & Treatment Planning
 
 Trustworthy & Robust AI: Fairness, Privacy, Generalization & Explainability
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=NeurIPS&topic=trust)
+
 - [Aegis: Generative Gradient Masking for Privacy-Preserving Medical Federated Learning](https://neurips.cc/virtual/2026/poster/148730)
 - [BenchRep-T: A Systematic Evaluation of T-Cell Repertoire-Based Disease Diagnostics](https://neurips.cc/virtual/2026/poster/139621)
 - [Dynamic Representation Modeling for Federated Medical Image Domain Generalization](https://neurips.cc/virtual/2026/poster/154596)
@@ -607,6 +669,8 @@ Trustworthy & Robust AI: Fairness, Privacy, Generalization & Explainability
 
 Datasets & Benchmarks
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=NeurIPS&topic=dataset)
+
 - [Dataset Collections: Challenges of Large-Scale Data Aggregation in 3D Medical Image Datasets](https://neurips.cc/virtual/2026/poster/139023)
 - [EchoXFlow: A Beamspace Echocardiography Dataset for Cardiac Motion, Flow, and Function](https://neurips.cc/virtual/2026/poster/139612)
 - [MedHEB: Benchmarking Medical Embeddings Across Heterogeneous Clinical Evidence](https://neurips.cc/virtual/2026/poster/139097)
@@ -621,6 +685,8 @@ Datasets & Benchmarks
 ## 其他 · 2 篇
 
 Others
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2026&venue=NeurIPS&topic=other)
 
 - [Categorical Bayes filtering for computational phenotyping in adaptive learning](https://neurips.cc/virtual/2026/poster/153212)
 - [Medical AI Must Be an AI Colleague, Not an Oracle](https://neurips.cc/virtual/2026/poster/139994)

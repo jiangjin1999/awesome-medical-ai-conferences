@@ -10,20 +10,33 @@ Conference on Empirical Methods in Natural Language Processing
 
 ## 目录
 
-| 方向 | 主题与篇数 |
-| :--- | :--- |
-| 语言与基础模型 | [医学大模型与智能体 41](#llm) · [医学视觉语言模型 3](#vlm) · [医学报告生成 9](#report) · [临床与生物医学 NLP 11](#nlp) · [基础模型与表征学习 1](#foundation) |
-| 影像与诊断 | [诊断与检测 1](#diagnosis) · [计算病理 1](#pathology) · [图像生成 6](#synthesis) |
-| 临床与健康 | [电子病历与决策支持 5](#ehr) · [心理健康 30](#mental) · [公共卫生 1](#publichealth) |
-| 信号与机器人 | [脑机接口与神经信号 2](#neuro) · [生理信号与可穿戴设备 4](#signal) · [手术与介入机器人 1](#surgery) |
-| 生物医学 | [组学与细胞生物学 2](#omics) · [药物发现与治疗 9](#drug) |
-| 通用方法 | [数据集与基准 1](#dataset) |
+| 方向 | 分类 | 篇数 |
+| :--- | :--- | ---: |
+| 语言与基础模型 | [医学大模型与智能体](#llm) | 41 |
+|  | [医学视觉语言模型](#vlm) | 3 |
+|  | [医学报告生成](#report) | 9 |
+|  | [临床与生物医学 NLP](#nlp) | 11 |
+|  | [基础模型与表征学习](#foundation) | 1 |
+| 影像与诊断 | [诊断与检测](#diagnosis) | 1 |
+|  | [计算病理](#pathology) | 1 |
+|  | [图像生成](#synthesis) | 6 |
+| 临床与健康 | [电子病历与决策支持](#ehr) | 5 |
+|  | [心理健康](#mental) | 30 |
+|  | [公共卫生](#publichealth) | 1 |
+| 信号与机器人 | [脑机接口与神经信号](#neuro) | 2 |
+|  | [生理信号与可穿戴设备](#signal) | 4 |
+|  | [手术与介入机器人](#surgery) | 1 |
+| 生物医学 | [组学与细胞生物学](#omics) | 2 |
+|  | [药物发现与治疗](#drug) | 9 |
+| 通用方法 | [数据集与基准](#dataset) | 1 |
 
 <a id="llm"></a>
 
 ## 医学大语言模型、智能体与推理 · 41 篇
 
 Medical LLMs, Agents & Reasoning
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=EMNLP&topic=llm)
 
 - [3DS: Medical Domain Adaptation of LLMs via Decomposed Difficulty-based Data Selection](https://aclanthology.org/2025.emnlp-main.983/)
 - [3MDBench: Medical Multimodal Multi-agent Dialogue Benchmark](https://aclanthology.org/2025.emnlp-main.1353/)
@@ -75,6 +88,8 @@ Medical LLMs, Agents & Reasoning
 
 Medical Vision-Language & Multimodal LLMs
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=EMNLP&topic=vlm)
+
 - [BiMediX2 : Bio-Medical EXpert LMM for Diverse Medical Modalities](https://aclanthology.org/2025.findings-emnlp.756/) `Findings`
 - [Med-VRAgent: A Framework for Medical Visual Reasoning-Enhanced Agents](https://aclanthology.org/2025.emnlp-main.939/)
 - [X-FLoRA: Cross-modal Federated Learning with Modality-expert LoRA for Medical VQA](https://aclanthology.org/2025.emnlp-main.422/)
@@ -86,6 +101,8 @@ Medical Vision-Language & Multimodal LLMs
 ## 医学报告生成 · 9 篇
 
 Medical Report Generation
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=EMNLP&topic=report)
 
 - [Causal Tree Extraction from Medical Case Reports: A Novel Task for Experts-like Text Comprehension](https://aclanthology.org/2025.emnlp-main.1313/)
 - [CLEAR: A Clinically Grounded Tabular Framework for Radiology Report Evaluation](https://aclanthology.org/2025.findings-emnlp.862/) `Findings`
@@ -104,6 +121,8 @@ Medical Report Generation
 ## 临床与生物医学自然语言处理 · 11 篇
 
 Clinical & Biomedical NLP
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=EMNLP&topic=nlp)
 
 - [AutoMIR: Effective Zero-Shot Medical Information Retrieval without Relevance Labels](https://aclanthology.org/2025.findings-emnlp.1305/) `Findings`
 - [DischargeSim: A Simulation Benchmark for Educational Doctor–Patient Communication at Discharge](https://aclanthology.org/2025.emnlp-main.546/)
@@ -125,6 +144,8 @@ Clinical & Biomedical NLP
 
 Foundation Models & Multimodal Representation Learning
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=EMNLP&topic=foundation)
+
 - [Causal Representation Learning from Multimodal Clinical Records under Non-Random Modality Missingness](https://aclanthology.org/2025.emnlp-main.1465/)
 
 [↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#foundation)
@@ -134,6 +155,8 @@ Foundation Models & Multimodal Representation Learning
 ## 诊断、检测与分类 · 1 篇
 
 Diagnosis, Detection & Classification
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=EMNLP&topic=diagnosis)
 
 - [PAMN: Multi-phase Correlation Modeling for Contrast-Enhanced 3D Medical Image Retrieval](https://aclanthology.org/2025.findings-emnlp.184/) `Findings`
 
@@ -145,6 +168,8 @@ Diagnosis, Detection & Classification
 
 Computational Pathology
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=EMNLP&topic=pathology)
+
 - [PathoHR: Hierarchical Reasoning for Vision-Language Models in Pathology](https://aclanthology.org/2025.findings-emnlp.124/) `Findings`
 
 [↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#pathology)
@@ -154,6 +179,8 @@ Computational Pathology
 ## 图像合成、生成与数据增强 · 6 篇
 
 Image Synthesis, Generation & Augmentation
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=EMNLP&topic=synthesis)
 
 - [AMANDA: Agentic Medical Knowledge Augmentation for Data-Efficient Medical Visual Question Answering](https://aclanthology.org/2025.findings-emnlp.1350/) `Findings`
 - [An LLM-based Temporal-spatial Data Generation and Fusion Approach for Early Detection of Late Onset Alzheimer’s Disease (LOAD) Stagings Especially in Chinese and English-speaking Populations](https://aclanthology.org/2025.findings-emnlp.809/) `Findings`
@@ -170,6 +197,8 @@ Image Synthesis, Generation & Augmentation
 
 EHR, Clinical Prediction & Decision Support
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=EMNLP&topic=ehr)
+
 - [A Knowledge-driven Adaptive Collaboration of LLMs for Enhancing Medical Decision-making](https://aclanthology.org/2025.emnlp-main.1699/)
 - [Large Language Models with Temporal Reasoning for Longitudinal Clinical Summarization and Prediction](https://aclanthology.org/2025.findings-emnlp.1128/) `Findings`
 - [RareSyn: Health Record Synthesis for Rare Disease Diagnosis](https://aclanthology.org/2025.emnlp-main.620/)
@@ -183,6 +212,8 @@ EHR, Clinical Prediction & Decision Support
 ## 心理健康与精神疾病 · 30 篇
 
 Mental Health & Psychiatry
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=EMNLP&topic=mental)
 
 - [Analyzing Gambling Addictions: A Spanish Corpus for Understanding Pathological Behavior](https://aclanthology.org/2025.findings-emnlp.955/) `Findings`
 - [ASD-iLLM:An Intervention Large Language Model for Autistic Children based on Real Clinical Dialogue Intervention Dataset](https://aclanthology.org/2025.findings-emnlp.427/) `Findings`
@@ -223,6 +254,8 @@ Mental Health & Psychiatry
 
 Public Health & Epidemiology
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=EMNLP&topic=publichealth)
+
 - [From Generation to Detection: A Multimodal Multi-Task Dataset for Benchmarking Health Misinformation](https://aclanthology.org/2025.findings-emnlp.1316/) `Findings`
 
 [↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#publichealth)
@@ -232,6 +265,8 @@ Public Health & Epidemiology
 ## 脑解码、脑机接口与神经信号 · 2 篇
 
 Brain Decoding, BCI & Neural Signals
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=EMNLP&topic=neuro)
 
 - [Aligning Text/Speech Representations from Multimodal Models with MEG Brain Activity During Listening](https://aclanthology.org/2025.emnlp-main.1748/)
 - [BrainLoc: Brain Signal-Based Object Detection with Multi-modal Alignment](https://aclanthology.org/2025.findings-emnlp.1180/) `Findings`
@@ -243,6 +278,8 @@ Brain Decoding, BCI & Neural Signals
 ## 生理信号与可穿戴健康 · 4 篇
 
 Physiological Signals & Wearable Health
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=EMNLP&topic=signal)
 
 - [Idiosyncratic Versus Normative Modeling of Atypical Speech Recognition: Dysarthric Case Studies](https://aclanthology.org/2025.emnlp-main.1701/)
 - [Knowledge-enhanced Multimodal ECG Representation Learning with Arbitrary-Lead Inputs](https://aclanthology.org/2025.findings-emnlp.385/) `Findings`
@@ -257,6 +294,8 @@ Physiological Signals & Wearable Health
 
 Surgery, Endoscopy & Interventional Robotics
 
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=EMNLP&topic=surgery)
+
 - [MMAG: Multimodal Learning for Mucus Anomaly Grading in Nasal Endoscopy via Semantic Attribute Prompting](https://aclanthology.org/2025.emnlp-main.1066/)
 
 [↑ 返回目录](#目录) · [其他会议的同主题论文](../TOPICS.md#surgery)
@@ -266,6 +305,8 @@ Surgery, Endoscopy & Interventional Robotics
 ## 基因组、组学与细胞生物学 · 2 篇
 
 Genomics, Omics & Cell Biology
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=EMNLP&topic=omics)
 
 - [Biology-Instructions: A Dataset and Benchmark for Multi-Omics Sequence Understanding Capability of Large Language Models](https://aclanthology.org/2025.findings-emnlp.978/) `Findings`
 - [Social Genome: Grounded Social Reasoning Abilities of Multimodal Models](https://aclanthology.org/2025.emnlp-main.1264/)
@@ -277,6 +318,8 @@ Genomics, Omics & Cell Biology
 ## 药物发现、治疗与治疗规划 · 9 篇
 
 Drug Discovery, Therapeutics & Treatment Planning
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=EMNLP&topic=drug)
 
 - [Assay2Mol: Large Language Model-based Drug Design Using BioAssay Context](https://aclanthology.org/2025.emnlp-main.1390/)
 - [AutoCT: Automating Interpretable Clinical Trial Prediction with LLM Agents](https://aclanthology.org/2025.emnlp-main.1575/)
@@ -295,6 +338,8 @@ Drug Discovery, Therapeutics & Treatment Planning
 ## 数据集与基准 · 1 篇
 
 Datasets & Benchmarks
+
+[在线查看本组论文的概括与数据 →](https://jiangjin1999.github.io/awesome-medical-ai-conferences/?year=2025&venue=EMNLP&topic=dataset)
 
 - [Polish-English medical knowledge transfer: A new benchmark and results](https://aclanthology.org/2025.findings-emnlp.480/) `Findings`
 
